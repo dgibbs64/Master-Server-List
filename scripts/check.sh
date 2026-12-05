@@ -7,6 +7,7 @@ here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 min_interval="${MASTER_MIN_INTERVAL:-10}"
 retry_delay="${MASTER_RETRY_DELAY:-30}"
 workers="${MASTER_WORKERS:-16}"
+recheck="${MASTER_RECHECK:-}"
 [[ "${workers}" =~ ^[1-9][0-9]{0,2}$ ]] || {
 	echo "MASTER_WORKERS must be a whole number from 1 to 999" >&2
 	exit 1
@@ -362,7 +363,7 @@ check_group() {
 
 if [[ -n "${ADDRESS_DIR:-}" ]]; then
 	mkdir -p "${ADDRESS_DIR}"
-	: >"${ADDRESS_DIR}/index.tsv"
+	[[ -n "${recheck}" ]] || : >"${ADDRESS_DIR}/index.tsv"
 fi
 declare -A rate_keys=() host_gaps=() queue_gaps=() host_budgets=() queue_budgets=()
 jq -r '[.games[].masters[] | select(.interval) | [.host, .interval]] | group_by(.[0])[] | [.[0][0], (map(.[1]) | max)] | @tsv' "${file}" >"${work}/gaps"
@@ -373,7 +374,7 @@ jq -r '[.games[].masters[] | select(.per_run) | [.host, .per_run]] | group_by(.[
 while IFS=$'\t' read -r host budget; do
 	host_budgets["${host}"]="${budget}"
 done <"${work}/budgets"
-jq -c '[.games[].masters[] | {k: [.host, .probe], c: (.last_checked // "")}] | group_by(.k) | map({k: .[0].k, c: (map(.c) | min)}) | sort_by(.c)[] | .k' "${file}" >"${work}/entries"
+jq -c --arg recheck "${recheck}" --arg today "${today}" '[.games[].masters[] | select($recheck == "" or ((.status == "no-response" or .status == "no-dns") and .last_checked == $today)) | {k: [.host, .probe], c: (.last_checked // "")}] | group_by(.k) | map({k: .[0].k, c: (map(.c) | min)}) | sort_by(.c)[] | .k' "${file}" >"${work}/entries"
 while IFS= read -r entry; do
 	host="$(jq -r '.[0]' <<<"${entry}")"
 	if [[ -z "${rate_keys[${host}]:-}" ]]; then
@@ -413,9 +414,14 @@ jq --slurpfile results "${work}/results.json" --arg today "${today}" '
 	| .games[].masters[] |= (
 		$results[0][[.host, .probe] | tojson] as $r
 		| if $r == null or $r.status == "skip" then . else
-		.status = $r.status
+		(.last_checked == $today) as $again
+		| (.status == "no-response" or .status == "no-dns") as $was_down
+		| .status = $r.status
 		| .servers = (if .probe.count == false then null else $r.servers end)
 		| if $r.error != "" then .check_error = $r.error else del(.check_error) end
+		| if .status == "no-response" or .status == "no-dns" then
+			.failed_checks = ([(if $again then (.failed_checks // 1) else (.failed_checks // (if $was_down then 1 else 0 end)) + 1 end), 3] | min)
+		else del(.failed_checks) end
 		| .last_seen = (if .status == "online" then $today else (.last_seen // null) end)
 		| .last_checked = $today
 		end

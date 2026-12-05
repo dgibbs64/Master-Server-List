@@ -23,7 +23,42 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  probe:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install netcat and gawk
+        run: sudo apt-get install -y netcat-openbsd gawk
+
+      - name: Build GameSpy helpers
+        run: |
+          gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/enctypex scripts/enctypex.c
+          gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/gamespy-enctype2 scripts/gamespy-enctype2.c scripts/third_party/gamespy-enctype2/enctype_shared.c
+          gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/ut2004-list scripts/ut2004-list.c
+
+      - name: Check master servers
+        env:
+          ADDRESS_DIR: ${{ runner.temp }}/addresses
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+        run: ./scripts/check.sh
+
+      - name: Bundle first pass
+        run: |
+          mkdir -p "$RUNNER_TEMP/first-pass"
+          cp servers.json "$RUNNER_TEMP/first-pass/"
+          cp -r "$RUNNER_TEMP/addresses" "$RUNNER_TEMP/first-pass/"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: first-pass
+          path: ${{ runner.temp }}/first-pass
+          retention-days: 1
+
   check:
+    needs: probe
+    if: always() && (needs.probe.result == 'success' || github.event_name == 'push')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -39,12 +74,22 @@ jobs:
           gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/gamespy-enctype2 scripts/gamespy-enctype2.c scripts/third_party/gamespy-enctype2/enctype_shared.c
           gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/ut2004-list scripts/ut2004-list.c
 
-      - name: Check master servers
+      - uses: actions/download-artifact@v8
+        if: github.event_name != 'push'
+        with:
+          name: first-pass
+          path: ${{ runner.temp }}/first-pass
+
+      - name: Recheck failed masters from this runner
         if: github.event_name != 'push'
         env:
           ADDRESS_DIR: ${{ runner.temp }}/addresses
           STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
-        run: ./scripts/check.sh
+          MASTER_RECHECK: "1"
+        run: |
+          cp "$RUNNER_TEMP/first-pass/servers.json" servers.json
+          cp -r "$RUNNER_TEMP/first-pass/addresses" "$RUNNER_TEMP/addresses"
+          ./scripts/check.sh
 
       - name: Build server list
         if: github.event_name != 'push'
@@ -57,8 +102,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git show HEAD:servers.json > "$RUNNER_TEMP/previous.json"
-          ./scripts/alert.sh "$RUNNER_TEMP/previous.json" servers.json
+          ./scripts/alert.sh servers.json
 
       - name: Commit status changes
         if: github.event_name != 'push'
