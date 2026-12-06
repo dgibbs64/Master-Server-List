@@ -521,6 +521,43 @@ class CheckTests(unittest.TestCase):
         result, _, _, _ = self.run_check([ut2004_entry(master.server_address[1])])
         self.assertEqual((result[0]["status"], result[0]["check_error"]), ("no-response", "validation-rejected"))
 
+    def test_failed_checks_count_days_and_stop_at_three(self):
+        server = Master(mode="reject")
+        self.addCleanup(server.close)
+        today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+        masters = [
+            dict(entry("127.0.0.1", server.port, "a"), last_checked="2020-01-01"),
+            dict(entry("127.0.0.1", server.port, "b"), last_checked="2020-01-01", failed_checks=2),
+            dict(entry("127.0.0.1", server.port, "c"), last_checked="2020-01-01", failed_checks=3),
+            dict(entry("127.0.0.1", server.port, "d"), last_checked=today, failed_checks=1),
+            dict(entry("127.0.0.1", server.port, "e"), last_checked="2020-01-01", status="online"),
+        ]
+        result, _, _, _ = self.run_check(masters)
+        self.assertEqual([m["failed_checks"] for m in result], [2, 3, 3, 1, 1])
+
+    def test_answer_clears_failed_checks(self):
+        server = Master(mode="empty")
+        self.addCleanup(server.close)
+        result, _, _, _ = self.run_check([dict(entry("127.0.0.1", server.port, "a"), failed_checks=2)])
+        self.assertEqual(result[0]["status"], "online")
+        self.assertNotIn("failed_checks", result[0])
+
+    def test_recheck_only_queries_entries_that_failed_today(self):
+        server = Master(mode="empty")
+        self.addCleanup(server.close)
+        today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+        masters = [
+            dict(entry("127.0.0.1", server.port, "a"), status="online", last_checked=today),
+            dict(entry("127.0.0.1", server.port, "b"), last_checked=today, failed_checks=1),
+            dict(entry("127.0.0.1", server.port, "c"), last_checked="2020-01-01"),
+        ]
+        result, _, index, _ = self.run_check(masters, MASTER_RECHECK="1")
+        self.assertEqual([game for _, game, _ in server.requests], ["b"])
+        self.assertEqual([m["status"] for m in result], ["online", "online", "no-response"])
+        self.assertNotIn("failed_checks", result[1])
+        self.assertEqual(result[2], masters[2])
+        self.assertEqual(len(index.splitlines()), 1)
+
     def test_empty_catalogue(self):
         result, _, index, addresses = self.run_check([])
         self.assertEqual((result, index, addresses), ([], "", {}))

@@ -1,24 +1,19 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-previous=$1
-current=$2
+current=$1
 label="master-down"
 today=$(date -u +%Y-%m-%d)
 recent=$(date -u -d "7 days ago" +%Y-%m-%d)
 
 transitions() {
-	jq -r --slurpfile prev "$previous" --arg recent "$recent" '
+	jq -r --arg recent "$recent" '
 		def down: . == "no-response" or . == "no-dns";
-		def bysocket:
-			[.games[] | .name as $g | .masters[] | {socket: (if .port then "\(.host):\(.port)" else .host end), status, last_seen, game: $g}]
-			| group_by(.socket)
-			| map({key: .[0].socket, value: {online: any(.[]; .status == "online"), status: (map(.status) | first), last_seen: (map(.last_seen // "") | max), games: (map(.game) | unique | join(", "))}})
-			| from_entries;
-		($prev[0] | bysocket) as $p
-		| bysocket | to_entries[]
-		| select($p[.key] and ($p[.key].online | not) and ($p[.key].status | down) and (.value.online | not) and (.value.status | down) and .value.last_seen >= $recent)
-		| [.key, .value.status, .value.last_seen, .value.games] | @tsv
+		[.games[] | .name as $g | .masters[] | {socket: (if .port then "\(.host):\(.port)" else .host end), status, failed: (.failed_checks // 0), last_seen, game: $g}]
+		| group_by(.socket)[]
+		| {socket: .[0].socket, online: any(.[]; .status == "online"), status: (map(.status) | first), failed: (map(.failed) | min), last_seen: (map(.last_seen // "") | max), games: (map(.game) | unique | join(", "))}
+		| select((.online | not) and (.status | down) and .failed >= 3 and .last_seen >= $recent)
+		| [.socket, .status, .last_seen, .games] | @tsv
 	' "$current"
 }
 
@@ -35,7 +30,7 @@ while IFS=$'\t' read -r socket status last_seen games; do
 	if grep -qxF "$socket" <(cut -f2 <<<"$open_issues"); then
 		continue
 	fi
-	gh issue create --label "$label" --title "Master down: $socket" --body "\`$socket\` has failed two checks in a row, the latest on $today (status: \`$status\`). It last answered on $last_seen.
+	gh issue create --label "$label" --title "Master down: $socket" --body "\`$socket\` has failed three daily checks in a row, each retried from a second runner,, the latest on $today (status: \`$status\`). It last answered on $last_seen.
 
 Games: $games
 
