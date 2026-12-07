@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "games": [
     {
       "name": "Alien Arena",
@@ -13,10 +13,10 @@
             "label": "Alien Arena"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 20,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master2.alienarena.org",
@@ -27,10 +27,10 @@
             "label": "Alien Arena"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 13,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -48,9 +48,9 @@
           },
           "status": "online",
           "servers": 52,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -70,10 +70,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 85,
+          "last_seen": "2026-12-07",
+          "servers": 89,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -87,9 +87,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 84,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 90,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -114,10 +114,10 @@
             "jq": "length"
           },
           "status": "online",
-          "servers": 3589,
-          "last_seen": "2026-12-06",
+          "servers": 3615,
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -141,10 +141,10 @@
             "label": "Call of Duty"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 196,
+          "last_seen": "2026-12-07",
+          "servers": 143,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -159,8 +159,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -198,10 +198,10 @@
             "label": "Call of Duty 2"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 488,
+          "last_seen": "2026-12-07",
+          "servers": 477,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -216,8 +216,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -255,10 +255,10 @@
             "label": "Call of Duty 4: Modern Warfare"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 1309,
+          "last_seen": "2026-12-07",
+          "servers": 1270,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.cod.pm",
@@ -274,12 +274,10 @@
             "label": "Call of Duty 4: Modern Warfare"
           },
           "official": false,
-          "status": "no-response",
-          "servers": null,
-          "last_seen": "2026-12-05",
-          "last_checked": "2026-12-06",
-          "check_error": "no-reply",
-          "failed_checks": 1
+          "status": "online",
+          "servers": 980,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -308,10 +306,10 @@
             "label": "Call of Duty: United Offensive"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 261,
+          "last_seen": "2026-12-07",
+          "servers": 191,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -326,10 +324,10 @@
             "port": 2342
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 25,
+          "last_seen": "2026-12-07",
+          "servers": 28,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -347,10 +345,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 2,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -363,10 +361,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 2,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -379,10 +377,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 2,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -399,8 +397,8 @@
           "servers": null,
           "official": false,
           "check_error": "incomplete-response",
-          "last_checked": "2026-12-06",
-          "failed_checks": 2
+          "last_checked": "2026-12-07",
+          "failed_checks": 3
         },
         {
           "host": "master.openspy.net",
@@ -415,8 +413,8 @@
           "official": false,
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -431,8 +429,8 @@
           "official": false,
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -449,9 +447,9 @@
           "status": "no-response",
           "servers": null,
           "last_seen": "2026-10-24",
-          "check_error": "challenge-incomplete",
-          "last_checked": "2026-12-06",
-          "failed_checks": 2
+          "check_error": "incomplete-response",
+          "last_checked": "2026-12-07",
+          "failed_checks": 3
         },
         {
           "host": "master.noccer.de",
@@ -468,8 +466,8 @@
           "servers": null,
           "last_seen": "2026-10-24",
           "check_error": "incomplete-response",
-          "last_checked": "2026-12-06",
-          "failed_checks": 2
+          "last_checked": "2026-12-07",
+          "failed_checks": 3
         },
         {
           "host": "master.eatsleeput.com",
@@ -486,8 +484,8 @@
           "servers": null,
           "last_seen": "2026-10-24",
           "check_error": "incomplete-response",
-          "last_checked": "2026-12-06",
-          "failed_checks": 2
+          "last_checked": "2026-12-07",
+          "failed_checks": 3
         },
         {
           "host": "master.frag-net.com",
@@ -504,8 +502,8 @@
           "servers": null,
           "last_seen": "2026-10-24",
           "check_error": "incomplete-response",
-          "last_checked": "2026-12-06",
-          "failed_checks": 2
+          "last_checked": "2026-12-07",
+          "failed_checks": 3
         }
       ],
       "retired": [
@@ -533,10 +531,10 @@
             "jq": ".servers | length"
           },
           "status": "online",
-          "servers": 1421,
-          "last_seen": "2026-12-06",
+          "servers": 1428,
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -553,10 +551,10 @@
             "key": "Av3M99"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 7,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.333networks.com",
@@ -568,10 +566,10 @@
             "key": "Av3M99"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 7,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -583,10 +581,10 @@
             "key": "Av3M99"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 7,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -598,10 +596,10 @@
             "key": "Av3M99"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 7,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -613,10 +611,10 @@
             "key": "Av3M99"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 7,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -632,8 +630,8 @@
           "servers": null,
           "last_seen": "2026-10-24",
           "check_error": "validation-rejected",
-          "last_checked": "2026-12-06",
-          "failed_checks": 2
+          "last_checked": "2026-12-07",
+          "failed_checks": 3
         },
         {
           "host": "master.fragaholic.com",
@@ -647,8 +645,8 @@
           "official": false,
           "status": "online",
           "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -663,8 +661,8 @@
           "official": false,
           "status": "online",
           "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -678,8 +676,8 @@
           "official": false,
           "status": "online",
           "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -693,8 +691,8 @@
           "official": false,
           "status": "online",
           "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -708,8 +706,8 @@
           "official": false,
           "status": "online",
           "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -723,11 +721,10 @@
             "label": "GameSpy"
           },
           "official": false,
-          "status": "no-response",
-          "servers": null,
-          "last_seen": "2026-11-20",
-          "last_checked": "2026-11-28",
-          "check_error": "query-failed"
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -769,10 +766,10 @@
             "protocol": 65577
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 24,
+          "last_seen": "2026-12-07",
+          "servers": 25,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -790,9 +787,9 @@
           },
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -805,9 +802,9 @@
           },
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -820,9 +817,9 @@
           },
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -835,9 +832,9 @@
           },
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -851,8 +848,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -867,8 +864,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -882,8 +879,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -897,8 +894,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -912,8 +909,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -960,9 +957,9 @@
           },
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -975,9 +972,9 @@
           },
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -990,9 +987,9 @@
           },
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -1005,9 +1002,9 @@
           },
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -1021,8 +1018,8 @@
           "official": false,
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -1036,9 +1033,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 4,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -1052,8 +1049,8 @@
           "official": false,
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -1067,8 +1064,8 @@
           "official": false,
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -1082,8 +1079,8 @@
           "official": false,
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -1100,10 +1097,10 @@
             "key": "AdN3L9"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -1115,10 +1112,10 @@
             "key": "AdN3L9"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -1130,10 +1127,10 @@
             "key": "AdN3L9"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -1145,10 +1142,10 @@
             "key": "AdN3L9"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -1161,9 +1158,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 6,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -1177,8 +1174,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -1193,8 +1190,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -1208,8 +1205,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -1223,8 +1220,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -1238,8 +1235,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -1285,10 +1282,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 86,
+          "last_seen": "2026-12-07",
+          "servers": 88,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -1303,8 +1300,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -1321,10 +1318,10 @@
             "key": "2iuCAS"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -1336,10 +1333,10 @@
             "key": "2iuCAS"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -1351,10 +1348,10 @@
             "key": "2iuCAS"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -1366,10 +1363,10 @@
             "key": "2iuCAS"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -1383,8 +1380,8 @@
           "official": false,
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -1398,8 +1395,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -1414,8 +1411,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -1429,8 +1426,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -1444,8 +1441,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -1459,8 +1456,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.maraakate.org",
@@ -1474,8 +1471,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -1520,8 +1517,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -1540,8 +1537,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Only master.maraakate.org is known to list HeXenWorld servers. It is a GameSpy-compatible master run by Maraakate, and publishes its list at http://maraakate.org/gamespy/, which is where the count comes from. The original HexenWorld master at hexenworld.org no longer resolves.",
@@ -1591,10 +1588,10 @@
             "key": "y5Ei7C"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -1606,10 +1603,10 @@
             "key": "y5Ei7C"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -1621,10 +1618,10 @@
             "key": "y5Ei7C"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -1660,10 +1657,10 @@
             "key": "QFWxY2"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 30,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -1675,10 +1672,10 @@
             "key": "QFWxY2"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 30,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -1690,10 +1687,10 @@
             "key": "QFWxY2"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 30,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -1705,10 +1702,10 @@
             "key": "QFWxY2"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 30,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -1722,8 +1719,8 @@
           "official": false,
           "status": "online",
           "servers": 30,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -1738,8 +1735,8 @@
           "official": false,
           "status": "online",
           "servers": 30,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -1753,8 +1750,8 @@
           "official": false,
           "status": "online",
           "servers": 30,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -1768,8 +1765,8 @@
           "official": false,
           "status": "online",
           "servers": 30,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -1783,8 +1780,8 @@
           "official": false,
           "status": "online",
           "servers": 30,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.maraakate.org",
@@ -1797,9 +1794,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 34,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 35,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -1830,9 +1827,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 35,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 36,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -1860,10 +1857,10 @@
             "jq": ".list | length"
           },
           "status": "online",
-          "servers": 466,
-          "last_seen": "2026-12-06",
+          "servers": 460,
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -1881,10 +1878,10 @@
             "key": "M5Fdwc"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 240,
+          "last_seen": "2026-12-07",
+          "servers": 250,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -1896,10 +1893,10 @@
             "key": "M5Fdwc"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 246,
+          "last_seen": "2026-12-07",
+          "servers": 258,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -1911,10 +1908,10 @@
             "key": "M5Fdwc"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 247,
+          "last_seen": "2026-12-07",
+          "servers": 255,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -1926,10 +1923,10 @@
             "key": "M5Fdwc"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 194,
+          "last_seen": "2026-12-07",
+          "servers": 193,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -1942,9 +1939,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 142,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 138,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -1957,9 +1954,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 239,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 249,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -1973,9 +1970,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 240,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 247,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -1988,9 +1985,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 243,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 253,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -2003,9 +2000,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 238,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 248,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -2018,9 +2015,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 247,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 248,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -2050,9 +2047,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 228,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 253,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gametir.com",
@@ -2065,9 +2062,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 226,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 252,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -2101,10 +2098,10 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 37,
-          "last_seen": "2026-12-06",
+          "servers": 48,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -2116,10 +2113,10 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 36,
-          "last_seen": "2026-12-06",
+          "servers": 46,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -2131,10 +2128,10 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 35,
-          "last_seen": "2026-12-06",
+          "servers": 40,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -2146,10 +2143,10 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 32,
-          "last_seen": "2026-12-06",
+          "servers": 35,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -2162,9 +2159,9 @@
           },
           "status": "online",
           "servers": 34,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -2177,9 +2174,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 38,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 48,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -2193,9 +2190,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 35,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 44,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -2208,9 +2205,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 37,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 49,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -2223,9 +2220,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 36,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 41,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -2238,9 +2235,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 36,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 46,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.x-null.net",
@@ -2253,9 +2250,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 37,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 48,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gametir.com",
@@ -2268,9 +2265,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 37,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 48,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -2298,10 +2295,10 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 61,
-          "last_seen": "2026-12-06",
+          "servers": 60,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -2313,10 +2310,10 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 60,
-          "last_seen": "2026-12-06",
+          "servers": 59,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -2329,9 +2326,9 @@
           },
           "status": "online",
           "servers": 59,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -2343,10 +2340,10 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 57,
-          "last_seen": "2026-12-06",
+          "servers": 56,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -2358,10 +2355,10 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 60,
-          "last_seen": "2026-12-06",
+          "servers": 59,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -2374,9 +2371,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 61,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 60,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -2390,9 +2387,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 67,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 66,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -2405,9 +2402,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 60,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 59,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -2421,8 +2418,8 @@
           "official": false,
           "status": "online",
           "servers": 59,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -2435,9 +2432,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 59,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 58,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.x-null.net",
@@ -2450,9 +2447,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 61,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 60,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gametir.com",
@@ -2465,9 +2462,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 61,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 60,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -2494,10 +2491,10 @@
             "key": "g3H6eR"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 1,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -2509,10 +2506,10 @@
             "key": "g3H6eR"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 1,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -2524,10 +2521,10 @@
             "key": "g3H6eR"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 1,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -2539,10 +2536,10 @@
             "key": "g3H6eR"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 1,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -2556,8 +2553,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -2572,8 +2569,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -2587,8 +2584,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -2602,8 +2599,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -2617,8 +2614,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -2653,10 +2650,10 @@
             "key": "zEh7ir"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 1,
+          "last_seen": "2026-12-07",
+          "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.oldunreal.com",
@@ -2668,10 +2665,10 @@
             "key": "zEh7ir"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 1,
+          "last_seen": "2026-12-07",
+          "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -2683,10 +2680,10 @@
             "key": "zEh7ir"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 1,
+          "last_seen": "2026-12-07",
+          "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -2698,10 +2695,10 @@
             "key": "zEh7ir"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 1,
+          "last_seen": "2026-12-07",
+          "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -2713,10 +2710,10 @@
             "key": "zEh7ir"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 1,
+          "last_seen": "2026-12-07",
+          "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -2729,9 +2726,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 0,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -2745,9 +2742,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 0,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -2760,9 +2757,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 0,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -2775,9 +2772,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 0,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -2790,9 +2787,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 0,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -2829,10 +2826,10 @@
             "label": "Nexuiz"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 16,
+          "last_seen": "2026-12-07",
+          "servers": 17,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "dpmaster.tchr.no",
@@ -2848,9 +2845,9 @@
           "last_seen": "2026-10-27",
           "servers": null,
           "official": false,
-          "last_checked": "2026-12-06",
+          "last_checked": "2026-12-07",
           "check_error": "no-reply",
-          "failed_checks": 2
+          "failed_checks": 3
         },
         {
           "host": "dpm.dpmaster.org",
@@ -2865,8 +2862,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project."
@@ -2882,10 +2879,10 @@
             "port": 15000
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 150,
+          "last_seen": "2026-12-07",
+          "servers": 151,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master2.odamex.net",
@@ -2895,10 +2892,10 @@
             "port": 15000
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 150,
+          "last_seen": "2026-12-07",
+          "servers": 151,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -2915,10 +2912,10 @@
             "label": "OpenArena"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 105,
+          "last_seen": "2026-12-07",
+          "servers": 106,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.ioquake3.org",
@@ -2930,10 +2927,10 @@
             "label": "OpenArena"
           },
           "status": "online",
-          "servers": 63,
-          "last_seen": "2026-12-06",
+          "servers": 67,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "dpmaster.deathmask.net is OpenArena's built-in default master (sv_master1). It is run by a community admin, not by the OpenArena project."
@@ -2951,10 +2948,10 @@
             "key": "yw3R9c"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 57,
+          "last_seen": "2026-12-07",
+          "servers": 53,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -2966,10 +2963,10 @@
             "key": "yw3R9c"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 48,
+          "last_seen": "2026-12-07",
+          "servers": 51,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -2981,10 +2978,10 @@
             "key": "yw3R9c"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 50,
+          "last_seen": "2026-12-07",
+          "servers": 51,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -2996,10 +2993,10 @@
             "key": "yw3R9c"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 21,
+          "last_seen": "2026-12-07",
+          "servers": 11,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -3012,9 +3009,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 57,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 55,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -3028,9 +3025,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 50,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 49,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -3043,9 +3040,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 51,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 40,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -3058,9 +3055,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 49,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 40,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -3073,9 +3070,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 48,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 44,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -3104,9 +3101,9 @@
           },
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -3124,10 +3121,10 @@
             "label": "Quake (DarkPlaces)"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 25,
+          "last_seen": "2026-12-07",
+          "servers": 27,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "dpmaster.tchr.no",
@@ -3143,9 +3140,9 @@
           "last_seen": "2026-10-27",
           "servers": null,
           "official": false,
-          "last_checked": "2026-12-06",
+          "last_checked": "2026-12-07",
           "check_error": "no-reply",
-          "failed_checks": 2
+          "failed_checks": 3
         },
         {
           "host": "dpm.dpmaster.org",
@@ -3159,9 +3156,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 2,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project."
@@ -3177,10 +3174,10 @@
             "port": 27900
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 116,
+          "last_seen": "2026-12-07",
+          "servers": 122,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.maraakate.org",
@@ -3193,9 +3190,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 429,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 427,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.itbacon.com",
@@ -3206,9 +3203,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 27,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 28,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -3245,10 +3242,10 @@
             ]
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 964,
+          "last_seen": "2026-12-07",
+          "servers": 944,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master0.excessiveplus.net",
@@ -3263,10 +3260,10 @@
             ]
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 248,
+          "last_seen": "2026-12-07",
+          "servers": 243,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "dpmaster.deathmask.net",
@@ -3281,10 +3278,10 @@
             ]
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 216,
+          "last_seen": "2026-12-07",
+          "servers": 208,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.maverickservers.com",
@@ -3299,10 +3296,10 @@
             ]
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 502,
+          "last_seen": "2026-12-07",
+          "servers": 485,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.quake3arena.com",
@@ -3317,10 +3314,10 @@
             ]
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 1054,
+          "last_seen": "2026-12-07",
+          "servers": 1052,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.huxxer.de",
@@ -3336,9 +3333,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 84,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 86,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -3363,10 +3360,10 @@
             "protocol": 131157
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 28,
+          "last_seen": "2026-12-07",
+          "servers": 24,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.quakehub.net",
@@ -3378,9 +3375,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 19,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 16,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "master.quakehub.net runs the open-source quakehub-q4master (https://github.com/booskibro/quakehub-q4master) and relays client authorisation to id's master, so connecting still works. Players set it with seta net_master0, the only slot the client reads for its server list; server operators use net_master1 to net_master4."
@@ -3399,9 +3396,9 @@
           "last_seen": "2026-12-04",
           "servers": null,
           "official": false,
-          "last_checked": "2026-12-06",
+          "last_checked": "2026-12-07",
           "check_error": "no-reply",
-          "failed_checks": 2
+          "failed_checks": 3
         },
         {
           "host": "qwmaster.fodquake.net",
@@ -3414,9 +3411,9 @@
           "last_seen": "2026-12-04",
           "servers": null,
           "official": false,
-          "last_checked": "2026-12-06",
+          "last_checked": "2026-12-07",
           "check_error": "no-reply",
-          "failed_checks": 2
+          "failed_checks": 3
         },
         {
           "host": "master.maraakate.org",
@@ -3429,9 +3426,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 605,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 603,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -3461,10 +3458,10 @@
             "label": "Return to Castle Wolfenstein"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 119,
+          "last_seen": "2026-12-07",
+          "servers": 123,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "dpmaster.deathmask.net",
@@ -3479,10 +3476,10 @@
             "label": "Return to Castle Wolfenstein"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 51,
+          "last_seen": "2026-12-07",
+          "servers": 55,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "wolfmaster.s4ndmod.com",
@@ -3497,10 +3494,10 @@
             "label": "Return to Castle Wolfenstein"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 158,
+          "last_seen": "2026-12-07",
+          "servers": 188,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -3526,10 +3523,10 @@
             "key": "BnA4a3"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 33,
+          "last_seen": "2026-12-07",
+          "servers": 34,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -3541,10 +3538,10 @@
             "key": "BnA4a3"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 33,
+          "last_seen": "2026-12-07",
+          "servers": 34,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -3556,10 +3553,10 @@
             "key": "BnA4a3"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 33,
+          "last_seen": "2026-12-07",
+          "servers": 34,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -3571,10 +3568,10 @@
             "key": "BnA4a3"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 33,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -3587,9 +3584,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 5,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -3602,9 +3599,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 33,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 34,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -3618,9 +3615,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 33,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 34,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -3633,9 +3630,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 33,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 34,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -3648,9 +3645,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 33,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 34,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -3663,9 +3660,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 33,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 34,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -3720,10 +3717,10 @@
             "jq": "length"
           },
           "status": "online",
-          "servers": 1387,
-          "last_seen": "2026-12-06",
+          "servers": 1384,
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -3738,10 +3735,10 @@
             "port": 28787
           },
           "status": "online",
-          "servers": 63,
-          "last_seen": "2026-12-06",
+          "servers": 61,
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -3758,10 +3755,10 @@
             "key": "AKbna4"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 42,
+          "last_seen": "2026-12-07",
+          "servers": 43,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -3773,10 +3770,10 @@
             "key": "AKbna4"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 42,
+          "last_seen": "2026-12-07",
+          "servers": 43,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -3788,10 +3785,10 @@
             "key": "AKbna4"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 42,
+          "last_seen": "2026-12-07",
+          "servers": 43,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -3803,10 +3800,10 @@
             "key": "AKbna4"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 41,
+          "last_seen": "2026-12-07",
+          "servers": 43,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -3819,9 +3816,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 41,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 43,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -3835,9 +3832,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 43,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 42,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -3850,9 +3847,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 42,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 43,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -3865,9 +3862,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 41,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 43,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -3880,9 +3877,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 41,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 42,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -3917,10 +3914,10 @@
             "key": "AKbna4"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 81,
+          "last_seen": "2026-12-07",
+          "servers": 88,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -3932,10 +3929,10 @@
             "key": "AKbna4"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 78,
+          "last_seen": "2026-12-07",
+          "servers": 87,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -3947,10 +3944,10 @@
             "key": "AKbna4"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 78,
+          "last_seen": "2026-12-07",
+          "servers": 88,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -3962,10 +3959,10 @@
             "key": "AKbna4"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 69,
+          "last_seen": "2026-12-07",
+          "servers": 81,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -3979,8 +3976,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -3993,9 +3990,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 81,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 88,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -4009,9 +4006,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 77,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 79,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -4024,9 +4021,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 78,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 86,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -4039,9 +4036,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 79,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 86,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -4054,9 +4051,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 78,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 83,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -4108,10 +4105,10 @@
             "label": "Smokin' Guns"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 8,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -4129,9 +4126,9 @@
           },
           "status": "online",
           "servers": 65,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -4148,10 +4145,10 @@
             "key": "iVn3a3"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 32,
+          "last_seen": "2026-12-07",
+          "servers": 31,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -4163,10 +4160,10 @@
             "key": "iVn3a3"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 32,
+          "last_seen": "2026-12-07",
+          "servers": 31,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -4178,10 +4175,10 @@
             "key": "iVn3a3"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 32,
+          "last_seen": "2026-12-07",
+          "servers": 31,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -4193,10 +4190,10 @@
             "key": "iVn3a3"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 32,
+          "last_seen": "2026-12-07",
+          "servers": 31,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -4209,9 +4206,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 32,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 31,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -4225,9 +4222,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 32,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 31,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -4240,9 +4237,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 32,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 31,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -4255,9 +4252,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 32,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 31,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -4270,9 +4267,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 32,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 31,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -4324,10 +4321,10 @@
             "label": "Soldier of Fortune II"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 55,
+          "last_seen": "2026-12-07",
+          "servers": 54,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.333networks.com",
@@ -4339,10 +4336,10 @@
             "key": "F8vZed"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -4354,10 +4351,10 @@
             "key": "F8vZed"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -4370,10 +4367,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -4386,10 +4383,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -4403,8 +4400,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -4419,8 +4416,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -4434,8 +4431,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -4449,8 +4446,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -4464,8 +4461,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -4500,9 +4497,9 @@
           },
           "status": "online",
           "servers": 6,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.stef2.daggolin.de",
@@ -4515,9 +4512,9 @@
           },
           "status": "online",
           "servers": 6,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "ef2master.sfu-server.de",
@@ -4530,9 +4527,9 @@
           },
           "status": "online",
           "servers": 6,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "The game needs the community master server patch (or a hosts file entry for ef2master.activision.com) to use these masters. EF2 masters listen on UDP 29250 and answer getservers with protocol 66. master.hazardmodding.com and master.stef2.daggolin.de are the same master at 51.75.78.236; ef2master.sfu-server.de is the SFU clan's master.",
@@ -4558,10 +4555,10 @@
             "label": "Star Trek: Voyager Elite Force"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 29,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.stvef.org",
@@ -4573,10 +4570,10 @@
             "label": "Star Trek: Voyager Elite Force"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 26,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "efmaster.tjps.eu",
@@ -4588,10 +4585,10 @@
             "label": "Star Trek: Voyager Elite Force"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 27,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -4620,10 +4617,10 @@
             "label": "Star Wars Jedi Knight II: Jedi Outcast"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 60,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.jkhub.org",
@@ -4638,10 +4635,10 @@
             "label": "Star Wars Jedi Knight II: Jedi Outcast"
           },
           "status": "online",
-          "servers": 77,
-          "last_seen": "2026-12-06",
+          "servers": 71,
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.ouned.de",
@@ -4658,8 +4655,8 @@
           "official": false,
           "status": "online",
           "servers": 60,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -4688,10 +4685,10 @@
             "label": "Star Wars Jedi Knight: Jedi Academy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 256,
+          "last_seen": "2026-12-07",
+          "servers": 253,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.jk2mv.org",
@@ -4707,9 +4704,9 @@
           },
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -4734,9 +4731,9 @@
           },
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -4753,10 +4750,10 @@
             "label": "Tremulous"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 7,
+          "last_seen": "2026-12-07",
+          "servers": 11,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -4774,9 +4771,9 @@
           },
           "status": "online",
           "servers": 26,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -4793,10 +4790,10 @@
             "key": "RWd3BG"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -4808,10 +4805,10 @@
             "key": "RWd3BG"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -4823,10 +4820,10 @@
             "key": "RWd3BG"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -4838,10 +4835,10 @@
             "key": "RWd3BG"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -4855,8 +4852,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -4871,8 +4868,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -4886,8 +4883,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -4901,8 +4898,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -4916,8 +4913,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -4961,10 +4958,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 94,
+          "last_seen": "2026-12-07",
+          "servers": 83,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.hypercoop.tk",
@@ -4976,10 +4973,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 79,
+          "last_seen": "2026-12-07",
+          "servers": 71,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -4991,10 +4988,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 94,
+          "last_seen": "2026-12-07",
+          "servers": 84,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -5006,10 +5003,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 90,
+          "last_seen": "2026-12-07",
+          "servers": 83,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -5021,10 +5018,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 93,
+          "last_seen": "2026-12-07",
+          "servers": 84,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -5037,10 +5034,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 92,
+          "last_seen": "2026-12-07",
+          "servers": 85,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -5052,10 +5049,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 91,
+          "last_seen": "2026-12-07",
+          "servers": 83,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -5067,10 +5064,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 85,
+          "last_seen": "2026-12-07",
+          "servers": 84,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.exsurge.net",
@@ -5082,10 +5079,10 @@
             "key": "DAncRK"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -5099,8 +5096,8 @@
           "official": false,
           "status": "online",
           "servers": 62,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -5113,9 +5110,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 92,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 83,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -5128,9 +5125,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 93,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 84,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.333networks.com",
@@ -5143,9 +5140,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 92,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 83,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -5242,9 +5239,9 @@
           },
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -5257,9 +5254,9 @@
           },
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -5272,9 +5269,9 @@
           },
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -5287,9 +5284,9 @@
           },
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "utmaster.openspy.net",
@@ -5304,8 +5301,8 @@
           "official": false,
           "status": "online",
           "servers": 11,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -5319,8 +5316,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -5335,8 +5332,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -5350,8 +5347,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -5365,8 +5362,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -5380,8 +5377,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -5416,10 +5413,10 @@
             "key": "y5rP9m"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -5432,10 +5429,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -5448,10 +5445,10 @@
             "label": "GameSpy"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 3,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "ut2004master.333networks.com",
@@ -5462,10 +5459,10 @@
             "label": "UT2004"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 650,
+          "last_seen": "2026-12-07",
+          "servers": 639,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "ut2004master.errorist.eu",
@@ -5476,10 +5473,10 @@
             "label": "UT2004"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 611,
+          "last_seen": "2026-12-07",
+          "servers": 607,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "ut2004master.gonespy.com",
@@ -5490,10 +5487,10 @@
             "label": "UT2004"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 603,
+          "last_seen": "2026-12-07",
+          "servers": 599,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "utmaster.openspy.net",
@@ -5505,9 +5502,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 671,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 623,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -5521,8 +5518,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -5537,8 +5534,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -5552,8 +5549,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -5567,8 +5564,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -5582,8 +5579,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -5627,10 +5624,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 918,
+          "last_seen": "2026-12-07",
+          "servers": 921,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -5642,10 +5639,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 911,
+          "last_seen": "2026-12-07",
+          "servers": 916,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -5657,10 +5654,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 913,
+          "last_seen": "2026-12-07",
+          "servers": 917,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.oldunreal.com",
@@ -5672,10 +5669,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 913,
+          "last_seen": "2026-12-07",
+          "servers": 917,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -5687,10 +5684,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 909,
+          "last_seen": "2026-12-07",
+          "servers": 915,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -5702,10 +5699,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 914,
+          "last_seen": "2026-12-07",
+          "servers": 919,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -5718,10 +5715,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 909,
+          "last_seen": "2026-12-07",
+          "servers": 918,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -5733,10 +5730,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 914,
+          "last_seen": "2026-12-07",
+          "servers": 917,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -5748,10 +5745,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 914,
+          "last_seen": "2026-12-07",
+          "servers": 913,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.exsurge.net",
@@ -5763,10 +5760,10 @@
             "key": "Z5Nfb0"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 0,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -5779,9 +5776,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 532,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 528,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -5794,9 +5791,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 914,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 921,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -5826,9 +5823,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 797,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 799,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -5924,10 +5921,10 @@
             "label": "Urban Terror"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 263,
+          "last_seen": "2026-12-07",
+          "servers": 270,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master2.urbanterror.info",
@@ -5939,10 +5936,10 @@
             "label": "Urban Terror"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 262,
+          "last_seen": "2026-12-07",
+          "servers": 270,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -5959,10 +5956,10 @@
             "jq": ".data | length"
           },
           "status": "online",
-          "servers": 2385,
-          "last_seen": "2026-12-06",
+          "servers": 2420,
+          "last_seen": "2026-12-07",
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -5983,10 +5980,10 @@
             "label": "Warfork"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 90,
+          "last_seen": "2026-12-07",
+          "servers": 83,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master1.forbidden.gg",
@@ -6002,9 +5999,9 @@
             "label": "Warfork"
           },
           "status": "online",
-          "servers": 90,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 83,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -6031,10 +6028,10 @@
             "label": "Warsow"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 22,
+          "last_seen": "2026-12-07",
+          "servers": 23,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "dpmaster.tchr.no",
@@ -6050,9 +6047,9 @@
           "last_seen": "2026-10-27",
           "servers": null,
           "official": false,
-          "last_checked": "2026-12-06",
+          "last_checked": "2026-12-07",
           "check_error": "no-reply",
-          "failed_checks": 2
+          "failed_checks": 3
         }
       ]
     },
@@ -6069,10 +6066,10 @@
             "key": "RSSSpA"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 8,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.errorist.eu",
@@ -6084,10 +6081,10 @@
             "key": "RSSSpA"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 9,
+          "last_seen": "2026-12-07",
+          "servers": 8,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.gonespy.com",
@@ -6099,10 +6096,10 @@
             "key": "RSSSpA"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 9,
+          "last_seen": "2026-12-07",
+          "servers": 8,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.newbiesplayground.net",
@@ -6114,10 +6111,10 @@
             "key": "RSSSpA"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 8,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.fragaholic.com",
@@ -6131,8 +6128,8 @@
           "official": false,
           "status": "online",
           "servers": 8,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master-au.unrealarchive.org",
@@ -6146,9 +6143,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 9,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 8,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.noccer.de",
@@ -6161,9 +6158,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 9,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 8,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.eatsleeput.com",
@@ -6176,9 +6173,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 9,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 8,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.frag-net.com",
@@ -6191,9 +6188,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 9,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 8,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -6239,10 +6236,10 @@
             "label": "Wolfenstein: Enemy Territory"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 497,
+          "last_seen": "2026-12-07",
+          "servers": 508,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "wolfmaster.idsoftware.com",
@@ -6257,10 +6254,10 @@
             "label": "Wolfenstein: Enemy Territory"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 70,
+          "last_seen": "2026-12-07",
+          "servers": 69,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.etlegacy.com",
@@ -6275,10 +6272,10 @@
             "label": "Wolfenstein: Enemy Territory"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 379,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -6319,10 +6316,10 @@
             "label": "World of Padman"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
+          "last_seen": "2026-12-07",
           "servers": 8,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.worldofpadman.com",
@@ -6337,8 +6334,8 @@
           "official": true,
           "status": "online",
           "servers": 8,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Servers on World of Padman 1.7 report protocol 72, which is what these masters are checked with. https://worldofpadman.net/en/servers/ shows the same servers."
@@ -6357,10 +6354,10 @@
             "label": "Xonotic"
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 303,
+          "last_seen": "2026-12-07",
+          "servers": 301,
           "official": false,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         },
         {
           "host": "dpmaster.tchr.no",
@@ -6376,9 +6373,9 @@
           "last_seen": "2026-10-27",
           "servers": null,
           "official": false,
-          "last_checked": "2026-12-06",
+          "last_checked": "2026-12-07",
           "check_error": "no-reply",
-          "failed_checks": 2
+          "failed_checks": 3
         },
         {
           "host": "dpm.dpmaster.org",
@@ -6392,9 +6389,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 271,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 266,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project."
@@ -6410,10 +6407,10 @@
             "port": 15300
           },
           "status": "online",
-          "last_seen": "2026-12-06",
-          "servers": 733,
+          "last_seen": "2026-12-07",
+          "servers": 734,
           "official": true,
-          "last_checked": "2026-12-06"
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6434,8 +6431,8 @@
           "official": false,
           "status": "online",
           "servers": 11,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6455,9 +6452,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 12,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 13,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6477,9 +6474,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 6,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 5,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6499,9 +6496,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 4,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6522,8 +6519,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6544,8 +6541,8 @@
           "official": false,
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6566,8 +6563,8 @@
           "official": false,
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6587,9 +6584,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 3,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6610,8 +6607,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6631,9 +6628,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 2,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6654,8 +6651,8 @@
           "official": false,
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6676,8 +6673,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6697,9 +6694,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 20,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 15,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6719,9 +6716,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 5,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 1,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6741,9 +6738,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 10,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 8,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6763,9 +6760,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 12,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 11,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6786,8 +6783,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6808,8 +6805,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6830,8 +6827,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6852,8 +6849,8 @@
           "official": false,
           "status": "online",
           "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6873,9 +6870,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 5,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 4,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -6914,8 +6911,8 @@
           "official": false,
           "status": "online",
           "servers": 10,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6935,9 +6932,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 3,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6958,8 +6955,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -6980,8 +6977,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7002,8 +6999,8 @@
           "official": false,
           "status": "online",
           "servers": 11,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7023,9 +7020,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 9,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 10,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7045,9 +7042,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 4,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 2,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7067,9 +7064,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 1,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7090,8 +7087,8 @@
           "official": false,
           "status": "online",
           "servers": 8,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7112,8 +7109,8 @@
           "official": false,
           "status": "online",
           "servers": 39,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7134,8 +7131,8 @@
           "official": false,
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7154,9 +7151,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 52,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 54,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -7171,8 +7168,8 @@
           "official": false,
           "status": "online",
           "servers": 50,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7192,8 +7189,8 @@
           "official": false,
           "status": "online",
           "servers": 15,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -7208,8 +7205,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7228,9 +7225,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 22,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 20,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -7245,8 +7242,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7268,9 +7265,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 54,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 56,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "46.28.109.117",
@@ -7286,9 +7283,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 54,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 56,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master.openspy.net",
@@ -7302,9 +7299,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 35,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 37,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7321,8 +7318,8 @@
           "official": true,
           "status": "online",
           "servers": 12,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7342,8 +7339,8 @@
           "official": false,
           "status": "online",
           "servers": 14,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "gsm.qtracker.com",
@@ -7359,8 +7356,8 @@
           "official": false,
           "status": "online",
           "servers": 0,
-          "last_seen": "2026-11-28",
-          "last_checked": "2026-11-28"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7380,8 +7377,8 @@
           "official": false,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7400,9 +7397,9 @@
           "status": "no-response",
           "servers": null,
           "last_seen": "2026-12-04",
-          "last_checked": "2026-12-06",
+          "last_checked": "2026-12-07",
           "check_error": "no-reply",
-          "failed_checks": 2
+          "failed_checks": 3
         },
         {
           "host": "t1m1.masters.tribesmasterserver.com",
@@ -7416,8 +7413,8 @@
           "servers": null,
           "last_seen": null,
           "check_error": "no-reply",
-          "last_checked": "2026-12-06",
-          "failed_checks": 2
+          "last_checked": "2026-12-07",
+          "failed_checks": 3
         },
         {
           "host": "t1m1.tribes0.com",
@@ -7431,8 +7428,8 @@
           "servers": null,
           "last_seen": null,
           "check_error": "no-reply",
-          "last_checked": "2026-12-06",
-          "failed_checks": 2
+          "last_checked": "2026-12-07",
+          "failed_checks": 3
         }
       ],
       "retired": [
@@ -7500,9 +7497,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 36,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 39,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7520,9 +7517,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 91,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 93,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master2.won2.steamlessproject.nl",
@@ -7534,9 +7531,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 91,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 93,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master3.won2.steamlessproject.nl",
@@ -7548,9 +7545,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 93,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 92,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         },
         {
           "host": "master4.won2.steamlessproject.nl",
@@ -7562,9 +7559,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 93,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 92,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "retired": [
@@ -7590,9 +7587,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 288,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 287,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7609,9 +7606,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 184,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 178,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7628,9 +7625,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 112,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 105,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7647,9 +7644,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 12,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 11,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7666,9 +7663,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 55,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 57,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7687,9 +7684,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 214,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 231,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7709,9 +7706,9 @@
           },
           "official": false,
           "status": "online",
-          "servers": 132,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 133,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ]
     },
@@ -7728,9 +7725,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 15907,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 14960,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 251570)."
@@ -7749,8 +7746,8 @@
           "official": true,
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 977050)."
@@ -7768,9 +7765,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 839,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 837,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 270880)."
@@ -7788,9 +7785,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 25756,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 27538,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 346110)."
@@ -7808,9 +7805,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 3866,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 3805,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 107410)."
@@ -7828,9 +7825,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 464,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 453,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 602960)."
@@ -7848,9 +7845,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 4,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 632730)."
@@ -7868,9 +7865,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 49,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 48,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 362890)."
@@ -7888,9 +7885,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 5,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 3,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 225600)."
@@ -7908,9 +7905,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 15,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 14,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 346330)."
@@ -7928,9 +7925,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 5,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 6,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 366090)."
@@ -7948,9 +7945,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 3003,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 2930,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 1621690)."
@@ -7968,9 +7965,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 82430,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 70581,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 10)."
@@ -7988,9 +7985,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 43294,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 41649,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 730)."
@@ -8008,9 +8005,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 467,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 424,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 80)."
@@ -8028,9 +8025,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 40488,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 39370,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 240)."
@@ -8048,9 +8045,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 163,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 166,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 30)."
@@ -8068,9 +8065,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 201,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 208,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 300)."
@@ -8088,9 +8085,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 88,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 86,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 1088090)."
@@ -8108,9 +8105,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 51,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 48,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 447820)."
@@ -8128,9 +8125,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 46326,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 45396,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 221100)."
@@ -8148,9 +8145,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 36,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 35,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 40)."
@@ -8169,8 +8166,8 @@
           "official": true,
           "status": "online",
           "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 317360)."
@@ -8188,9 +8185,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 12,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 11,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17580)."
@@ -8209,8 +8206,8 @@
           "official": true,
           "status": "online",
           "servers": 15,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17740)."
@@ -8228,9 +8225,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1737,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 1723,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 227300)."
@@ -8248,9 +8245,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 67,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 112,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 265630)."
@@ -8268,9 +8265,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 5681,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 5464,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 4000)."
@@ -8288,9 +8285,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 312,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 303,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 320)."
@@ -8308,9 +8305,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 26,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 22,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 360)."
@@ -8328,9 +8325,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1563,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 1565,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 70)."
@@ -8348,9 +8345,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 53,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 50,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 50)."
@@ -8369,8 +8366,8 @@
           "official": true,
           "status": "online",
           "servers": 3,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 1766060)."
@@ -8388,9 +8385,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 562,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 555,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 581320)."
@@ -8408,9 +8405,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 9,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 7,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 869480)."
@@ -8429,8 +8426,8 @@
           "official": true,
           "status": "online",
           "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 259080)."
@@ -8448,9 +8445,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 417,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 489,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 1250)."
@@ -8468,9 +8465,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1319,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 1317,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 232090)."
@@ -8488,9 +8485,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 17769,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 17023,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 550)."
@@ -8508,9 +8505,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 84,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 81,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 4920)."
@@ -8528,9 +8525,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 356,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 343,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 224260)."
@@ -8549,8 +8546,8 @@
           "official": true,
           "status": "online",
           "servers": 2,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 310110)."
@@ -8569,8 +8566,8 @@
           "official": true,
           "status": "online",
           "servers": 7,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17710)."
@@ -8588,9 +8585,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 34,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 32,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17570)."
@@ -8608,9 +8605,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 39,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 34,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 736220)."
@@ -8628,9 +8625,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 20836,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 19146,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 108600)."
@@ -8648,9 +8645,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 981,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 995,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 282440)."
@@ -8668,9 +8665,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 22,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 20,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 60)."
@@ -8688,9 +8685,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 11312,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 11321,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 252490)."
@@ -8708,9 +8705,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 2032,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 2020,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 2646460)."
@@ -8728,9 +8725,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 44,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 41,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 541300)."
@@ -8748,9 +8745,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 354,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 357,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 225840)."
@@ -8768,9 +8765,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 2018,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 2084,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 440)."
@@ -8788,9 +8785,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 109,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 81,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 3545060)."
@@ -8808,9 +8805,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 162,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 165,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 20)."
@@ -8828,9 +8825,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 54,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 57,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 2285150)."
@@ -8848,9 +8845,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1861,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 1682,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 304930)."
@@ -8868,9 +8865,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 19137,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 18856,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 892970)."
@@ -8888,9 +8885,9 @@
           },
           "official": true,
           "status": "online",
-          "servers": 28,
-          "last_seen": "2026-12-06",
-          "last_checked": "2026-12-06"
+          "servers": 31,
+          "last_seen": "2026-12-07",
+          "last_checked": "2026-12-07"
         }
       ],
       "notes": "Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17500)."
