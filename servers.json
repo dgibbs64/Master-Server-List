@@ -74,24 +74,6 @@
           "servers": 91,
           "official": false,
           "last_checked": "2026-12-16"
-        },
-        {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "bfield1942",
-            "key": "HpWx9z",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
         }
       ],
       "retired": [
@@ -100,6 +82,14 @@
           "official": false,
           "down_since": "2026-10-24",
           "reason": "Community master from bf1942.eu. The hostname resolves but did not answer a check."
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -149,24 +139,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "callofduty",
-            "key": "K3dV7n",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "gsm.qtracker.com",
           "port": 27900,
           "per_run": 2,
@@ -182,6 +154,16 @@
           "servers": 141,
           "last_seen": "2026-12-15",
           "last_checked": "2026-12-15"
+        }
+      ],
+      "retired": [
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -208,24 +190,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "callofduty2",
-            "key": "DSpIxw",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "gsm.qtracker.com",
           "port": 27900,
           "per_run": 2,
@@ -241,6 +205,16 @@
           "servers": 561,
           "last_seen": "2026-12-15",
           "last_checked": "2026-12-15"
+        }
+      ],
+      "retired": [
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -407,24 +381,6 @@
           "failed_checks": 3
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "undying",
-            "key": "      ",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "master.fragaholic.com",
           "port": 27900,
           "probe": {
@@ -522,6 +478,14 @@
           "shutdown": "2014-05-31",
           "reason": "GameSpy master that Unreal Engine 1 games list by default. GameSpy ended all hosted services.",
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ],
       "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. Masters showing no response reject Undying's registered key, so the game cannot fetch a list from them."
@@ -623,23 +587,6 @@
           "servers": 7,
           "official": false,
           "last_checked": "2026-12-16"
-        },
-        {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "deusex",
-            "key": "Av3M99"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-10-24",
-          "check_error": "dns-resolution-failed",
-          "last_checked": "2026-12-16",
-          "failed_checks": 3
         },
         {
           "host": "master.fragaholic.com",
@@ -759,6 +706,14 @@
           "down_since": "2026-10-23",
           "reason": "Moved to master.errorist.eu.",
           "replaced_by": "master.errorist.eu"
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -1155,23 +1110,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "globalops",
-            "key": "AdN3L9"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "master.fragaholic.com",
           "port": 27900,
           "probe": {
@@ -1273,6 +1211,14 @@
           "shutdown": "2014-05-31",
           "reason": "GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com.",
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -1295,24 +1241,16 @@
           "servers": 85,
           "official": true,
           "last_checked": "2026-12-16"
-        },
+        }
+      ],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "halor",
-            "key": "e4Rd9J",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -1378,23 +1316,6 @@
           "servers": 3,
           "official": false,
           "last_checked": "2026-12-16"
-        },
-        {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "heretic2",
-            "key": "2iuCAS"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
         },
         {
           "host": "master.fragaholic.com",
@@ -1511,6 +1432,14 @@
           "official": false,
           "down_since": "2026-10-23",
           "reason": "Community master. The hostname no longer resolves."
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -1941,23 +1870,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "mohaa",
-            "key": "M5Fdwc"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "master.fragaholic.com",
           "port": 27900,
           "probe": {
@@ -2095,6 +2007,14 @@
           "official": true,
           "down_since": "2026-10-24",
           "reason": "Official master from developer 2015, Inc. The hostname no longer resolves."
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -2161,23 +2081,6 @@
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
-        },
-        {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "mohaab",
-            "key": "y32FDc"
-          },
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "official": false,
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
         },
         {
           "host": "master.fragaholic.com",
@@ -2294,6 +2197,14 @@
           "shutdown": "2014-05-31",
           "reason": "GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com.",
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -2360,23 +2271,6 @@
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
-        },
-        {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "mohaas",
-            "key": "h2P1c9"
-          },
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "official": false,
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
         },
         {
           "host": "master.fragaholic.com",
@@ -2493,6 +2387,14 @@
           "shutdown": "2014-05-31",
           "reason": "GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com.",
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -3596,23 +3498,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "rune",
-            "key": "BnA4a3"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "master.fragaholic.com",
           "port": 27900,
           "probe": {
@@ -3725,6 +3610,14 @@
           "official": false,
           "down_since": "2026-10-24",
           "reason": "Community master. The hostname resolves but did not answer a check."
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -3989,23 +3882,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "serioussamse",
-            "key": "AKbna4"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "master.fragaholic.com",
           "port": 27900,
           "probe": {
@@ -4115,6 +3991,14 @@
           "down_since": "2026-10-23",
           "reason": "Moved to master.errorist.eu.",
           "replaced_by": "master.errorist.eu"
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -5111,23 +4995,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "unreal",
-            "key": "DAncRK"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "master.fragaholic.com",
           "port": 27900,
           "probe": {
@@ -5250,6 +5117,14 @@
           "down_since": "2026-10-23",
           "reason": "Secondary OldUnreal master. The hostname resolves but has not answered a check.",
           "replaced_by": "master.oldunreal.com"
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -5315,24 +5190,6 @@
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
-        },
-        {
-          "host": "utmaster.openspy.net",
-          "port": 28902,
-          "probe": {
-            "type": "http",
-            "url": "https://openspy-website.nyc3.digitaloceanspaces.com/servers.json",
-            "jq": "[.[] | select(.gamename | IN(\"ut2\")) | .servers] | add // 0",
-            "listing": false,
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-10",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
         },
         {
           "host": "master.fragaholic.com",
@@ -5427,6 +5284,16 @@
           "last_seen": "2026-12-13",
           "last_checked": "2026-12-13"
         }
+      ],
+      "retired": [
+        {
+          "host": "utmaster.openspy.net",
+          "port": 28902,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
+        }
       ]
     },
     {
@@ -5520,22 +5387,6 @@
           "servers": 563,
           "official": false,
           "last_checked": "2026-12-16"
-        },
-        {
-          "host": "utmaster.openspy.net",
-          "port": 28902,
-          "probe": {
-            "type": "ut2004",
-            "port": 28902,
-            "label": "UT2004"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
         },
         {
           "host": "master.fragaholic.com",
@@ -5638,6 +5489,14 @@
           "down_since": "2026-10-23",
           "reason": "Moved to master.errorist.eu.",
           "replaced_by": "master.errorist.eu"
+        },
+        {
+          "host": "utmaster.openspy.net",
+          "port": 28902,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ],
       "notes": "Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request."
@@ -5797,23 +5656,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "ut",
-            "key": "Z5Nfb0"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
-        {
           "host": "master.fragaholic.com",
           "port": 27900,
           "probe": {
@@ -5937,6 +5779,14 @@
           "down_since": "2026-10-23",
           "reason": "Secondary OldUnreal master. The hostname resolves but has not answered a check.",
           "replaced_by": "master.oldunreal.com"
+        },
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ],
       "notes": "OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'."
@@ -6451,506 +6301,294 @@
     },
     {
       "name": "Battlefield 2142",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "http",
-            "url": "https://openspy-website.nyc3.digitaloceanspaces.com/servers.json",
-            "jq": "[.[] | select(.gamename | IN(\"stella\")) | .servers] | add // 0",
-            "listing": false,
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-10",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Battlefield Vietnam",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "bfvietnam",
-            "key": "h2P9dJ",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Call of Juarez: Bound in Blood",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "http",
-            "url": "https://openspy-website.nyc3.digitaloceanspaces.com/servers.json",
-            "jq": "[.[] | select(.gamename | IN(\"coj2\")) | .servers] | add // 0",
-            "listing": false,
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-10",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Chaser",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "chaser",
-            "key": "Pe4W2B",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Contract J.A.C.K.",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "contractjack",
-            "key": "h3K8f2",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Crysis 2",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "capricorn",
-            "key": "8TTq4M",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Deer Hunter 2004",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "dh2004",
-            "key": "E8j4fP",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Deer Hunter 2005",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "dh2005",
-            "key": "qW56m4",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Dirt Track Racing 2",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "dtr2",
-            "key": "MIq1wW",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "F1 1999-2000 Compilation",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "f1comp",
-            "key": "g7W1P8",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "F.E.A.R.",
-      "notes": "OpenSpy is the only master listed for this game so far. Multiplayer works with the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also fixes client and server bugs. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.",
-      "masters": [
+      "notes": "Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also fixes client and server bugs. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.",
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "fear",
-            "key": "n3V8cj",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "F.E.A.R. Perseus Mandate",
-      "notes": "OpenSpy is the only master listed for this game so far. Multiplayer works with the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.",
-      "masters": [
+      "notes": "Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.",
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "fearxp2",
-            "key": "rDAg9r",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "FlatOut 2",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. Covers the retail and Zoom Platform editions, which register under different GameSpy names.",
-      "masters": [
+      "notes": "Covers the retail and Zoom Platform editions, which register under different GameSpy names.",
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "http",
-            "url": "https://openspy-website.nyc3.digitaloceanspaces.com/servers.json",
-            "jq": "[.[] | select(.gamename | IN(\"flatout2pc\", \"flatout2zp\")) | .servers] | add // 0",
-            "listing": false,
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-10",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Gore: Ultimate Soldier",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. Covers the original and Special Edition.",
-      "masters": [
+      "notes": "Covers the original and Special Edition.",
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "http",
-            "url": "https://openspy-website.nyc3.digitaloceanspaces.com/servers.json",
-            "jq": "[.[] | select(.gamename | IN(\"gore\", \"gorese\")) | .servers] | add // 0",
-            "listing": false,
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-10",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "IGI 2: Covert Strike",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.",
-      "masters": [
+      "notes": "The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.",
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "projectigi2r",
-            "key": "j4F9cY",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "James Bond 007: Nightfire",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. master.nightfirepc.com, the Nightfire community domain, points at OpenSpy.",
-      "masters": [
+      "notes": "master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement.",
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "jbnightfire",
-            "key": "S9j3L2",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Legends of Might and Magic",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "legendsmm",
-            "key": "5Kbawl",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Line of Sight: Vietnam",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "vietnamso",
-            "key": "E8d3Bo",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Need for Speed: Hot Pursuit 2",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "nfs6",
-            "key": "ZIr1wX",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "No One Lives Forever",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "nolf",
-            "key": "Jn3Ab4",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "No One Lives Forever 2",
-      "notes": "Clients and servers need OpenSpy's patch or a hosts file change to use OpenSpy; the game's guide is linked from https://openspy.net/supported-games. qtracker's gsm.qtracker.com also lists the game.",
+      "notes": "qtracker's gsm.qtracker.com also lists the game.",
       "masters": [
-        {
-          "host": "master.openspy.net",
-          "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "nolf2",
-            "key": "g3Fo6x",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
-        },
         {
           "host": "gsm.qtracker.com",
           "port": 27900,
@@ -6968,269 +6606,171 @@
           "last_seen": "2026-12-10",
           "last_checked": "2026-12-10"
         }
+      ],
+      "retired": [
+        {
+          "host": "master.openspy.net",
+          "port": 27900,
+          "official": false,
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
+        }
       ]
     },
     {
       "name": "Painkiller",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "painkiller",
-            "key": "k7F4d2",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Saints Row 2",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "srow2pc",
-            "key": "odvimE",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Sniper Elite",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "sniperelpc",
-            "key": "hP58dm",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Star Trek: Bridge Commander",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "bcommander",
-            "key": "Nm3aZ9",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Star Wars: Republic Commando",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "swrcommando",
-            "key": "y2s8Fh",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "THUG Pro",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. A community mod built on Tony Hawk's Underground 2.",
-      "masters": [
+      "notes": "A community mod built on Tony Hawk's Underground 2.",
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "http",
-            "url": "https://openspy-website.nyc3.digitaloceanspaces.com/servers.json",
-            "jq": "[.[] | select(.gamename | IN(\"thugpro\")) | .servers] | add // 0",
-            "listing": false,
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-10",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Tony Hawk's American Wasteland",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. Covers the retail game and the reTHAWed community mod.",
-      "masters": [
+      "notes": "Covers the retail game and the reTHAWed community mod.",
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "http",
-            "url": "https://openspy-website.nyc3.digitaloceanspaces.com/servers.json",
-            "jq": "[.[] | select(.gamename | IN(\"thawpc\", \"rethawed\")) | .servers] | add // 0",
-            "listing": false,
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-10",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Tony Hawk's Pro Skater 4",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "thps4pc",
-            "key": "L3C8s9",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Tribes: Vengeance",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "tribesv",
-            "key": "y3D28k",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Unreal Tournament 3",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "http",
-            "url": "https://openspy-website.nyc3.digitaloceanspaces.com/servers.json",
-            "jq": "[.[] | select(.gamename | IN(\"ut3\", \"ut3pc\")) | .servers] | add // 0",
-            "listing": false,
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-10",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
     {
       "name": "Vietcong 2",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "vietcong2",
-            "key": "zX2pq6",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -7252,24 +6792,16 @@
           "servers": 63,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
-        },
+        }
+      ],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "swat4",
-            "key": "tG3j8c",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -7291,24 +6823,16 @@
           "servers": 15,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
-        },
+        }
+      ],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "crysis",
-            "key": "ZvZDcL",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -7330,24 +6854,16 @@
           "servers": 22,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
-        },
+        }
+      ],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "crysiswars",
-            "key": "zKbZiM",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -7390,24 +6906,16 @@
           "servers": 57,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
-        },
+        }
+      ],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "vietcong",
-            "key": "bq98mE",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },
@@ -7798,25 +7306,15 @@
     },
     {
       "name": "Battlefield 2",
-      "notes": "OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.",
-      "masters": [
+      "masters": [],
+      "retired": [
         {
           "host": "master.openspy.net",
           "port": 27900,
-          "probe": {
-            "type": "enctypex",
-            "port": 28910,
-            "gamename": "battlefield2",
-            "key": "hW6m9a",
-            "label": "GameSpy"
-          },
           "official": false,
-          "status": "no-dns",
-          "servers": null,
-          "last_seen": "2026-12-09",
-          "last_checked": "2026-12-16",
-          "check_error": "dns-resolution-failed",
-          "failed_checks": 3
+          "shutdown": "2026-12",
+          "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
+          "source": "https://openspy.net/"
         }
       ]
     },

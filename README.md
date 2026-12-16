@@ -241,13 +241,13 @@ Needs the multiplayer patch from bf1942.org, which points the game at this maste
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.bf1942.org` | Community | ✅ Online | 91 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
 |---|---|---|---|
 | `master.bf1942.eu` | Community | Not answering since 2026-10-24 | Community master from bf1942.eu. The hostname resolves but did not answer a check. |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## BeamMP
 
@@ -263,7 +263,12 @@ This game has no classic master server. Its public server list is a web API, che
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 141 | 2026-12-15 |
 | `codmaster.activision.com:20510` | Official | ✅ Online | 139 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Call of Duty 2
 
@@ -271,7 +276,12 @@ This game has no classic master server. Its public server list is a web API, che
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 561 | 2026-12-15 |
 | `cod2master.activision.com:20710` | Official | ✅ Online | 476 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Call of Duty 4: Modern Warfare
 
@@ -313,13 +323,13 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 | `master.noccer.de:27900` | Community | ⚠️ No response | - | 2026-10-24 |
 | `master.eatsleeput.com:27900` | Community | ⚠️ No response | - | 2026-10-24 |
 | `master.frag-net.com:27900` | Community | ⚠️ No response | - | 2026-10-24 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
 |---|---|---|---|
 | `master0.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy master that Unreal Engine 1 games list by default. GameSpy ended all hosted services. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## DDNet / Teeworlds
 
@@ -344,7 +354,6 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 7 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 7 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-10-24 |
 
 ### Retired master servers
 
@@ -353,6 +362,7 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
 | `master0.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy master that Unreal Engine 1 games list by default. GameSpy ended all hosted services. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
 | `master.errorist.tk:27900` | Community | Not answering since 2026-10-23 | Moved to master.errorist.eu. |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Doom 3
 
@@ -411,13 +421,13 @@ The leaked 2001 build, which still has a small multiplayer community.
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 4 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 4 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
 |---|---|---|---|
 | `master.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Halo: Combat Evolved
 
@@ -426,7 +436,12 @@ Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `s1.master.hosthpc.com` | Official | ✅ Online | 85 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Heretic II
 
@@ -442,7 +457,6 @@ Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 3 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 3 | 2026-12-16 |
 | `master.maraakate.org:27900` | Community | ✅ Online | 3 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
@@ -451,6 +465,7 @@ Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to
 | `master.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
 | `master.errorist.tk:27900` | Community | Not answering since 2026-10-23 | Moved to master.errorist.eu. |
 | `thyrion.hexenworld.org:27900` | Community | Not answering since 2026-10-23 | Community master. The hostname no longer resolves. |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## HeXen II
 
@@ -544,7 +559,6 @@ Spearhead and Breakthrough have their own entries below.
 | `master.gonespy.com:27900` | Community | ✅ Online | 258 | 2026-12-16 |
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 177 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 4 | 2026-12-10 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
@@ -552,6 +566,7 @@ Spearhead and Breakthrough have their own entries below.
 |---|---|---|---|
 | `master.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
 | `mohmaster.2015.com` | Official | Not answering since 2026-10-24 | Official master from developer 2015, Inc. The hostname no longer resolves. |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Medal of Honor: Allied Assault Breakthrough
 
@@ -570,13 +585,13 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 | `master.x-null.net:27900` | Community | ✅ Online | 37 | 2026-12-16 |
 | `master.gametir.com:27900` | Community | ✅ Online | 37 | 2026-12-16 |
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 31 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
 |---|---|---|---|
 | `master.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Medal of Honor: Allied Assault Spearhead
 
@@ -595,13 +610,13 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 62 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 61 | 2026-12-16 |
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 55 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
 |---|---|---|---|
 | `master.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Mobile Forces
 
@@ -796,7 +811,6 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 | `master-au.unrealarchive.org:27900` | Community | ✅ Online | 32 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 32 | 2026-12-16 |
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 27 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
@@ -807,6 +821,7 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 | `runemaster.humanhead.com` | Official | Not answering since 2026-10-24 | Official Human Head master. The hostname no longer resolves. |
 | `master.errorist.tk:27900` | Community | Not answering since 2026-10-23 | Moved to master.errorist.eu. |
 | `master.telefragged.com` | Community | Not answering since 2026-10-24 | Community master. The hostname resolves but did not answer a check. |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## San Andreas Multiplayer (SA:MP / open.mp)
 
@@ -857,7 +872,6 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 68 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 68 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 3 | 2026-12-11 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
@@ -865,6 +879,7 @@ This game has no classic master server. Its public server list is a web API, che
 |---|---|---|---|
 | `master.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
 | `master.errorist.tk:27900` | Community | Not answering since 2026-10-23 | Moved to master.errorist.eu. |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Smokin' Guns
 
@@ -1039,7 +1054,6 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 | `master.hypercoop.tk:27900` | Community | ✅ Online | 73 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 5 | 2026-12-12 |
 | `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
@@ -1053,6 +1067,7 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 | `master.hlkclan.net:27900` | Community | Not answering since 2026-10-23 | Community master. The hostname no longer resolves. |
 | `master.qtracker.com:27900` | Community | Not answering since 2026-10-24 | qtracker's original master. The hostname resolves but no longer answers; gsm.qtracker.com still does. |
 | `master2.oldunreal.com:27900` | Community | Not answering since 2026-10-23 | Secondary OldUnreal master. The hostname resolves but has not answered a check. |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Unreal Tournament 2003
 
@@ -1068,7 +1083,12 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 | `master.noccer.de:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 0 | 2026-12-16 |
-| `utmaster.openspy.net:28902` | Community | ❌ No DNS | - | 2026-12-10 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `utmaster.openspy.net:28902` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Unreal Tournament 2004
 
@@ -1087,7 +1107,6 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 | `master.noccer.de:27900` | Community | ✅ Online | 3 | 2026-12-16 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 3 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 3 | 2026-12-16 |
-| `utmaster.openspy.net:28902` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
@@ -1096,6 +1115,7 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 | `ut2004master1.epicgames.com:28902` | Official | Shut down 2023-01-24 | Epic switched off online services for its older Unreal games. [Source](https://www.gamingonlinux.com/2022/12/epic-games-are-killing-off-a-bunch-of-classics-like-unreal-tournament) |
 | `ut2004master2.epicgames.com:28902` | Official | Shut down 2023-01-24 | Epic switched off online services for its older Unreal games. [Source](https://www.gamingonlinux.com/2022/12/epic-games-are-killing-off-a-bunch-of-classics-like-unreal-tournament) |
 | `master.errorist.tk:27900` | Community | Not answering since 2026-10-23 | Moved to master.errorist.eu. |
+| `utmaster.openspy.net:28902` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Unreal Tournament 99
 
@@ -1116,7 +1136,6 @@ OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=M
 | `lists.gameserverlister.com:80` | Community | ✅ Online | 773 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 316 | 2026-12-13 |
 | `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
 
 ### Retired master servers
 
@@ -1132,6 +1151,7 @@ OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=M
 | `master.qtracker.com:27900` | Community | Not answering since 2026-10-24 | qtracker's original master. The hostname resolves but no longer answers; gsm.qtracker.com still does. |
 | `master.telefragged.com:27900` | Community | Not answering since 2026-10-24 | Community master. The hostname resolves but did not answer a check. |
 | `master2.oldunreal.com:27900` | Community | Not answering since 2026-10-23 | Secondary OldUnreal master. The hostname resolves but has not answered a check. |
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Urban Terror
 
@@ -1233,260 +1253,281 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 ## Battlefield 2142
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-10 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Battlefield Vietnam
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Call of Juarez: Bound in Blood
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-10 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Chaser
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Contract J.A.C.K.
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Crysis 2
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Deer Hunter 2004
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Deer Hunter 2005
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Dirt Track Racing 2
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## F1 1999-2000 Compilation
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## F.E.A.R.
 
-OpenSpy is the only master listed for this game so far. Multiplayer works with the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also fixes client and server bugs. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.
+Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also fixes client and server bugs. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## F.E.A.R. Perseus Mandate
 
-OpenSpy is the only master listed for this game so far. Multiplayer works with the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.
+Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## FlatOut 2
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. Covers the retail and Zoom Platform editions, which register under different GameSpy names.
+Covers the retail and Zoom Platform editions, which register under different GameSpy names.
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-10 |
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Gore: Ultimate Soldier
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. Covers the original and Special Edition.
+Covers the original and Special Edition.
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-10 |
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## IGI 2: Covert Strike
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.
+The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## James Bond 007: Nightfire
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. master.nightfirepc.com, the Nightfire community domain, points at OpenSpy.
+master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement.
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Legends of Might and Magic
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Line of Sight: Vietnam
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Need for Speed: Hot Pursuit 2
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## No One Lives Forever
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## No One Lives Forever 2
 
-Clients and servers need OpenSpy's patch or a hosts file change to use OpenSpy; the game's guide is linked from https://openspy.net/supported-games. qtracker's gsm.qtracker.com also lists the game.
+qtracker's gsm.qtracker.com also lists the game.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-10 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Painkiller
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Saints Row 2
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Sniper Elite
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Star Trek: Bridge Commander
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Star Wars: Republic Commando
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## THUG Pro
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. A community mod built on Tony Hawk's Underground 2.
+A community mod built on Tony Hawk's Underground 2.
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-10 |
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Tony Hawk's American Wasteland
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games. Covers the retail game and the reTHAWed community mod.
+Covers the retail game and the reTHAWed community mod.
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-10 |
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Tony Hawk's Pro Skater 4
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Tribes: Vengeance
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Unreal Tournament 3
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-10 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Vietcong 2
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## SWAT 4
 
@@ -1495,7 +1536,12 @@ Needs the swat4stats Engine.dll patch, which points the game at master.swat4stat
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.swat4stats.com:27900` | Community | ✅ Online | 63 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Crysis
 
@@ -1504,7 +1550,12 @@ CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `m.crymp.org:27900` | Community | ✅ Online | 15 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Crysis Wars
 
@@ -1513,7 +1564,12 @@ crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with mast
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.g.jedi95.us:28910` | Community | ✅ Online | 22 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Vietcong
 
@@ -1523,7 +1579,12 @@ Two community masters replace GameSpy for Vietcong. Players point master.gamespy
 |---|---|---|---|---|
 | `51.68.46.73:28900` | Community | ✅ Online | 57 | 2026-12-16 |
 | `46.28.109.117:28900` | Community | ✅ Online | 57 | 2026-12-16 |
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Red Eclipse
 
@@ -1645,11 +1706,11 @@ The free multiplayer expansion for Halo PC lists under the GameSpy name halom on
 
 ## Battlefield 2
 
-OpenSpy is the only master listed for this game so far. Clients and servers need OpenSpy's patch or a hosts file change; the game's guide is linked from https://openspy.net/supported-games.
+### Retired master servers
 
-| Master server | Run by | Status | Servers | Last seen |
-|---|---|---|---|---|
-| `master.openspy.net:27900` | Community | ❌ No DNS | - | 2026-12-09 |
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## 7 Days to Die
 
