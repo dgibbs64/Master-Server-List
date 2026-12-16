@@ -6896,7 +6896,7 @@
     },
     {
       "name": "IGI 2: Covert Strike",
-      "notes": "The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.",
+      "notes": "The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -7031,6 +7031,22 @@
           "official": false,
           "status": "online",
           "servers": 1,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "igi2.alwaysdata.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "token_url": "https://igi2.alwaysdata.net/get_token.php?launcher=v2.1.0",
+            "url": "https://igi2.alwaysdata.net/server_status.php?token={token}",
+            "jq": "[.servers[] | select(.online)] | length",
+            "label": "HcSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 3,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
