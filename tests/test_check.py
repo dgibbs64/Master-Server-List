@@ -440,7 +440,7 @@ class CheckTests(unittest.TestCase):
     def test_http_token_is_fetched_and_substituted_into_the_list_url(self):
         def respond(query):
             if "launcher" in query:
-                return {"token": "abc 123"}
+                return {"token": "abc 123"}  # nosec B105 - Fixture value, not a credential.
             return {"servers": [{"online": True}, {"online": False}, {"online": True}]} if query.get("token") == ["abc 123"] else {}
 
         api = SteamApi(body=respond)
