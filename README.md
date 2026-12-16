@@ -241,6 +241,7 @@ Needs the multiplayer patch from bf1942.org, which points the game at this maste
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.bf1942.org` | Community | ✅ Online | 91 | 2026-12-16 |
+| `echo-gaming.com` | Community | ✅ Online | 87 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1281,6 +1282,12 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 ## Battlefield 2142
 
+PlayBF2 (https://playbf2.ru) also serves Battlefield 2142 over GameSpy.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.playbf2.ru:28910` | Community | ✅ Online | 5 | 2026-12-16 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1288,6 +1295,12 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Battlefield Vietnam
+
+ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `echo-gaming.com` | Community | ✅ Online | 10 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1313,6 +1326,10 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 ## Contract J.A.C.K.
 
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `gsm.qtracker.com:27900` | Community | ✅ Online | 10 | 2026-12-16 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1320,6 +1337,12 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Crysis 2
+
+CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.cryspy.net:28910` | Community | ✅ Online | 6 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1361,7 +1384,11 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 ## F.E.A.R.
 
-Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also fixes client and server bugs. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.
+The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `fear-community.org` | Community | ✅ Online | 33 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1754,6 +1781,14 @@ The free multiplayer expansion for Halo PC lists under the GameSpy name halom on
 | `s1.master.hosthpc.com` | Official | ✅ Online | 223 | 2026-12-16 |
 
 ## Battlefield 2
+
+PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `gameppy.com` | Community | ✅ Online | 28 | 2026-12-16 |
+| `www.bf2hub.com` | Community | ✅ Online | 25 | 2026-12-16 |
+| `master.playbf2.ru:28910` | Community | ✅ Online | 19 | 2026-12-16 |
 
 ### Retired master servers
 

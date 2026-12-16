@@ -74,6 +74,21 @@
           "servers": 91,
           "official": false,
           "last_checked": "2026-12-16"
+        },
+        {
+          "host": "echo-gaming.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://echo-gaming.com/master-api/bf1942/servers",
+            "jq": "length",
+            "label": "ECHO"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 87,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
         }
       ],
       "retired": [
@@ -6594,7 +6609,24 @@
     },
     {
       "name": "Battlefield 2142",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.playbf2.ru",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "stella",
+            "key": "M8o1Qw",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 5,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6604,11 +6636,28 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "PlayBF2 (https://playbf2.ru) also serves Battlefield 2142 over GameSpy."
     },
     {
       "name": "Battlefield Vietnam",
-      "masters": [],
+      "masters": [
+        {
+          "host": "echo-gaming.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://echo-gaming.com/master-api/bfvietnam/api/servers?full=1",
+            "jq": "length",
+            "label": "ECHO"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 10,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6618,7 +6667,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON."
     },
     {
       "name": "Call of Juarez: Bound in Blood",
@@ -6650,7 +6700,25 @@
     },
     {
       "name": "Contract J.A.C.K.",
-      "masters": [],
+      "masters": [
+        {
+          "host": "gsm.qtracker.com",
+          "port": 27900,
+          "per_run": 2,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "contractjack",
+            "key": "h3K8f2",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 10,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6664,7 +6732,24 @@
     },
     {
       "name": "Crysis 2",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.cryspy.net",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "capricorn",
+            "key": "8TTq4M",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 6,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6674,7 +6759,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2."
     },
     {
       "name": "Deer Hunter 2004",
@@ -6734,8 +6820,24 @@
     },
     {
       "name": "F.E.A.R.",
-      "notes": "Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also fixes client and server bugs. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.",
-      "masters": [],
+      "notes": "The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.",
+      "masters": [
+        {
+          "host": "fear-community.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://fear-community.org/api/serverlistmanager/serverlist.php",
+            "pattern": "<tr class=",
+            "label": "SEC2"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 33,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7693,7 +7795,54 @@
     },
     {
       "name": "Battlefield 2",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.playbf2.ru",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "battlefield2",
+            "key": "hW6m9a",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 19,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "www.bf2hub.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://www.bf2hub.com/servers",
+            "pattern": "[0-9]{1,3}(\\.[0-9]{1,3}){3}:[0-9]{1,5}",
+            "label": "Web list"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 25,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "gameppy.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://gameppy.com/list",
+            "pattern": "/list/detail\\?ip=[0-9.]+&(amp;)?port=[0-9]+",
+            "label": "Web list"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 28,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7703,7 +7852,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead."
     },
     {
       "name": "7 Days to Die",
