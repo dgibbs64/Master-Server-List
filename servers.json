@@ -7121,15 +7121,18 @@
           "host": "ut3.sk",
           "port": 28910,
           "probe": {
-            "type": "tcp",
+            "type": "enctypex",
             "port": 28910,
-            "label": "GameSpy TCP"
+            "gamename": "ut3pc",
+            "key": "nT2Mtz",
+            "label": "GameSpy"
           },
           "official": false,
           "source": "https://ut3.sk/en/master-server",
           "status": "online",
           "last_seen": "2026-12-16",
-          "last_checked": "2026-12-16"
+          "last_checked": "2026-12-16",
+          "servers": 6
         }
       ],
       "retired": [
@@ -7142,7 +7145,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its check only verifies TCP 28910, not login or the server list. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks."
+      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks."
     },
     {
       "name": "Vietcong 2",

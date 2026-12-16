@@ -1557,12 +1557,12 @@ The OpnHeat entry is for the reTHAWed community mod, tested by its operator with
 
 ## Unreal Tournament 3
 
-UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its check only verifies TCP 28910, not login or the server list. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks.
+UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
+| `ut3.sk:28910` | Community | ✅ Online | 6 | 2026-12-16 |
 | `u3.opnheat.net:28910` | Community | ✅ Online | 1 | 2026-12-16 |
-| `ut3.sk:28910` | Community | ✅ Online | - | 2026-12-16 |
 
 ### Retired master servers
 
