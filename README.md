@@ -310,7 +310,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Clive Barker's Undying
 
-Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. Masters showing no response reject Undying's registered key, so the game cannot fetch a list from them.
+Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. Masters showing no response reject Undying's registered key, so the game cannot fetch a list from them. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -318,6 +318,8 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 | `master.errorist.eu:27900` | Community | ✅ Online | 2 | 2026-12-16 |
 | `master.gonespy.com:27900` | Community | ✅ Online | 2 | 2026-12-16 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-16 |
+| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 | `master.newbiesplayground.net:27900` | Community | ⚠️ No response | - | 2026-10-24 |
 | `master-au.unrealarchive.org:27900` | Community | ⚠️ No response | - | 2026-10-24 |
 | `master.noccer.de:27900` | Community | ⚠️ No response | - | 2026-10-24 |
@@ -341,6 +343,8 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Deus Ex
 
+OpnHeat setup: https://opnheat.net/games/deusex. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.deusexnetwork.com:27900` | Community | ✅ Online | 7 | 2026-12-16 |
@@ -354,6 +358,8 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 7 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 7 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -620,6 +626,8 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 
 ## Mobile Forces
 
+OpnHeat setup: https://opnheat.net/games/mobileforces. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.333networks.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
@@ -631,6 +639,8 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 | `master.noccer.de:27900` | Community | ✅ Online | 1 | 2026-12-16 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -641,7 +651,7 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 
 ## Nerf Arena Blast
 
-The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com.
+The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com. OpnHeat setup: https://opnheat.net/games/nerfarena. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -655,6 +665,8 @@ The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to li
 | `master.noccer.de:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -800,6 +812,8 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 
 ## Rune
 
+OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.gonespy.com:27900` | Community | ✅ Online | 35 | 2026-12-16 |
@@ -811,6 +825,8 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 | `master-au.unrealarchive.org:27900` | Community | ✅ Online | 32 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 32 | 2026-12-16 |
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 27 | 2026-12-16 |
+| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1039,6 +1055,8 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 
 ## Unreal
 
+OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master-au.unrealarchive.org:27900` | Community | ✅ Online | 85 | 2026-12-16 |
@@ -1054,6 +1072,8 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 | `master.hypercoop.tk:27900` | Community | ✅ Online | 73 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 5 | 2026-12-12 |
 | `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1092,7 +1112,7 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 
 ## Unreal Tournament 2004
 
-Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request.
+Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1107,6 +1127,8 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 | `master.noccer.de:27900` | Community | ✅ Online | 3 | 2026-12-16 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 3 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 3 | 2026-12-16 |
+| `utmaster2.opnheat.net:28902` | Community | ✅ Online | 1 | 2026-12-16 |
+| `utmaster.opnheat.net:28902` | Community | ✅ Online | 1 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1119,7 +1141,7 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 
 ## Unreal Tournament 99
 
-OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'.
+OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1135,6 +1157,8 @@ OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=M
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 897 | 2026-12-16 |
 | `lists.gameserverlister.com:80` | Community | ✅ Online | 773 | 2026-12-16 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 316 | 2026-12-13 |
+| `master2.opnheat.net:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.opnheat.net:27900` | Community | ✅ Online | 1 | 2026-12-16 |
 | `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
@@ -1190,6 +1214,8 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Wheel of Time
 
+OpnHeat setup: https://opnheat.net/games/wot. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.333networks.com:27900` | Community | ✅ Online | 6 | 2026-12-16 |
@@ -1201,6 +1227,8 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.noccer.de:27900` | Community | ✅ Online | 6 | 2026-12-16 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 6 | 2026-12-16 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 6 | 2026-12-16 |
+| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1471,6 +1499,12 @@ qtracker's gsm.qtracker.com also lists the game.
 
 ## Star Wars: Republic Commando
 
+OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `swrcommando.master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1479,7 +1513,11 @@ qtracker's gsm.qtracker.com also lists the game.
 
 ## THUG Pro
 
-A community mod built on Tony Hawk's Underground 2.
+A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `thugpro.master.opnheat.net:28910` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1489,7 +1527,11 @@ A community mod built on Tony Hawk's Underground 2.
 
 ## Tony Hawk's American Wasteland
 
-Covers the retail game and the reTHAWed community mod.
+The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `rethawed.master.opnheat.net:28910` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ### Retired master servers
 
@@ -1514,6 +1556,13 @@ Covers the retail game and the reTHAWed community mod.
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Unreal Tournament 3
+
+UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `ut3.sk:28910` | Community | ✅ Online | 6 | 2026-12-16 |
+| `u3.opnheat.net:28910` | Community | ✅ Online | 1 | 2026-12-16 |
 
 ### Retired master servers
 
