@@ -154,7 +154,7 @@ addresses_tribes1() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" replied version
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" token replied version
 	local -a versions
 	case "${type}" in
 	tcp)
@@ -176,6 +176,13 @@ probe_once() {
 		fi
 		;;
 	http)
+		if [[ -n "${token_url}" ]]; then
+			if ! token="$(curl -fsSL --max-time 25 -A "Master-Server-List checker" "${token_url}" 2>/dev/null | jq -r '.token // empty | @uri' 2>/dev/null)" || [[ -z "${token}" ]]; then
+				echo "no-response||token-failed"
+				return 0
+			fi
+			url="${url//\{token\}/${token}}"
+		fi
 		if curl -fsSL --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${url}" 2>/dev/null; then
 			count=""
 			if [[ -n "${jqexpr}" ]]; then
@@ -309,7 +316,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, .url, .jq, .pattern, .format, .push, .appid) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, .url, .jq, .pattern, .format, .push, .appid, .token_url) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false

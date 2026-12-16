@@ -437,6 +437,26 @@ class CheckTests(unittest.TestCase):
         self.assertEqual(api.queries[0]["filter"], ["\\appid\\730"])
         self.assertEqual(api.queries[0]["key"], ["test-key"])
 
+    def test_http_token_is_fetched_and_substituted_into_the_list_url(self):
+        def respond(query):
+            if "launcher" in query:
+                return {"token": "abc 123"}  # nosec B105 - Fixture value, not a credential.
+            return {"servers": [{"online": True}, {"online": False}, {"online": True}]} if query.get("token") == ["abc 123"] else {}
+
+        api = SteamApi(body=respond)
+        self.addCleanup(api.close)
+        probe = {"type": "http", "token_url": api.url + "?launcher=v1", "url": api.url + "?token={token}", "jq": "[.servers[] | select(.online)] | length"}
+        result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe, "status": "no-response"}])
+        self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", 2))
+        self.assertEqual(len(api.queries), 2)
+
+    def test_http_token_failure_is_no_response(self):
+        api = SteamApi(body={"error": "no token"})
+        self.addCleanup(api.close)
+        probe = {"type": "http", "token_url": api.url, "url": api.url + "?token={token}", "jq": "length"}
+        result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe, "status": "online"}])
+        self.assertEqual((result[0]["status"], result[0].get("check_error")), ("no-response", "token-failed"))
+
     def test_steam_empty_response_is_online_with_zero(self):
         api = SteamApi(body={"response": {}})
         self.addCleanup(api.close)

@@ -1428,10 +1428,11 @@ Covers the original and Special Edition.
 
 ## IGI 2: Covert Strike
 
-The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.
+The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
+| `igi2.alwaysdata.net` | Community | ✅ Online | 3 | 2026-12-16 |
 | `master.333networks.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 1 | 2026-12-16 |
 | `master.gonespy.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
