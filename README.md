@@ -1401,7 +1401,19 @@ Covers the original and Special Edition.
 
 ## IGI 2: Covert Strike
 
-The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.
+The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.333networks.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.errorist.eu:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.gonespy.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.newbiesplayground.net:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.noccer.de:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.eatsleeput.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.frag-net.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
 
 ### Retired master servers
 

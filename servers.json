@@ -6794,8 +6794,145 @@
     },
     {
       "name": "IGI 2: Covert Strike",
-      "notes": "The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.",
-      "masters": [],
+      "notes": "The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev), used through its HcLauncheR, also serves IGI 2. It does not publish a master hostname or an open server list, so it cannot be checked here.",
+      "masters": [
+        {
+          "host": "master.333networks.com",
+          "port": 27900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "status": "online",
+          "last_seen": "2026-12-16",
+          "servers": 1,
+          "official": false,
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.errorist.eu",
+          "port": 27900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "status": "online",
+          "last_seen": "2026-12-16",
+          "servers": 1,
+          "official": false,
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.gonespy.com",
+          "port": 27900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "status": "online",
+          "last_seen": "2026-12-16",
+          "servers": 1,
+          "official": false,
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.newbiesplayground.net",
+          "port": 27900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "status": "online",
+          "last_seen": "2026-12-16",
+          "servers": 1,
+          "official": false,
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.fragaholic.com",
+          "port": 27900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master-au.unrealarchive.org",
+          "port": 27900,
+          "interval": 30,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.noccer.de",
+          "port": 27900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.eatsleeput.com",
+          "port": 27900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.frag-net.com",
+          "port": 27900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
