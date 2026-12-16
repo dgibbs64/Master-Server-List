@@ -47,7 +47,7 @@
             "pattern": "^addserver"
           },
           "status": "online",
-          "servers": 56,
+          "servers": 55,
           "last_seen": "2026-12-16",
           "official": true,
           "last_checked": "2026-12-16"
@@ -116,7 +116,7 @@
             "jq": "length"
           },
           "status": "online",
-          "servers": 3639,
+          "servers": 3655,
           "last_seen": "2026-12-16",
           "official": true,
           "last_checked": "2026-12-16"
@@ -144,7 +144,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 140,
+          "servers": 139,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -203,7 +203,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 460,
+          "servers": 476,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -262,7 +262,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 1152,
+          "servers": 1265,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -281,7 +281,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 1007,
+          "servers": 1020,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -313,7 +313,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 186,
+          "servers": 187,
           "official": true,
           "last_checked": "2026-12-16"
         }
@@ -331,7 +331,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 30,
+          "servers": 31,
           "official": true,
           "last_checked": "2026-12-16"
         }
@@ -352,7 +352,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 3,
+          "servers": 2,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -368,7 +368,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 3,
+          "servers": 2,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -384,7 +384,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 3,
+          "servers": 2,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -436,7 +436,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 3,
+          "servers": 2,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -509,7 +509,7 @@
           "status": "no-response",
           "servers": null,
           "last_seen": "2026-10-24",
-          "check_error": "challenge-incomplete",
+          "check_error": "incomplete-response",
           "last_checked": "2026-12-16",
           "failed_checks": 3
         }
@@ -539,7 +539,7 @@
             "jq": ".servers | length"
           },
           "status": "online",
-          "servers": 1479,
+          "servers": 1481,
           "last_seen": "2026-12-16",
           "official": true,
           "last_checked": "2026-12-16"
@@ -560,7 +560,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 6,
+          "servers": 7,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -575,7 +575,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 6,
+          "servers": 7,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -590,7 +590,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 6,
+          "servers": 7,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -605,7 +605,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 6,
+          "servers": 7,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -620,7 +620,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 6,
+          "servers": 7,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -652,7 +652,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 6,
+          "servers": 7,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -668,7 +668,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 6,
+          "servers": 7,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -683,7 +683,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 6,
+          "servers": 7,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -698,7 +698,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 6,
+          "servers": 7,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -713,7 +713,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 6,
+          "servers": 7,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -934,8 +934,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-08",
-          "last_checked": "2026-12-08"
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
         }
       ],
       "retired": [
@@ -1040,7 +1040,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 3,
+          "servers": 4,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -1261,8 +1261,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-08",
-          "last_checked": "2026-12-08"
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
         }
       ],
       "retired": [
@@ -1292,7 +1292,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 86,
+          "servers": 85,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -1869,7 +1869,7 @@
             "jq": ".list | length"
           },
           "status": "online",
-          "servers": 463,
+          "servers": 458,
           "last_seen": "2026-12-16",
           "official": true,
           "last_checked": "2026-12-16"
@@ -1891,7 +1891,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 257,
+          "servers": 280,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -1906,7 +1906,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 263,
+          "servers": 282,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -1921,7 +1921,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 261,
+          "servers": 258,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -1936,7 +1936,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 243,
+          "servers": 177,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -1968,7 +1968,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 270,
+          "servers": 278,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -1984,7 +1984,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 253,
+          "servers": 272,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -1999,7 +1999,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 258,
+          "servers": 277,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2014,7 +2014,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 257,
+          "servers": 271,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2029,7 +2029,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 258,
+          "servers": 274,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2061,7 +2061,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 271,
+          "servers": 279,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2076,7 +2076,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 270,
+          "servers": 279,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -2112,7 +2112,7 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 36,
+          "servers": 37,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2127,7 +2127,7 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 37,
+          "servers": 41,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2142,7 +2142,7 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 35,
+          "servers": 40,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2157,7 +2157,7 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 35,
+          "servers": 31,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2190,7 +2190,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 36,
+          "servers": 38,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2206,7 +2206,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 35,
+          "servers": 38,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2221,7 +2221,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 37,
+          "servers": 40,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2236,7 +2236,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 36,
+          "servers": 38,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2251,7 +2251,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 37,
+          "servers": 41,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2266,7 +2266,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 36,
+          "servers": 37,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2311,7 +2311,7 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 61,
+          "servers": 63,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2326,7 +2326,7 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 61,
+          "servers": 63,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2341,7 +2341,7 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 61,
+          "servers": 63,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2356,7 +2356,7 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 58,
+          "servers": 55,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2389,7 +2389,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 61,
+          "servers": 63,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2405,7 +2405,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 68,
+          "servers": 69,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2420,7 +2420,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 61,
+          "servers": 62,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2435,7 +2435,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 61,
+          "servers": 62,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2450,7 +2450,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 60,
+          "servers": 61,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2465,7 +2465,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 61,
+          "servers": 63,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -2480,7 +2480,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 61,
+          "servers": 63,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -2935,7 +2935,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 103,
+          "servers": 109,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -2949,7 +2949,7 @@
             "label": "OpenArena"
           },
           "status": "online",
-          "servers": 64,
+          "servers": 70,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -2971,7 +2971,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 16,
+          "servers": 35,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -2986,7 +2986,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 14,
+          "servers": 31,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3001,7 +3001,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 13,
+          "servers": 28,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3016,7 +3016,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 5,
+          "servers": 9,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3031,7 +3031,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 16,
+          "servers": 35,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -3047,7 +3047,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 13,
+          "servers": 28,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -3062,7 +3062,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 12,
+          "servers": 28,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -3077,7 +3077,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 12,
+          "servers": 34,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -3092,7 +3092,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 10,
+          "servers": 22,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -3212,7 +3212,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 403,
+          "servers": 405,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -3265,7 +3265,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 953,
+          "servers": 949,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3283,7 +3283,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 236,
+          "servers": 231,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3319,7 +3319,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 481,
+          "servers": 479,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3337,7 +3337,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 1065,
+          "servers": 1045,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -3355,7 +3355,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 87,
+          "servers": 88,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -3383,7 +3383,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 22,
+          "servers": 24,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -3448,7 +3448,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 518,
+          "servers": 929,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -3481,7 +3481,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 91,
+          "servers": 103,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -3517,7 +3517,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 137,
+          "servers": 168,
           "official": false,
           "last_checked": "2026-12-16"
         }
@@ -3546,7 +3546,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 32,
+          "servers": 34,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3561,7 +3561,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 32,
+          "servers": 33,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3576,7 +3576,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 32,
+          "servers": 35,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3623,7 +3623,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 32,
+          "servers": 34,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -3654,7 +3654,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 32,
+          "servers": 33,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -3669,7 +3669,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 32,
+          "servers": 33,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -3741,7 +3741,7 @@
             "jq": "length"
           },
           "status": "online",
-          "servers": 1383,
+          "servers": 1406,
           "last_seen": "2026-12-16",
           "official": true,
           "last_checked": "2026-12-16"
@@ -3939,7 +3939,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 71,
+          "servers": 73,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3954,7 +3954,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 70,
+          "servers": 73,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -3969,7 +3969,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 71,
+          "servers": 75,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -4016,7 +4016,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 70,
+          "servers": 73,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -4032,7 +4032,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 71,
+          "servers": 73,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -4047,7 +4047,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 70,
+          "servers": 74,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -4062,7 +4062,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 71,
+          "servers": 74,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -4077,7 +4077,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 71,
+          "servers": 68,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -4348,7 +4348,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 55,
+          "servers": 56,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -4597,7 +4597,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 25,
+          "servers": 39,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -4612,7 +4612,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 38,
+          "servers": 39,
           "official": false,
           "last_checked": "2026-12-16"
         }
@@ -4644,7 +4644,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 60,
+          "servers": 58,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -4680,7 +4680,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 60,
+          "servers": 58,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -4712,7 +4712,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 263,
+          "servers": 262,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -4796,7 +4796,7 @@
             "pattern": "[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+:[0-9]+"
           },
           "status": "online",
-          "servers": 36,
+          "servers": 35,
           "last_seen": "2026-12-16",
           "official": false,
           "last_checked": "2026-12-16"
@@ -4985,7 +4985,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 85,
+          "servers": 84,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5000,7 +5000,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 74,
+          "servers": 73,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5015,7 +5015,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 85,
+          "servers": 84,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5030,7 +5030,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 85,
+          "servers": 84,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5045,7 +5045,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 85,
+          "servers": 84,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5076,7 +5076,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 85,
+          "servers": 84,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5091,7 +5091,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 85,
+          "servers": 82,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5138,7 +5138,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 84,
+          "servers": 83,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -5153,7 +5153,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 86,
+          "servers": 84,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -5489,7 +5489,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 616,
+          "servers": 612,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5503,7 +5503,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 569,
+          "servers": 573,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5656,7 +5656,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 913,
+          "servers": 910,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5686,7 +5686,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 905,
+          "servers": 897,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5701,7 +5701,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 905,
+          "servers": 911,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5716,7 +5716,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 906,
+          "servers": 905,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5731,7 +5731,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 912,
+          "servers": 915,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5747,7 +5747,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 907,
+          "servers": 905,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5762,7 +5762,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 911,
+          "servers": 912,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5777,7 +5777,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 910,
+          "servers": 911,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -5824,7 +5824,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 912,
+          "servers": 911,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -5856,7 +5856,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 777,
+          "servers": 773,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -5972,7 +5972,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 271,
+          "servers": 265,
           "official": true,
           "last_checked": "2026-12-16"
         }
@@ -5991,7 +5991,7 @@
             "jq": ".data | length"
           },
           "status": "online",
-          "servers": 2472,
+          "servers": 2457,
           "last_seen": "2026-12-16",
           "official": true,
           "last_checked": "2026-12-16"
@@ -6272,7 +6272,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 497,
+          "servers": 523,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -6290,7 +6290,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 68,
+          "servers": 69,
           "official": true,
           "last_checked": "2026-12-16"
         },
@@ -6308,7 +6308,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 387,
+          "servers": 395,
           "official": false,
           "last_checked": "2026-12-16"
         }
@@ -6390,7 +6390,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 305,
+          "servers": 299,
           "official": false,
           "last_checked": "2026-12-16"
         },
@@ -6424,7 +6424,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 281,
+          "servers": 270,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -6443,7 +6443,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-16",
-          "servers": 727,
+          "servers": 731,
           "official": true,
           "last_checked": "2026-12-16"
         }
@@ -7249,7 +7249,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 64,
+          "servers": 63,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -7369,7 +7369,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 56,
+          "servers": 57,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -7387,7 +7387,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 56,
+          "servers": 57,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -7500,10 +7500,12 @@
             "port": 28000
           },
           "official": false,
-          "status": "online",
-          "servers": 47,
+          "status": "no-response",
+          "servers": null,
           "last_seen": "2026-12-16",
-          "last_checked": "2026-12-16"
+          "last_checked": "2026-12-16",
+          "check_error": "no-reply",
+          "failed_checks": 1
         },
         {
           "host": "t1m1.masters.tribesmasterserver.com",
@@ -7601,7 +7603,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 38,
+          "servers": 34,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7621,7 +7623,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 98,
+          "servers": 97,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -7635,7 +7637,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 99,
+          "servers": 97,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -7649,7 +7651,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 99,
+          "servers": 98,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         },
@@ -7663,7 +7665,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 99,
+          "servers": 98,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7691,7 +7693,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 256,
+          "servers": 267,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7710,7 +7712,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 197,
+          "servers": 190,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7729,7 +7731,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 98,
+          "servers": 94,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7767,7 +7769,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 69,
+          "servers": 62,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7788,7 +7790,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 231,
+          "servers": 223,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7831,7 +7833,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 12822,
+          "servers": 13837,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7871,7 +7873,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 840,
+          "servers": 832,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7891,7 +7893,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 20727,
+          "servers": 23167,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7911,7 +7913,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 3840,
+          "servers": 3818,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7931,7 +7933,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 450,
+          "servers": 498,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7951,7 +7953,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 4,
+          "servers": 3,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -7971,7 +7973,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 26,
+          "servers": 34,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8031,7 +8033,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 6,
+          "servers": 5,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8051,7 +8053,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 2802,
+          "servers": 2818,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8071,7 +8073,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 79723,
+          "servers": 68911,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8091,7 +8093,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 31507,
+          "servers": 40060,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8111,7 +8113,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 317,
+          "servers": 397,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8131,7 +8133,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 35740,
+          "servers": 24366,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8151,7 +8153,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 186,
+          "servers": 166,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8171,7 +8173,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 36,
+          "servers": 99,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8231,7 +8233,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 41305,
+          "servers": 45618,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8251,7 +8253,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 24,
+          "servers": 25,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8331,7 +8333,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1651,
+          "servers": 1673,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8351,7 +8353,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 113,
+          "servers": 65,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8371,7 +8373,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 5472,
+          "servers": 5554,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8391,7 +8393,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 54,
+          "servers": 194,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8411,7 +8413,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 4,
+          "servers": 17,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8431,7 +8433,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1054,
+          "servers": 1293,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8451,7 +8453,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 46,
+          "servers": 48,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8491,7 +8493,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 533,
+          "servers": 537,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8511,7 +8513,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 9,
+          "servers": 10,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8551,7 +8553,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 461,
+          "servers": 404,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8571,7 +8573,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1314,
+          "servers": 1340,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8591,7 +8593,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 17377,
+          "servers": 17107,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8611,7 +8613,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 81,
+          "servers": 80,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8631,7 +8633,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 338,
+          "servers": 339,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8691,7 +8693,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 35,
+          "servers": 34,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8711,7 +8713,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 39,
+          "servers": 37,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8731,7 +8733,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 18807,
+          "servers": 19826,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8751,7 +8753,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 862,
+          "servers": 920,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8791,7 +8793,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 10961,
+          "servers": 11358,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8811,7 +8813,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1932,
+          "servers": 1950,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8831,7 +8833,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 60,
+          "servers": 68,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8871,7 +8873,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1017,
+          "servers": 1875,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8891,7 +8893,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 125,
+          "servers": 121,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8911,7 +8913,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 155,
+          "servers": 153,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8931,7 +8933,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 52,
+          "servers": 57,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8951,7 +8953,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 1603,
+          "servers": 1673,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8971,7 +8973,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 17765,
+          "servers": 17654,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
@@ -8991,7 +8993,7 @@
           },
           "official": true,
           "status": "online",
-          "servers": 32,
+          "servers": 31,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
         }
