@@ -450,6 +450,27 @@ class CheckTests(unittest.TestCase):
         self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", 2))
         self.assertEqual(len(api.queries), 2)
 
+    def run_relay(self, body, status=200):
+        api = SteamApi(status=status, body=body)
+        self.addCleanup(api.close)
+        master = {"host": "127.0.0.1", "port": 27000, "probe": {"type": "qwquery", "port": 27000, "relay": True}, "status": "online", "servers": 5, "last_checked": "2020-01-01"}
+        result, _, _, addresses = self.run_check([master], RELAY_URL="http://127.0.0.1:%d" % api.server_address[1])
+        return result[0], addresses
+
+    def test_relayed_list_is_counted_and_indexed(self):
+        result, addresses = self.run_relay({"status": "online", "servers": ["192.0.2.1:27500", "192.0.2.2:27501"]})
+        self.assertEqual((result["status"], result["servers"]), ("online", 2))
+        self.assertEqual(next(iter(addresses.values())), "192.0.2.1:27500\n192.0.2.2:27501\n")
+
+    def test_relayed_silent_master_is_no_response(self):
+        result, _ = self.run_relay({"status": "no-response", "servers": []})
+        self.assertEqual((result["status"], result["check_error"]), ("no-response", "no-reply"))
+
+    def test_unavailable_relay_keeps_the_previous_status(self):
+        for body, status in (({"error": "down"}, 503), ({"error": "unexpected"}, 200)):
+            result, _ = self.run_relay(body, status)
+            self.assertEqual((result["status"], result["servers"], result["last_checked"]), ("online", 5, "2020-01-01"))
+
     def test_http_token_failure_is_no_response(self):
         api = SteamApi(body={"error": "no token"})
         self.addCleanup(api.close)

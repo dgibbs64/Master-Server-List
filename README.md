@@ -798,12 +798,7 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 | `master.maraakate.org:27900` | Community | ✅ Online | 929 | 2026-12-16 |
 | `master.quakeservers.net:27000` | Community | ⚠️ No response | - | 2026-12-15 |
 | `qwmaster.fodquake.net:27000` | Community | ⚠️ No response | - | 2026-12-15 |
-
-### Retired master servers
-
-| Master server | Run by | Gone | Notes |
-|---|---|---|---|
-| `master.quakeworld.nu:27000` | Community | Not answering since 2026-10-23 | Community master. The hostname resolves but has not answered a check. |
+| `master.quakeworld.nu:27000` | Community | Unchecked | - | Never |
 
 ## Return to Castle Wolfenstein
 

@@ -3366,7 +3366,8 @@
           "port": 27000,
           "probe": {
             "type": "qwquery",
-            "port": 27000
+            "port": 27000,
+            "relay": true
           },
           "status": "no-response",
           "last_seen": "2026-12-15",
@@ -3381,7 +3382,8 @@
           "port": 27000,
           "probe": {
             "type": "qwquery",
-            "port": 27000
+            "port": 27000,
+            "relay": true
           },
           "status": "no-response",
           "last_seen": "2026-12-15",
@@ -3405,15 +3407,16 @@
           "servers": 929,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
-        }
-      ],
-      "retired": [
+        },
         {
           "host": "master.quakeworld.nu",
           "port": 27000,
-          "official": false,
-          "down_since": "2026-10-23",
-          "reason": "Community master. The hostname resolves but has not answered a check."
+          "probe": {
+            "type": "qwquery",
+            "port": 27000,
+            "relay": true
+          },
+          "official": false
         }
       ],
       "notes": "master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browsers, run by Maraakate. It publishes its lists at http://maraakate.org/gamespy/, which is where the count comes from."
@@ -7532,7 +7535,8 @@
           "port": 28000,
           "probe": {
             "type": "tribes1",
-            "port": 28000
+            "port": 28000,
+            "relay": true
           },
           "official": false,
           "status": "no-response",
