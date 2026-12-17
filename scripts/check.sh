@@ -8,6 +8,7 @@ min_interval="${MASTER_MIN_INTERVAL:-10}"
 retry_delay="${MASTER_RETRY_DELAY:-30}"
 workers="${MASTER_WORKERS:-16}"
 recheck="${MASTER_RECHECK:-}"
+relay_url="${RELAY_URL:-https://ismygameserver.online}"
 [[ "${workers}" =~ ^[1-9][0-9]{0,2}$ ]] || {
 	echo "MASTER_WORKERS must be a whole number from 1 to 999" >&2
 	exit 1
@@ -154,8 +155,20 @@ addresses_tribes1() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" token replied version
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" token replied version
 	local -a versions
+	if [[ "${relay}" == true ]]; then
+		if ! curl -fsS --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
+			! jq -e '(.status | IN("online", "no-response")) and (.servers | type == "array")' "${reply}" >/dev/null 2>&1; then
+			echo "skip||relay-unavailable"
+		elif [[ "$(jq -r '.status' "${reply}")" == online ]]; then
+			save_addresses jq -r '.servers[]' "${reply}"
+			echo "online|$(jq '.servers | length' "${reply}")"
+		else
+			echo "no-response||no-reply"
+		fi
+		return 0
+	fi
 	case "${type}" in
 	tcp)
 		# shellcheck disable=SC2016 # Positional arguments expand in the child shell.
@@ -316,7 +329,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, .url, .jq, .pattern, .format, .push, .appid, .token_url) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, .url, .jq, .pattern, .format, .push, .appid, .token_url, .relay) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false
