@@ -378,24 +378,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "master.newbiesplayground.net",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "undying",
-            "key": "      ",
-            "label": "GameSpy"
-          },
-          "status": "no-response",
-          "last_seen": "2026-10-24",
-          "servers": null,
-          "official": false,
-          "check_error": "incomplete-response",
-          "last_checked": "2026-12-16",
-          "failed_checks": 3
-        },
-        {
           "host": "master.fragaholic.com",
           "port": 27900,
           "probe": {
@@ -410,79 +392,6 @@
           "servers": 2,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
-        },
-        {
-          "host": "master-au.unrealarchive.org",
-          "port": 27900,
-          "interval": 30,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "undying",
-            "key": "      ",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-response",
-          "servers": null,
-          "last_seen": "2026-10-24",
-          "check_error": "incomplete-response",
-          "last_checked": "2026-12-16",
-          "failed_checks": 3
-        },
-        {
-          "host": "master.noccer.de",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "undying",
-            "key": "      ",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-response",
-          "servers": null,
-          "last_seen": "2026-10-24",
-          "check_error": "incomplete-response",
-          "last_checked": "2026-12-16",
-          "failed_checks": 3
-        },
-        {
-          "host": "master.eatsleeput.com",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "undying",
-            "key": "      ",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-response",
-          "servers": null,
-          "last_seen": "2026-10-24",
-          "check_error": "incomplete-response",
-          "last_checked": "2026-12-16",
-          "failed_checks": 3
-        },
-        {
-          "host": "master.frag-net.com",
-          "port": 27900,
-          "probe": {
-            "type": "gamespy",
-            "port": 28900,
-            "gamename": "undying",
-            "key": "      ",
-            "label": "GameSpy"
-          },
-          "official": false,
-          "status": "no-response",
-          "servers": null,
-          "last_seen": "2026-10-24",
-          "check_error": "incomplete-response",
-          "last_checked": "2026-12-16",
-          "failed_checks": 3
         },
         {
           "host": "master2.opnheat.net",
@@ -537,7 +446,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. Masters showing no response reject Undying's registered key, so the game cannot fetch a list from them. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
     },
     {
       "name": "DDNet / Teeworlds",
@@ -2899,24 +2808,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "dpmaster.tchr.no",
-          "port": 27950,
-          "probe": {
-            "type": "getservers",
-            "port": 27950,
-            "game": "Nexuiz",
-            "protocol": 3,
-            "label": "Nexuiz"
-          },
-          "status": "no-response",
-          "last_seen": "2026-10-27",
-          "servers": null,
-          "official": false,
-          "last_checked": "2026-12-16",
-          "check_error": "no-reply",
-          "failed_checks": 3
-        },
-        {
           "host": "dpm.dpmaster.org",
           "port": 27777,
           "probe": {
@@ -2933,7 +2824,16 @@
           "last_checked": "2026-12-16"
         }
       ],
-      "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project."
+      "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project.",
+      "retired": [
+        {
+          "host": "dpmaster.tchr.no",
+          "port": 27950,
+          "official": false,
+          "down_since": "2026-10-28",
+          "reason": "Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27."
+        }
+      ]
     },
     {
       "name": "Odamex",
@@ -2967,8 +2867,22 @@
           "last_checked": "2026-12-16",
           "check_error": "no-reply",
           "failed_checks": 1
+        },
+        {
+          "host": "voxelsoft.com",
+          "port": 15000,
+          "probe": {
+            "type": "odamex",
+            "port": 15000
+          },
+          "official": false,
+          "status": "online",
+          "servers": 123,
+          "last_seen": "2026-12-16",
+          "last_checked": "2026-12-16"
         }
-      ]
+      ],
+      "notes": "master1.odamex.net and voxelsoft.com are default masters in the Odamex launcher."
     },
     {
       "name": "OpenArena",
@@ -3198,24 +3112,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "dpmaster.tchr.no",
-          "port": 27950,
-          "probe": {
-            "type": "getservers",
-            "port": 27950,
-            "game": "DarkPlaces-Quake",
-            "protocol": 3,
-            "label": "Quake (DarkPlaces)"
-          },
-          "status": "no-response",
-          "last_seen": "2026-10-27",
-          "servers": null,
-          "official": false,
-          "last_checked": "2026-12-16",
-          "check_error": "no-reply",
-          "failed_checks": 3
-        },
-        {
           "host": "dpm.dpmaster.org",
           "port": 27777,
           "probe": {
@@ -3232,7 +3128,16 @@
           "last_checked": "2026-12-16"
         }
       ],
-      "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project."
+      "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project.",
+      "retired": [
+        {
+          "host": "dpmaster.tchr.no",
+          "port": 27950,
+          "official": false,
+          "down_since": "2026-10-28",
+          "reason": "Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27."
+        }
+      ]
     },
     {
       "name": "Quake 2",
@@ -6078,13 +5983,11 @@
             "protocol": 68,
             "label": "Urban Terror"
           },
-          "status": "no-response",
-          "last_seen": "2026-12-15",
-          "servers": null,
+          "status": "online",
+          "last_seen": "2026-12-16",
+          "servers": 261,
           "official": true,
-          "last_checked": "2026-12-16",
-          "check_error": "no-reply",
-          "failed_checks": 1
+          "last_checked": "2026-12-16"
         },
         {
           "host": "master2.urbanterror.info",
@@ -6192,24 +6095,15 @@
           "servers": 23,
           "official": false,
           "last_checked": "2026-12-16"
-        },
+        }
+      ],
+      "retired": [
         {
           "host": "dpmaster.tchr.no",
           "port": 27950,
-          "probe": {
-            "type": "getservers",
-            "port": 27950,
-            "game": "Warsow",
-            "protocol": 22,
-            "label": "Warsow"
-          },
-          "status": "no-response",
-          "last_seen": "2026-10-27",
-          "servers": null,
           "official": false,
-          "last_checked": "2026-12-16",
-          "check_error": "no-reply",
-          "failed_checks": 3
+          "down_since": "2026-10-28",
+          "reason": "Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27."
         }
       ]
     },
@@ -6553,24 +6447,6 @@
           "last_checked": "2026-12-16"
         },
         {
-          "host": "dpmaster.tchr.no",
-          "port": 27950,
-          "probe": {
-            "type": "getservers",
-            "port": 27950,
-            "game": "Xonotic",
-            "protocol": 3,
-            "label": "Xonotic"
-          },
-          "status": "no-response",
-          "last_seen": "2026-10-27",
-          "servers": null,
-          "official": false,
-          "last_checked": "2026-12-16",
-          "check_error": "no-reply",
-          "failed_checks": 3
-        },
-        {
           "host": "dpm.dpmaster.org",
           "port": 27777,
           "probe": {
@@ -6587,7 +6463,16 @@
           "last_checked": "2026-12-16"
         }
       ],
-      "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project."
+      "notes": "dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project.",
+      "retired": [
+        {
+          "host": "dpmaster.tchr.no",
+          "port": 27950,
+          "official": false,
+          "down_since": "2026-10-28",
+          "reason": "Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27."
+        }
+      ]
     },
     {
       "name": "Zandronum",
@@ -7656,36 +7541,6 @@
           "last_checked": "2026-12-16",
           "check_error": "no-reply",
           "failed_checks": 1
-        },
-        {
-          "host": "t1m1.masters.tribesmasterserver.com",
-          "port": 28000,
-          "probe": {
-            "type": "tribes1",
-            "port": 28000
-          },
-          "official": false,
-          "status": "no-response",
-          "servers": null,
-          "last_seen": null,
-          "check_error": "no-reply",
-          "last_checked": "2026-12-16",
-          "failed_checks": 3
-        },
-        {
-          "host": "t1m1.tribes0.com",
-          "port": 28000,
-          "probe": {
-            "type": "tribes1",
-            "port": 28000
-          },
-          "official": false,
-          "status": "no-response",
-          "servers": null,
-          "last_seen": null,
-          "check_error": "no-reply",
-          "last_checked": "2026-12-16",
-          "failed_checks": 3
         }
       ],
       "retired": [
@@ -7737,6 +7592,20 @@
           "official": false,
           "down_since": "2026-10-24",
           "reason": "Community master. The hostname resolves to 0.0.0.0."
+        },
+        {
+          "host": "t1m1.masters.tribesmasterserver.com",
+          "port": 28000,
+          "official": false,
+          "down_since": "2026-10-24",
+          "reason": "Community master. The hostname resolves but has not answered a check."
+        },
+        {
+          "host": "t1m1.tribes0.com",
+          "port": 28000,
+          "official": false,
+          "down_since": "2026-10-24",
+          "reason": "Community master. The hostname resolves but has not answered a check."
         }
       ]
     },

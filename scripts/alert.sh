@@ -39,10 +39,14 @@ This issue closes itself when the master answers a daily check again." >/dev/nul
 done < <(transitions)
 
 online=$(online_sockets)
+listed=$(jq -r '.games[].masters[] | if .port then "\(.host):\(.port)" else .host end' "$current" | sort -u)
 while IFS=$'\t' read -r number socket; do
 	[ -n "$number" ] || continue
 	if grep -qxF "$socket" <<<"$online"; then
 		gh issue close "$number" --comment "\`$socket\` answered the check on $today." >/dev/null
 		echo "Closed issue #$number for $socket"
+	elif ! grep -qxF "$socket" <<<"$listed"; then
+		gh issue close "$number" --comment "\`$socket\` is retired and no longer checked." >/dev/null
+		echo "Closed issue #$number for retired $socket"
 	fi
 done <<<"$open_issues"

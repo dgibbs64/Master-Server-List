@@ -311,7 +311,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Clive Barker's Undying
 
-Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. Masters showing no response reject Undying's registered key, so the game cannot fetch a list from them. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -321,11 +321,6 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 | `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-16 |
 | `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 | `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-16 |
-| `master.newbiesplayground.net:27900` | Community | ⚠️ No response | - | 2026-10-24 |
-| `master-au.unrealarchive.org:27900` | Community | ⚠️ No response | - | 2026-10-24 |
-| `master.noccer.de:27900` | Community | ⚠️ No response | - | 2026-10-24 |
-| `master.eatsleeput.com:27900` | Community | ⚠️ No response | - | 2026-10-24 |
-| `master.frag-net.com:27900` | Community | ⚠️ No response | - | 2026-10-24 |
 
 ### Retired master servers
 
@@ -684,12 +679,20 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 |---|---|---|---|---|
 | `dpmaster.deathmask.net:27950` | Community | ✅ Online | 20 | 2026-12-16 |
 | `dpm.dpmaster.org:27777` | Community | ✅ Online | 0 | 2026-12-16 |
-| `dpmaster.tchr.no:27950` | Community | ⚠️ No response | - | 2026-10-27 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `dpmaster.tchr.no:27950` | Community | Not answering since 2026-10-28 | Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27. |
 
 ## Odamex
 
+master1.odamex.net and voxelsoft.com are default masters in the Odamex launcher.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
+| `voxelsoft.com:15000` | Community | ✅ Online | 123 | 2026-12-16 |
 | `master1.odamex.net:15000` | Official | ⚠️ No response | - | 2026-12-15 |
 | `master2.odamex.net:15000` | Official | ⚠️ No response | - | 2026-12-15 |
 
@@ -736,7 +739,12 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 |---|---|---|---|---|
 | `dpmaster.deathmask.net:27950` | Community | ✅ Online | 26 | 2026-12-16 |
 | `dpm.dpmaster.org:27777` | Community | ✅ Online | 1 | 2026-12-16 |
-| `dpmaster.tchr.no:27950` | Community | ⚠️ No response | - | 2026-10-27 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `dpmaster.tchr.no:27950` | Community | Not answering since 2026-10-28 | Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27. |
 
 ## Quake 2
 
@@ -1183,7 +1191,7 @@ OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=M
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master2.urbanterror.info:27900` | Official | ✅ Online | 265 | 2026-12-16 |
-| `master.urbanterror.info:27900` | Official | ⚠️ No response | - | 2026-12-15 |
+| `master.urbanterror.info:27900` | Official | ✅ Online | 261 | 2026-12-16 |
 
 ## Vintage Story
 
@@ -1211,7 +1219,12 @@ This game has no classic master server. Its public server list is a web API, che
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `dpmaster.deathmask.net:27950` | Community | ✅ Online | 23 | 2026-12-16 |
-| `dpmaster.tchr.no:27950` | Community | ⚠️ No response | - | 2026-10-27 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `dpmaster.tchr.no:27950` | Community | Not answering since 2026-10-28 | Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27. |
 
 ## Wheel of Time
 
@@ -1272,7 +1285,12 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 |---|---|---|---|---|
 | `dpmaster.deathmask.net:27950` | Community | ✅ Online | 299 | 2026-12-16 |
 | `dpm.dpmaster.org:27777` | Community | ✅ Online | 270 | 2026-12-16 |
-| `dpmaster.tchr.no:27950` | Community | ⚠️ No response | - | 2026-10-27 |
+
+### Retired master servers
+
+| Master server | Run by | Gone | Notes |
+|---|---|---|---|
+| `dpmaster.tchr.no:27950` | Community | Not answering since 2026-10-28 | Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27. |
 
 ## Zandronum
 
@@ -1705,8 +1723,6 @@ Point the game at the community masters by pasting $Server::MasterAddressN0 into
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `t1m1.pu.net:28000` | Community | ⚠️ No response | - | 2026-12-16 |
-| `t1m1.masters.tribesmasterserver.com:28000` | Community | ⚠️ No response | - | Never |
-| `t1m1.tribes0.com:28000` | Community | ⚠️ No response | - | Never |
 
 ### Retired master servers
 
@@ -1719,6 +1735,8 @@ Point the game at the community masters by pasting $Server::MasterAddressN0 into
 | `t1m2.masters.dynamix1.com:28000` | Official | Not answering since 2026-10-24 | Dynamix backup master. The hostname no longer resolves. |
 | `skbmaster.ath.cx:28000` | Community | Not answering since 2026-10-24 | Community master. The hostname resolves to 0.0.0.0. |
 | `kigen.ath.cx:28000` | Community | Not answering since 2026-10-24 | Community master. The hostname resolves to 0.0.0.0. |
+| `t1m1.masters.tribesmasterserver.com:28000` | Community | Not answering since 2026-10-24 | Community master. The hostname resolves but has not answered a check. |
+| `t1m1.tribes0.com:28000` | Community | Not answering since 2026-10-24 | Community master. The hostname resolves but has not answered a check. |
 
 ## Unreal Tournament 4 (pre-alpha)
 
