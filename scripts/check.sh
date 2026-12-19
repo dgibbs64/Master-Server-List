@@ -155,7 +155,7 @@ addresses_tribes1() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" token replied version
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" token replied version
 	local -a versions
 	if [[ "${relay}" == true ]]; then
 		if ! curl -fsS --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
@@ -197,6 +197,10 @@ probe_once() {
 			url="${url//\{token\}/${token}}"
 		fi
 		if curl -fsSL --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${url}" 2>/dev/null; then
+			if [[ -n "${blocked}" ]] && grep -aqE "${blocked}" "${reply}"; then
+				echo "skip||blocked"
+				return 0
+			fi
 			count=""
 			if [[ -n "${jqexpr}" ]]; then
 				count="$(jq -r "${jqexpr}" "${reply}" 2>/dev/null)" || count=""
@@ -329,7 +333,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, .url, .jq, .pattern, .format, .push, .appid, .token_url, .relay) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, .url, .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false
