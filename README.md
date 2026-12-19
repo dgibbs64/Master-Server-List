@@ -223,8 +223,8 @@ Status as of: 2026-12-19
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master2.alienarena.org:27900` | Official | ✅ Online | 16 | 2026-12-19 |
-| `master.alienarena.org:27900` | Official | ✅ Online | 15 | 2026-12-19 |
+| `master2.alienarena.org:27900` | [Official](https://alienarena.org/) | ✅ Online | 16 | 2026-12-19 |
+| `master.alienarena.org:27900` | [Official](https://alienarena.org/) | ✅ Online | 15 | 2026-12-19 |
 
 ## AssaultCube
 
@@ -232,17 +232,17 @@ The master returns its list over HTTP. It answers banned addresses with a single
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ms.cubers.net` | Official | ✅ Online | 57 | 2026-12-19 |
+| `ms.cubers.net` | [Official](https://assault.cubers.net/) | ✅ Online | 57 | 2026-12-19 |
 
 ## Battlefield 1942
 
-Needs the multiplayer patch from bf1942.org, which points the game at this master. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Needs the multiplayer patch from bf1942.org, which points the game at this master.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.bf1942.org` | Community | ✅ Online | 90 | 2026-12-19 |
-| `echo-gaming.com` | Community | ✅ Online | 87 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.bf1942.org` | [Community](http://bf1942.org/) | ✅ Online | 90 | 2026-12-19 |
+| `echo-gaming.com` | [Community](https://echo-gaming.com/) | ✅ Online | 87 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -257,17 +257,15 @@ This game has no classic master server. Its public server list is a web API, che
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `backend.beammp.com` | Official | ✅ Online | 3693 | 2026-12-19 |
+| `backend.beammp.com` | [Official](https://beammp.com/) | ✅ Online | 3693 | 2026-12-19 |
 
 ## Call of Duty
-
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `codmaster.activision.com:20510` | Official | ✅ Online | 145 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 141 | 2026-12-15 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -277,13 +275,11 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Call of Duty 2
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 561 | 2026-12-15 |
 | `cod2master.activision.com:20710` | Official | ✅ Online | 506 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -296,7 +292,7 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `cod4master.activision.com:20810` | Official | ✅ Online | 1225 | 2026-12-19 |
-| `master.cod.pm:20810` | Community | ✅ Online | 1020 | 2026-12-19 |
+| `master.cod.pm:20810` | [Community](https://cod.pm/) | ✅ Online | 1020 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -314,21 +310,21 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.chocolate-doom.org:2342` | Official | ✅ Online | 34 | 2026-12-19 |
+| `master.chocolate-doom.org:2342` | [Official](https://www.chocolate-doom.org/) | ✅ Online | 34 | 2026-12-19 |
 
 ## Clive Barker's Undying
 
-Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 2 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 2 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 2 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 2 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -343,7 +339,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master1.ddnet.org` | Official | ✅ Online | 1458 | 2026-12-19 |
+| `master1.ddnet.org` | [Official](https://ddnet.org/) | ✅ Online | 1458 | 2026-12-19 |
 
 ## Deus Ex
 
@@ -351,19 +347,19 @@ OpnHeat setup: https://opnheat.net/games/deusex. Both masters answered the confi
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.deusexnetwork.com:27900` | Community | ✅ Online | 6 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 6 | 2026-12-19 |
+| `master.deusexnetwork.com:27900` | [Community](https://www.deusexnetwork.com/) | ✅ Online | 6 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 6 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 6 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 6 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 6 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 6 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 6 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 6 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 6 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 6 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 6 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 6 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 6 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 6 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -384,15 +380,15 @@ OpnHeat setup: https://opnheat.net/games/deusex. Both masters answered the confi
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 1 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 1 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 1 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 1 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 1 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 1 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
 
 ### Retired master servers
@@ -407,33 +403,31 @@ The leaked 2001 build, which still has a small multiplayer community.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 4 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 4 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 4 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 4 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 4 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 4 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 4 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
 
 ## Global Operations
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 4 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 4 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 4 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 4 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 4 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 4 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 4 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 4 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -444,12 +438,12 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Halo: Combat Evolved
 
-Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `s1.master.hosthpc.com` | Official | ✅ Online | 84 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -459,21 +453,19 @@ Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to
 
 ## Heretic II
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 3 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 3 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
-| `master.maraakate.org:27900` | Community | ✅ Online | 3 | 2026-12-19 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 2 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 2 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 2 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 2 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 2 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -490,7 +482,7 @@ Only master.maraakate.org is known to list HeXen II servers. It is a GameSpy-com
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 1 | 2026-12-19 |
 
 ## HeXenWorld
 
@@ -498,7 +490,7 @@ Only master.maraakate.org is known to list HeXenWorld servers. It is a GameSpy-c
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | Community | ✅ Online | 3 | 2026-12-19 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -514,9 +506,9 @@ qtracker's website is gone, but gsm.qtracker.com still serves GameSpy lists. Its
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 0 | 2026-12-17 |
-| `master.333networks.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -531,17 +523,17 @@ master.kingpin.info answers Quake II style queries and lists each server's query
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.kingpin.info:27900` | Community | ✅ Online | 37 | 2026-12-19 |
-| `master.maraakate.org:27900` | Community | ✅ Online | 36 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 31 | 2026-12-19 |
+| `master.kingpin.info:27900` | [Community](https://www.kingpin.info/) | ✅ Online | 37 | 2026-12-19 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 36 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 32 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 31 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 31 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 31 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 31 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 31 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 31 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 31 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 31 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 31 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 31 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 31 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 31 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 31 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 2 | 2026-12-17 |
 
 ### Retired master servers
@@ -556,27 +548,27 @@ This game has no classic master server. Its public server list is a web API, che
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `servers.luanti.org` | Official | ✅ Online | 454 | 2026-12-19 |
+| `servers.luanti.org` | [Official](https://www.luanti.org/) | ✅ Online | 454 | 2026-12-19 |
 
 ## Medal of Honor: Allied Assault
 
-Spearhead and Breakthrough have their own entries below. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Spearhead and Breakthrough have their own entries below.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.errorist.eu:27900` | Community | ✅ Online | 378 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 373 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 373 | 2026-12-19 |
 | `master.x-null.net:27900` | Community | ✅ Online | 363 | 2026-12-19 |
-| `master.gametir.com:27900` | Community | ✅ Online | 362 | 2026-12-19 |
+| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 362 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 358 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 358 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 357 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 352 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 336 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 310 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 251 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 358 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 357 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 352 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 336 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 310 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 251 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 4 | 2026-12-17 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -588,22 +580,22 @@ Spearhead and Breakthrough have their own entries below. renwspy (https://github
 
 ## Medal of Honor: Allied Assault Breakthrough
 
-Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Needs the patched binaries from 333networks.com/instructions/mohaa.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.errorist.eu:27900` | Community | ✅ Online | 46 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 46 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 46 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 46 | 2026-12-19 |
 | `master.x-null.net:27900` | Community | ✅ Online | 46 | 2026-12-19 |
-| `master.gametir.com:27900` | Community | ✅ Online | 46 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 45 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 45 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 43 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 43 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 40 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 37 | 2026-12-19 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 46 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 45 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 45 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 43 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 43 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 40 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 37 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -614,22 +606,22 @@ Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (htt
 
 ## Medal of Honor: Allied Assault Spearhead
 
-Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Needs the patched binaries from 333networks.com/instructions/mohaa.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 71 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 64 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 71 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 64 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 64 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 64 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 64 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 64 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 64 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 64 | 2026-12-19 |
 | `master.x-null.net:27900` | Community | ✅ Online | 64 | 2026-12-19 |
-| `master.gametir.com:27900` | Community | ✅ Online | 64 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 63 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 63 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 59 | 2026-12-19 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 64 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 63 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 63 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 59 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -644,17 +636,17 @@ OpnHeat setup: https://opnheat.net/games/mobileforces. Both masters answered the
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 1 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 1 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 1 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 1 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 1 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 1 | 2026-12-19 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -669,18 +661,18 @@ The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to li
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.oldunreal.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 0 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 0 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-19 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -695,7 +687,7 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 22 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 22 | 2026-12-19 |
 | `dpm.dpmaster.org:27777` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
@@ -710,9 +702,9 @@ master1.odamex.net and voxelsoft.com are default masters in the Odamex launcher.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master1.odamex.net:15000` | Official | ✅ Online | 153 | 2026-12-19 |
-| `master2.odamex.net:15000` | Official | ✅ Online | 153 | 2026-12-19 |
-| `voxelsoft.com:15000` | Community | ✅ Online | 122 | 2026-12-19 |
+| `master1.odamex.net:15000` | [Official](https://odamex.net/) | ✅ Online | 153 | 2026-12-19 |
+| `master2.odamex.net:15000` | [Official](https://odamex.net/) | ✅ Online | 153 | 2026-12-19 |
+| `voxelsoft.com:15000` | [Community](http://voxelsoft.com/) | ✅ Online | 122 | 2026-12-19 |
 
 ## OpenArena
 
@@ -720,22 +712,22 @@ dpmaster.deathmask.net is OpenArena's built-in default master (sv_master1). It i
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 109 | 2026-12-19 |
-| `master.ioquake3.org:27950` | Community | ✅ Online | 69 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 109 | 2026-12-19 |
+| `master.ioquake3.org:27950` | [Community](https://ioquake3.org/) | ✅ Online | 69 | 2026-12-19 |
 
 ## Postal 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.errorist.eu:27900` | Community | ✅ Online | 58 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 54 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 54 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 54 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 54 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 52 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 51 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 50 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 46 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 45 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 25 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 51 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 50 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 46 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 45 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 25 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -747,7 +739,7 @@ dpmaster.deathmask.net is OpenArena's built-in default master (sv_master1). It i
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 5 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 5 | 2026-12-19 |
 
 ## Quake (DarkPlaces)
 
@@ -755,7 +747,7 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 34 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 34 | 2026-12-19 |
 | `dpm.dpmaster.org:27777` | Community | ✅ Online | 9 | 2026-12-19 |
 
 ### Retired master servers
@@ -770,9 +762,9 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | Community | ✅ Online | 405 | 2026-12-19 |
-| `master.quakeservers.net:27900` | Community | ✅ Online | 109 | 2026-12-19 |
-| `master.itbacon.com:27900` | Community | ✅ Online | 28 | 2026-12-19 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 405 | 2026-12-19 |
+| `master.quakeservers.net:27900` | [Community](https://www.quakeservers.net/) | ✅ Online | 109 | 2026-12-19 |
+| `master.itbacon.com:27900` | [Community](https://itbacon.com/) | ✅ Online | 28 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -786,11 +778,11 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.quake3arena.com:27950` | Official | ✅ Online | 1078 | 2026-12-19 |
-| `master.ioquake3.org:27950` | Community | ✅ Online | 952 | 2026-12-19 |
+| `master.ioquake3.org:27950` | [Community](https://ioquake3.org/) | ✅ Online | 952 | 2026-12-19 |
 | `master.maverickservers.com:27950` | Community | ✅ Online | 483 | 2026-12-19 |
-| `master0.excessiveplus.net:27950` | Community | ✅ Online | 230 | 2026-12-19 |
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 204 | 2026-12-19 |
-| `master.huxxer.de:27950` | Community | ✅ Online | 86 | 2026-12-19 |
+| `master0.excessiveplus.net:27950` | [Community](https://www.excessiveplus.net/) | ✅ Online | 230 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 204 | 2026-12-19 |
+| `master.huxxer.de:27950` | [Community](https://huxxer.de/) | ✅ Online | 86 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -805,7 +797,7 @@ master.quakehub.net runs the open-source quakehub-q4master (https://github.com/b
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `q4master.idsoftware.com:27650` | Official | ✅ Online | 23 | 2026-12-19 |
-| `master.quakehub.net:27650` | Community | ✅ Online | 16 | 2026-12-19 |
+| `master.quakehub.net:27650` | [Community](https://quakehub.net/) | ✅ Online | 16 | 2026-12-19 |
 
 ## QuakeWorld
 
@@ -813,18 +805,18 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | Community | ✅ Online | 796 | 2026-12-19 |
-| `master.quakeservers.net:27000` | Community | ✅ Online | 633 | 2026-12-19 |
-| `qwmaster.fodquake.net:27000` | Community | ✅ Online | 596 | 2026-12-19 |
-| `master.quakeworld.nu:27000` | Community | ✅ Online | 294 | 2026-12-19 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 796 | 2026-12-19 |
+| `master.quakeservers.net:27000` | [Community](https://www.quakeservers.net/) | ✅ Online | 633 | 2026-12-19 |
+| `qwmaster.fodquake.net:27000` | [Community](http://fodquake.net/) | ✅ Online | 596 | 2026-12-19 |
+| `master.quakeworld.nu:27000` | [Community](https://www.quakeworld.nu/) | ✅ Online | 294 | 2026-12-19 |
 
 ## Return to Castle Wolfenstein
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `wolfmaster.s4ndmod.com:27950` | Community | ✅ Online | 119 | 2026-12-19 |
+| `wolfmaster.s4ndmod.com:27950` | [Community](https://s4ndmod.com/) | ✅ Online | 119 | 2026-12-19 |
 | `wolfmaster.idsoftware.com:27950` | Official | ✅ Online | 98 | 2026-12-19 |
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 55 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 55 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -834,22 +826,22 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 
 ## Rune
 
-OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 32 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 32 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 32 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 31 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 31 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 27 | 2026-12-19 |
-| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 31 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 27 | 2026-12-19 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -868,27 +860,27 @@ This game has no classic master server. Its public server list is a web API, che
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.open.mp` | Official | ✅ Online | 1429 | 2026-12-19 |
+| `api.open.mp` | [Official](https://open.mp/) | ✅ Online | 1429 | 2026-12-19 |
 
 ## Sauerbraten
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.sauerbraten.org:28787` | Official | ✅ Online | 63 | 2026-12-19 |
+| `master.sauerbraten.org:28787` | [Official](http://sauerbraten.org/) | ✅ Online | 63 | 2026-12-19 |
 
 ## Serious Sam
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.errorist.eu:27900` | Community | ✅ Online | 42 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 42 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 41 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 41 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 42 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 41 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 41 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 41 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 41 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 41 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 41 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 41 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 41 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 41 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 41 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 41 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -899,21 +891,19 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Serious Sam: Second Encounter
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 78 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 78 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 78 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 78 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 77 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 75 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 75 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 75 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 74 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 73 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 72 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 71 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 74 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 73 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 72 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 71 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 3 | 2026-12-18 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -927,7 +917,7 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.smokin-guns.org:27950` | Official | ✅ Online | 10 | 2026-12-19 |
+| `master.smokin-guns.org:27950` | [Official](https://www.smokin-guns.org/) | ✅ Online | 10 | 2026-12-19 |
 
 ## Soldat
 
@@ -935,21 +925,21 @@ This game has no classic master server. Its public server list is a web API, che
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.soldat.pl` | Official | ✅ Online | 70 | 2026-12-19 |
+| `api.soldat.pl` | [Official](https://soldat.pl/) | ✅ Online | 70 | 2026-12-19 |
 
 ## Soldier of Fortune
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 32 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 32 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 32 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 32 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 32 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 32 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 32 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 30 | 2026-12-18 |
 
 ### Retired master servers
@@ -964,15 +954,15 @@ This game has no classic master server. Its public server list is a web API, che
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.1fxmod.org:20110` | Community | ✅ Online | 58 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 0 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 0 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -987,9 +977,9 @@ The game needs the community master server patch (or a hosts file entry for ef2m
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.hazardmodding.com:29250` | Community | ✅ Online | 6 | 2026-12-19 |
+| `master.hazardmodding.com:29250` | [Community](https://hazardmodding.com/) | ✅ Online | 6 | 2026-12-19 |
 | `master.stef2.daggolin.de:29250` | Community | ✅ Online | 6 | 2026-12-19 |
-| `ef2master.sfu-server.de:29250` | Community | ✅ Online | 6 | 2026-12-19 |
+| `ef2master.sfu-server.de:29250` | [Community](http://sfu-server.de/) | ✅ Online | 6 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1002,8 +992,8 @@ The game needs the community master server patch (or a hosts file entry for ef2m
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.stef1.daggolin.de:27953` | Community | ✅ Online | 41 | 2026-12-19 |
-| `master.stvef.org:27953` | Community | ✅ Online | 40 | 2026-12-19 |
-| `efmaster.tjps.eu:27953` | Community | ✅ Online | 40 | 2026-12-19 |
+| `master.stvef.org:27953` | [Community](https://stvef.org/) | ✅ Online | 40 | 2026-12-19 |
+| `efmaster.tjps.eu:27953` | [Community](https://tjps.eu/) | ✅ Online | 40 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1015,9 +1005,9 @@ The game needs the community master server patch (or a hosts file entry for ef2m
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.jkhub.org:28060` | Community | ✅ Online | 72 | 2026-12-19 |
-| `master.jk2mv.org:28060` | Community | ✅ Online | 61 | 2026-12-19 |
-| `master.ouned.de:28060` | Community | ✅ Online | 61 | 2026-12-19 |
+| `master.jkhub.org:28060` | [Community](https://jkhub.org/) | ✅ Online | 72 | 2026-12-19 |
+| `master.jk2mv.org:28060` | [Community](https://jk2mv.org/) | ✅ Online | 61 | 2026-12-19 |
+| `master.ouned.de:28060` | [Community](https://ouned.de/) | ✅ Online | 61 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1029,8 +1019,8 @@ The game needs the community master server patch (or a hosts file entry for ef2m
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.jkhub.org:29060` | Community | ✅ Online | 269 | 2026-12-19 |
-| `master.jk2mv.org:29060` | Community | ✅ Online | 5 | 2026-12-19 |
+| `master.jkhub.org:29060` | [Community](https://jkhub.org/) | ✅ Online | 269 | 2026-12-19 |
+| `master.jk2mv.org:29060` | [Community](https://jk2mv.org/) | ✅ Online | 5 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1042,13 +1032,13 @@ The game needs the community master server patch (or a hosts file entry for ef2m
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.tesseract.gg:41999` | Official | ✅ Online | 4 | 2026-12-19 |
+| `master.tesseract.gg:41999` | [Official](http://tesseract.gg/) | ✅ Online | 4 | 2026-12-19 |
 
 ## Tremulous
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.tremulous.net:30710` | Official | ✅ Online | 9 | 2026-12-19 |
+| `master.tremulous.net:30710` | [Official](https://tremulous.net/) | ✅ Online | 9 | 2026-12-19 |
 
 ## Tribes 2
 
@@ -1056,22 +1046,22 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.tribesnext.com` | Community | ✅ Online | 34 | 2026-12-19 |
+| `master.tribesnext.com` | [Community](https://tribesnext.com/) | ✅ Online | 34 | 2026-12-19 |
 
 ## Turok 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 0 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 0 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1081,26 +1071,26 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 
 ## Unreal
 
-OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 86 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 86 | 2026-12-19 |
 | `master.oldunreal.com:27900` | Community | ✅ Online | 85 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 85 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 85 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 85 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 85 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 85 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 85 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 85 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 83 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 85 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 85 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 83 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 83 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 83 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 83 | 2026-12-19 |
 | `master.hypercoop.tk:27900` | Community | ✅ Online | 73 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 5 | 2026-12-19 |
-| `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.exsurge.net:27900` | [Community](http://exsurge.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1118,21 +1108,19 @@ OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate en
 
 ## Unreal Tournament 2003
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 0 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 0 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1142,24 +1130,24 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Unreal Tournament 2004
 
-Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a UT2004-protocol master on port 28902; add master.renwspy.com to the game's master server list to use it.
+Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ut2004master.333networks.com:28902` | Community | ✅ Online | 611 | 2026-12-19 |
+| `ut2004master.333networks.com:28902` | [Community](https://333networks.com/) | ✅ Online | 611 | 2026-12-19 |
 | `ut2004master.errorist.eu:28902` | Community | ✅ Online | 568 | 2026-12-19 |
-| `ut2004master.gonespy.com:28902` | Community | ✅ Online | 549 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 3 | 2026-12-19 |
+| `ut2004master.gonespy.com:28902` | [Community](https://github.com/gonespy) | ✅ Online | 549 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 3 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 3 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 3 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 3 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
-| `utmaster2.opnheat.net:28902` | Community | ✅ Online | 1 | 2026-12-19 |
-| `utmaster.opnheat.net:28902` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28902` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 3 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 3 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 3 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 3 | 2026-12-19 |
+| `utmaster2.opnheat.net:28902` | [Community](https://opnheat.net/) | ✅ Online | 1 | 2026-12-19 |
+| `utmaster.opnheat.net:28902` | [Community](https://opnheat.net/) | ✅ Online | 1 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28902` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1172,26 +1160,26 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 
 ## Unreal Tournament 99
 
-OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.frag-net.com:27900` | Community | ✅ Online | 935 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 935 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 933 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 932 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 930 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 930 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 929 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 928 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 932 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 930 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 930 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 929 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 928 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 927 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 924 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 924 | 2026-12-19 |
 | `master.oldunreal.com:27900` | Community | ✅ Online | 924 | 2026-12-19 |
-| `lists.gameserverlister.com:80` | Community | ✅ Online | 785 | 2026-12-19 |
+| `lists.gameserverlister.com:80` | [Community](https://github.com/cetteup/GameserverLister) | ✅ Online | 785 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 316 | 2026-12-19 |
-| `master2.opnheat.net:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.opnheat.net:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 1 | 2026-12-19 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 1 | 2026-12-19 |
+| `master.exsurge.net:27900` | [Community](http://exsurge.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1213,8 +1201,8 @@ OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=M
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master2.urbanterror.info:27900` | Official | ✅ Online | 289 | 2026-12-19 |
-| `master.urbanterror.info:27900` | Official | ✅ Online | 281 | 2026-12-19 |
+| `master2.urbanterror.info:27900` | [Official](https://www.urbanterror.info/) | ✅ Online | 289 | 2026-12-19 |
+| `master.urbanterror.info:27900` | [Official](https://www.urbanterror.info/) | ✅ Online | 281 | 2026-12-19 |
 
 ## Vintage Story
 
@@ -1222,13 +1210,13 @@ This game has no classic master server. Its public server list is a web API, che
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `masterserver.vintagestory.at` | Official | ✅ Online | 2518 | 2026-12-19 |
+| `masterserver.vintagestory.at` | [Official](https://www.vintagestory.at/) | ✅ Online | 2518 | 2026-12-19 |
 
 ## Warfork
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 92 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 92 | 2026-12-19 |
 | `master1.forbidden.gg:27950` | - | ✅ Online | 92 | 2026-12-19 |
 
 ### Retired master servers
@@ -1241,7 +1229,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 26 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 26 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1255,17 +1243,17 @@ OpnHeat setup: https://opnheat.net/games/wot. Both masters answered the configur
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | Community | ✅ Online | 8 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 8 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 8 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 8 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 8 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 8 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 8 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 8 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 8 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 8 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 8 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 8 | 2026-12-19 |
-| `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 8 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 8 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 8 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 8 | 2026-12-19 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1280,7 +1268,7 @@ OpnHeat setup: https://opnheat.net/games/wot. Both masters answered the configur
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `etmaster.idsoftware.com:27950` | Official | ✅ Online | 543 | 2026-12-19 |
-| `master.etlegacy.com:27950` | Community | ✅ Online | 436 | 2026-12-19 |
+| `master.etlegacy.com:27950` | [Community](https://www.etlegacy.com/) | ✅ Online | 436 | 2026-12-19 |
 | `wolfmaster.idsoftware.com:27950` | Official | ✅ Online | 70 | 2026-12-19 |
 
 ### Retired master servers
@@ -1297,8 +1285,8 @@ Servers on World of Padman 1.7 report protocol 72, which is what these masters a
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.worldofpadman.net:27955` | Official | ✅ Online | 7 | 2026-12-19 |
-| `master.worldofpadman.com:27955` | Official | ✅ Online | 7 | 2026-12-19 |
+| `master.worldofpadman.net:27955` | [Official](https://worldofpadman.net/) | ✅ Online | 7 | 2026-12-19 |
+| `master.worldofpadman.com:27955` | [Official](https://worldofpadman.net/) | ✅ Online | 7 | 2026-12-19 |
 
 ## Xonotic
 
@@ -1306,7 +1294,7 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | Community | ✅ Online | 292 | 2026-12-19 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 292 | 2026-12-19 |
 | `dpm.dpmaster.org:27777` | Community | ✅ Online | 262 | 2026-12-19 |
 
 ### Retired master servers
@@ -1319,16 +1307,14 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.zandronum.com:15300` | Official | ✅ Online | 751 | 2026-12-19 |
+| `master.zandronum.com:15300` | [Official](https://zandronum.com/) | ✅ Online | 751 | 2026-12-19 |
 
 ## Battlefield 2142
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.playbf2.ru:28910` | Community | ✅ Online | 5 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.playbf2.ru:28910` | [Community](https://playbf2.ru/) | ✅ Online | 5 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1338,12 +1324,12 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Battlefield Vietnam
 
-ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `echo-gaming.com` | Community | ✅ Online | 10 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `echo-gaming.com` | [Community](https://echo-gaming.com/) | ✅ Online | 10 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1353,11 +1339,9 @@ ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 a
 
 ## Call of Juarez: Bound in Blood
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1367,11 +1351,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Chaser
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1381,12 +1363,10 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Contract J.A.C.K.
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 10 | 2026-12-16 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1396,12 +1376,12 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Crysis 2
 
-CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.cryspy.net:28910` | Community | ✅ Online | 6 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.cryspy.net:28910` | [Community](https://www.cryspy.net/) | ✅ Online | 6 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1411,11 +1391,9 @@ CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2. r
 
 ## Deer Hunter 2004
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1425,11 +1403,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Deer Hunter 2005
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1439,11 +1415,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Dirt Track Racing 2
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1453,11 +1427,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## F1 1999-2000 Compilation
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1467,12 +1439,12 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## F.E.A.R.
 
-The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `fear-community.org` | Community | ✅ Online | 37 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `fear-community.org` | [Community](https://fear-community.org/) | ✅ Online | 37 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1482,11 +1454,11 @@ The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC
 
 ## F.E.A.R. Perseus Mandate
 
-Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1496,11 +1468,11 @@ Before the shutdown, multiplayer used the openspy-client patch (https://github.c
 
 ## FlatOut 2
 
-Covers the retail and Zoom Platform editions, which register under different GameSpy names. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Covers the retail and Zoom Platform editions, which register under different GameSpy names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1510,11 +1482,11 @@ Covers the retail and Zoom Platform editions, which register under different Gam
 
 ## Gore: Ultimate Soldier
 
-Covers the original and Special Edition. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Covers the original and Special Edition.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1524,21 +1496,21 @@ Covers the original and Special Edition. renwspy (https://github.com/dead-game-e
 
 ## IGI 2: Covert Strike
 
-The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `igi2.alwaysdata.net` | Community | ✅ Online | 3 | 2026-12-19 |
-| `master.333networks.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `igi2.alwaysdata.net` | [Community](https://igi2multiplayer.pages.dev/) | ✅ Online | 3 | 2026-12-19 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.gonespy.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.newbiesplayground.net:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 1 | 2026-12-19 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 1 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master-au.unrealarchive.org:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.noccer.de:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.eatsleeput.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.frag-net.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 1 | 2026-12-19 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 1 | 2026-12-19 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 1 | 2026-12-19 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 1 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1548,11 +1520,11 @@ The 333networks master network lists IGI 2 servers through its GameSpy masters. 
 
 ## James Bond 007: Nightfire
 
-master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1562,11 +1534,9 @@ master.nightfirepc.com previously pointed at OpenSpy; it is not an independent r
 
 ## Legends of Might and Magic
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 2 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 2 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1576,11 +1546,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Line of Sight: Vietnam
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1590,11 +1558,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Need for Speed: Hot Pursuit 2
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1604,11 +1570,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## No One Lives Forever
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1618,12 +1582,12 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## No One Lives Forever 2
 
-qtracker's gsm.qtracker.com also lists the game. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+qtracker's gsm.qtracker.com also lists the game.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-17 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1633,11 +1597,9 @@ qtracker's gsm.qtracker.com also lists the game. renwspy (https://github.com/dea
 
 ## Painkiller
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 2 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 2 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1647,11 +1609,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Saints Row 2
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1661,11 +1621,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Sniper Elite
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1675,11 +1633,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Star Trek: Bridge Commander
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1689,12 +1645,12 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Star Wars: Republic Commando
 
-OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `swrcommando.master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `swrcommando.master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1704,12 +1660,12 @@ OpnHeat requires its patcher on both clients and servers: https://opnheat.net/ga
 
 ## THUG Pro
 
-A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `thugpro.master.opnheat.net:28910` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `thugpro.master.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1719,12 +1675,12 @@ A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher
 
 ## Tony Hawk's American Wasteland
 
-The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `rethawed.master.opnheat.net:28910` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `rethawed.master.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1734,11 +1690,9 @@ The OpnHeat entry is for the reTHAWed community mod, tested by its operator with
 
 ## Tony Hawk's Pro Skater 4
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1748,11 +1702,9 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Tribes: Vengeance
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1762,13 +1714,13 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## Unreal Tournament 3
 
-UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ut3.sk:28910` | Community | ✅ Online | 16 | 2026-12-19 |
-| `u3.opnheat.net:28910` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `ut3.sk:28910` | [Community](https://ut3.sk/) | ✅ Online | 16 | 2026-12-19 |
+| `u3.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1778,11 +1730,9 @@ UT3.sk requires its client patch and a new account; server owners need its patch
 
 ## Vietcong 2
 
-renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1792,12 +1742,12 @@ renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port o
 
 ## SWAT 4
 
-Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.swat4stats.com:27900` | Community | ✅ Online | 65 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.swat4stats.com:27900` | [Community](https://swat4stats.com/) | ✅ Online | 65 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1807,12 +1757,12 @@ Needs the swat4stats Engine.dll patch, which points the game at master.swat4stat
 
 ## Crysis
 
-CryMP replaces the GameSpy master. Its client points the game at m.crymp.org. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `m.crymp.org:27900` | Community | ✅ Online | 15 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `m.crymp.org:27900` | [Community](https://crymp.org/) | ✅ Online | 15 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1822,12 +1772,12 @@ CryMP replaces the GameSpy master. Its client points the game at m.crymp.org. re
 
 ## Crysis Wars
 
-crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.g.jedi95.us:28910` | Community | ✅ Online | 21 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.g.jedi95.us:28910` | [Community](https://crysiswarsmp.com/) | ✅ Online | 21 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1837,13 +1787,13 @@ crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with mast
 
 ## Vietcong
 
-Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `51.68.46.73:28900` | Community | ✅ Online | 53 | 2026-12-19 |
 | `46.28.109.117:28900` | Community | ✅ Online | 53 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1855,7 +1805,7 @@ Two community masters replace GameSpy for Vietcong. Players point master.gamespy
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `play.redeclipse.net:28800` | Official | ✅ Online | 16 | 2026-12-19 |
+| `play.redeclipse.net:28800` | [Official](https://redeclipse.net/) | ✅ Online | 16 | 2026-12-19 |
 
 ## Daikatana
 
@@ -1863,7 +1813,7 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | Community | ✅ Online | 14 | 2026-12-19 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 14 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ## SiN
@@ -1872,7 +1822,7 @@ Only master.maraakate.org is known to list SiN servers. master.maraakate.org is 
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | Community | ✅ Online | 3 | 2026-12-19 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-19 |
 
 ## Starsiege: Tribes
 
@@ -1910,10 +1860,10 @@ WON2, started by SteamlessProject.nl and NoWon, replaces Valve's WON service (sh
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master3.won2.steamlessproject.nl:27010` | Community | ✅ Online | 102 | 2026-12-19 |
-| `master4.won2.steamlessproject.nl:27010` | Community | ✅ Online | 102 | 2026-12-19 |
-| `master.won2.steamlessproject.nl:27010` | Community | ✅ Online | 101 | 2026-12-19 |
-| `master2.won2.steamlessproject.nl:27010` | Community | ✅ Online | 101 | 2026-12-19 |
+| `master3.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 102 | 2026-12-19 |
+| `master4.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 102 | 2026-12-19 |
+| `master.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 101 | 2026-12-19 |
+| `master2.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 101 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1935,7 +1885,7 @@ The Space Station 14 hub lists public servers. The count comes from its API.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `hub.spacestation14.com` | Official | ✅ Online | 203 | 2026-12-19 |
+| `hub.spacestation14.com` | [Official](https://spacestation14.com/) | ✅ Online | 203 | 2026-12-19 |
 
 ## Skyrim Together Reborn
 
@@ -1943,7 +1893,7 @@ Servers with bAnnounceServer on report to the mod's own list server, which its s
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `skyrim-reborn-list.skyrim-together.com` | Official | ✅ Online | 96 | 2026-12-19 |
+| `skyrim-reborn-list.skyrim-together.com` | [Official](https://skyrim-together.com/) | ✅ Online | 96 | 2026-12-19 |
 
 ## Renegade X
 
@@ -1951,7 +1901,7 @@ Totem Arts, Renegade X's developer, publishes the server list. The count comes f
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `serverlist-rx.totemarts.services` | Official | ✅ Online | 8 | 2026-12-19 |
+| `serverlist-rx.totemarts.services` | [Official](https://totemarts.games/) | ✅ Online | 8 | 2026-12-19 |
 
 ## Brickadia
 
@@ -1959,7 +1909,7 @@ Brickadia's own API lists public servers. Servers connect through Epic Online Se
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `brickadia.com` | Official | ✅ Online | 71 | 2026-12-19 |
+| `brickadia.com` | [Official](https://brickadia.com/) | ✅ Online | 71 | 2026-12-19 |
 
 ## Halo: Custom Edition
 
@@ -1971,14 +1921,14 @@ The free multiplayer expansion for Halo PC lists under the GameSpy name halom on
 
 ## Battlefield 2
 
-PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `gameppy.com` | Community | ✅ Online | 28 | 2026-12-19 |
-| `www.bf2hub.com` | Community | ✅ Online | 25 | 2026-12-19 |
-| `master.playbf2.ru:28910` | Community | ✅ Online | 19 | 2026-12-19 |
-| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `gameppy.com` | [Community](https://gameppy.com/) | ✅ Online | 28 | 2026-12-19 |
+| `www.bf2hub.com` | [Community](https://www.bf2hub.com/) | ✅ Online | 25 | 2026-12-19 |
+| `master.playbf2.ru:28910` | [Community](https://playbf2.ru/) | ✅ Online | 19 | 2026-12-19 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 

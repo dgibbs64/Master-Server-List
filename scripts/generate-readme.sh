@@ -56,7 +56,7 @@ EOF
 			(if (.masters | length) > 0 then
 				"| Master server | Run by | Status | Servers | Last seen |",
 				"|---|---|---|---|---|",
-				(.masters | sort_by([(.status | status_rank), -(.servers // -1)])[] | "| `\(.host)\(if .port then ":\(.port)" else "" end)` | \(if .official == true then "Official" elif .official == false then "Community" else "-" end) | \(.status | status_label) | \(.servers // "-") | \(.last_seen // "Never") |"),
+				(.masters | sort_by([(.status | status_rank), -(.servers // -1)])[] | "| `\(.host)\(if .port then ":\(.port)" else "" end)` | \((if .official == true then "Official" elif .official == false then "Community" else "-" end) as $by | if .website then "[\($by)](\(.website))" else $by end) | \(.status | status_label) | \(.servers // "-") | \(.last_seen // "Never") |"),
 				""
 			else empty end),
 			(if (.retired // [] | length) > 0 then

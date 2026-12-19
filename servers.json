@@ -16,6 +16,7 @@
           "last_seen": "2026-12-19",
           "servers": 15,
           "official": true,
+          "website": "https://alienarena.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -30,6 +31,7 @@
           "last_seen": "2026-12-19",
           "servers": 16,
           "official": true,
+          "website": "https://alienarena.org/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -51,13 +53,14 @@
           "servers": 57,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "https://assault.cubers.net/",
           "last_checked": "2026-12-19"
         }
       ]
     },
     {
       "name": "Battlefield 1942",
-      "notes": "Needs the multiplayer patch from bf1942.org, which points the game at this master. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Needs the multiplayer patch from bf1942.org, which points the game at this master.",
       "masters": [
         {
           "host": "master.bf1942.org",
@@ -74,6 +77,7 @@
           "last_seen": "2026-12-19",
           "servers": 90,
           "official": false,
+          "website": "http://bf1942.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -86,6 +90,7 @@
             "label": "ECHO"
           },
           "official": false,
+          "website": "https://echo-gaming.com/",
           "status": "online",
           "servers": 87,
           "last_seen": "2026-12-19",
@@ -102,6 +107,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -141,6 +147,7 @@
           "servers": 3693,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "https://beammp.com/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -198,6 +205,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -213,8 +221,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Call of Duty 2",
@@ -266,6 +273,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -281,8 +289,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Call of Duty 4: Modern Warfare",
@@ -320,6 +327,7 @@
             "label": "Call of Duty 4: Modern Warfare"
           },
           "official": false,
+          "website": "https://cod.pm/",
           "status": "online",
           "servers": 1020,
           "last_seen": "2026-12-19",
@@ -373,6 +381,7 @@
           "last_seen": "2026-12-19",
           "servers": 34,
           "official": true,
+          "website": "https://www.chocolate-doom.org/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -394,6 +403,7 @@
           "last_seen": "2026-12-19",
           "servers": 2,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -426,6 +436,7 @@
           "last_seen": "2026-12-19",
           "servers": 2,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -455,6 +466,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -472,6 +484,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -489,6 +502,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -513,7 +527,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
     },
     {
       "name": "DDNet / Teeworlds",
@@ -531,6 +545,7 @@
           "servers": 1458,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "https://ddnet.org/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -551,6 +566,7 @@
           "last_seen": "2026-12-19",
           "servers": 6,
           "official": false,
+          "website": "https://www.deusexnetwork.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -566,6 +582,7 @@
           "last_seen": "2026-12-19",
           "servers": 6,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -596,6 +613,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -611,6 +629,7 @@
           "last_seen": "2026-12-19",
           "servers": 6,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -639,6 +658,7 @@
             "key": "Av3M99"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 6,
           "last_seen": "2026-12-19",
@@ -654,6 +674,7 @@
             "key": "Av3M99"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 6,
           "last_seen": "2026-12-19",
@@ -669,6 +690,7 @@
             "key": "Av3M99"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 6,
           "last_seen": "2026-12-19",
@@ -684,6 +706,7 @@
             "key": "Av3M99"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 6,
           "last_seen": "2026-12-19",
@@ -716,6 +739,7 @@
             "key": "Av3M99"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -732,6 +756,7 @@
             "key": "Av3M99"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -810,6 +835,7 @@
           "servers": 1,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -840,6 +866,7 @@
           "servers": 1,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -855,6 +882,7 @@
           "servers": 1,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -883,6 +911,7 @@
             "key": "zCt4De"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -898,6 +927,7 @@
             "key": "zCt4De"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -913,6 +943,7 @@
             "key": "zCt4De"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -928,6 +959,7 @@
             "key": "zCt4De"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -979,6 +1011,7 @@
           "servers": 4,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1009,6 +1042,7 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -1024,6 +1058,7 @@
           "servers": 4,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1052,6 +1087,7 @@
             "key": "      "
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-19",
@@ -1067,6 +1103,7 @@
             "key": "      "
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-19",
@@ -1082,6 +1119,7 @@
             "key": "      "
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-19",
@@ -1097,6 +1135,7 @@
             "key": "      "
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-19",
@@ -1120,6 +1159,7 @@
           "last_seen": "2026-12-19",
           "servers": 4,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1150,6 +1190,7 @@
           "last_seen": "2026-12-19",
           "servers": 4,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -1165,6 +1206,7 @@
           "last_seen": "2026-12-19",
           "servers": 4,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1193,6 +1235,7 @@
             "key": "AdN3L9"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-19",
@@ -1208,6 +1251,7 @@
             "key": "AdN3L9"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-19",
@@ -1223,6 +1267,7 @@
             "key": "AdN3L9"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-19",
@@ -1238,6 +1283,7 @@
             "key": "AdN3L9"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-19",
@@ -1270,6 +1316,7 @@
             "key": "AdN3L9"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -1293,12 +1340,11 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Halo: Combat Evolved",
-      "notes": "Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry.",
       "masters": [
         {
           "host": "s1.master.hosthpc.com",
@@ -1327,6 +1373,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -1360,6 +1407,7 @@
           "last_seen": "2026-12-19",
           "servers": 3,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1390,6 +1438,7 @@
           "last_seen": "2026-12-19",
           "servers": 3,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -1405,6 +1454,7 @@
           "last_seen": "2026-12-19",
           "servers": 2,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1433,6 +1483,7 @@
             "key": "2iuCAS"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 2,
           "last_seen": "2026-12-19",
@@ -1448,6 +1499,7 @@
             "key": "2iuCAS"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 2,
           "last_seen": "2026-12-19",
@@ -1463,6 +1515,7 @@
             "key": "2iuCAS"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 2,
           "last_seen": "2026-12-19",
@@ -1478,6 +1531,7 @@
             "key": "2iuCAS"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 2,
           "last_seen": "2026-12-19",
@@ -1493,6 +1547,7 @@
             "key": "2iuCAS"
           },
           "official": false,
+          "website": "https://maraakate.org/",
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-19",
@@ -1508,6 +1563,7 @@
             "key": "2iuCAS"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -1546,8 +1602,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "HeXen II",
@@ -1563,6 +1618,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://maraakate.org/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -1583,6 +1639,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://maraakate.org/",
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-19",
@@ -1639,6 +1696,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1669,6 +1727,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         }
       ],
@@ -1708,6 +1767,7 @@
           "last_seen": "2026-12-19",
           "servers": 31,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1738,6 +1798,7 @@
           "last_seen": "2026-12-19",
           "servers": 32,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -1753,6 +1814,7 @@
           "last_seen": "2026-12-19",
           "servers": 31,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1781,6 +1843,7 @@
             "key": "QFWxY2"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 31,
           "last_seen": "2026-12-19",
@@ -1796,6 +1859,7 @@
             "key": "QFWxY2"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 31,
           "last_seen": "2026-12-19",
@@ -1811,6 +1875,7 @@
             "key": "QFWxY2"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 31,
           "last_seen": "2026-12-19",
@@ -1826,6 +1891,7 @@
             "key": "QFWxY2"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 31,
           "last_seen": "2026-12-19",
@@ -1841,6 +1907,7 @@
             "key": "QFWxY2"
           },
           "official": false,
+          "website": "https://maraakate.org/",
           "status": "online",
           "servers": 36,
           "last_seen": "2026-12-19",
@@ -1873,6 +1940,7 @@
             "label": "Kingpin"
           },
           "official": false,
+          "website": "https://www.kingpin.info/",
           "status": "online",
           "servers": 37,
           "last_seen": "2026-12-19",
@@ -1907,13 +1975,14 @@
           "servers": 454,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "https://www.luanti.org/",
           "last_checked": "2026-12-19"
         }
       ]
     },
     {
       "name": "Medal of Honor: Allied Assault",
-      "notes": "Spearhead and Breakthrough have their own entries below. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Spearhead and Breakthrough have their own entries below.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -1928,6 +1997,7 @@
           "last_seen": "2026-12-19",
           "servers": 336,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1958,6 +2028,7 @@
           "last_seen": "2026-12-19",
           "servers": 357,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -1973,6 +2044,7 @@
           "last_seen": "2026-12-19",
           "servers": 251,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2001,6 +2073,7 @@
             "key": "M5Fdwc"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 352,
           "last_seen": "2026-12-19",
@@ -2016,6 +2089,7 @@
             "key": "M5Fdwc"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 358,
           "last_seen": "2026-12-19",
@@ -2031,6 +2105,7 @@
             "key": "M5Fdwc"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 310,
           "last_seen": "2026-12-19",
@@ -2046,6 +2121,7 @@
             "key": "M5Fdwc"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 373,
           "last_seen": "2026-12-19",
@@ -2093,6 +2169,7 @@
             "key": "M5Fdwc"
           },
           "official": false,
+          "website": "https://gametir.com/",
           "status": "online",
           "servers": 362,
           "last_seen": "2026-12-19",
@@ -2108,6 +2185,7 @@
             "key": "M5Fdwc"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -2141,7 +2219,7 @@
     },
     {
       "name": "Medal of Honor: Allied Assault Breakthrough",
-      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -2156,6 +2234,7 @@
           "servers": 45,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2186,6 +2265,7 @@
           "servers": 40,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -2201,6 +2281,7 @@
           "servers": 37,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2229,6 +2310,7 @@
             "key": "y32FDc"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 43,
           "last_seen": "2026-12-19",
@@ -2244,6 +2326,7 @@
             "key": "y32FDc"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 45,
           "last_seen": "2026-12-19",
@@ -2259,6 +2342,7 @@
             "key": "y32FDc"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 43,
           "last_seen": "2026-12-19",
@@ -2274,6 +2358,7 @@
             "key": "y32FDc"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 46,
           "last_seen": "2026-12-19",
@@ -2304,6 +2389,7 @@
             "key": "y32FDc"
           },
           "official": false,
+          "website": "https://gametir.com/",
           "status": "online",
           "servers": 46,
           "last_seen": "2026-12-19",
@@ -2319,6 +2405,7 @@
             "key": "y32FDc"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -2346,7 +2433,7 @@
     },
     {
       "name": "Medal of Honor: Allied Assault Spearhead",
-      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -2361,6 +2448,7 @@
           "servers": 64,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2391,6 +2479,7 @@
           "servers": 64,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -2406,6 +2495,7 @@
           "servers": 59,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2434,6 +2524,7 @@
             "key": "h2P1c9"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 71,
           "last_seen": "2026-12-19",
@@ -2449,6 +2540,7 @@
             "key": "h2P1c9"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 64,
           "last_seen": "2026-12-19",
@@ -2464,6 +2556,7 @@
             "key": "h2P1c9"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 63,
           "last_seen": "2026-12-19",
@@ -2479,6 +2572,7 @@
             "key": "h2P1c9"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 63,
           "last_seen": "2026-12-19",
@@ -2509,6 +2603,7 @@
             "key": "h2P1c9"
           },
           "official": false,
+          "website": "https://gametir.com/",
           "status": "online",
           "servers": 64,
           "last_seen": "2026-12-19",
@@ -2524,6 +2619,7 @@
             "key": "h2P1c9"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -2565,6 +2661,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2595,6 +2692,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -2610,6 +2708,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2638,6 +2737,7 @@
             "key": "g3H6eR"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -2653,6 +2753,7 @@
             "key": "g3H6eR"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -2668,6 +2769,7 @@
             "key": "g3H6eR"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -2683,6 +2785,7 @@
             "key": "g3H6eR"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -2698,6 +2801,7 @@
             "key": "g3H6eR"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -2714,6 +2818,7 @@
             "key": "g3H6eR"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -2757,6 +2862,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2802,6 +2908,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -2817,6 +2924,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2845,6 +2953,7 @@
             "key": "zEh7ir"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -2860,6 +2969,7 @@
             "key": "zEh7ir"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -2875,6 +2985,7 @@
             "key": "zEh7ir"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -2890,6 +3001,7 @@
             "key": "zEh7ir"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -2905,6 +3017,7 @@
             "key": "zEh7ir"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -2921,6 +3034,7 @@
             "key": "zEh7ir"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -2965,6 +3079,7 @@
           "last_seen": "2026-12-19",
           "servers": 22,
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3009,6 +3124,7 @@
           "last_seen": "2026-12-19",
           "servers": 153,
           "official": true,
+          "website": "https://odamex.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3022,6 +3138,7 @@
           "last_seen": "2026-12-19",
           "servers": 153,
           "official": true,
+          "website": "https://odamex.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3032,6 +3149,7 @@
             "port": 15000
           },
           "official": false,
+          "website": "http://voxelsoft.com/",
           "status": "online",
           "servers": 122,
           "last_seen": "2026-12-19",
@@ -3056,6 +3174,7 @@
           "last_seen": "2026-12-19",
           "servers": 109,
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3071,6 +3190,7 @@
           "servers": 69,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://ioquake3.org/",
           "last_checked": "2026-12-19"
         }
       ],
@@ -3092,6 +3212,7 @@
           "last_seen": "2026-12-19",
           "servers": 51,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3122,6 +3243,7 @@
           "last_seen": "2026-12-19",
           "servers": 50,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -3137,6 +3259,7 @@
           "last_seen": "2026-12-19",
           "servers": 25,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3165,6 +3288,7 @@
             "key": "yw3R9c"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 54,
           "last_seen": "2026-12-19",
@@ -3180,6 +3304,7 @@
             "key": "yw3R9c"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 54,
           "last_seen": "2026-12-19",
@@ -3195,6 +3320,7 @@
             "key": "yw3R9c"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 46,
           "last_seen": "2026-12-19",
@@ -3210,6 +3336,7 @@
             "key": "yw3R9c"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 45,
           "last_seen": "2026-12-19",
@@ -3244,6 +3371,7 @@
           "servers": 5,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -3265,6 +3393,7 @@
           "last_seen": "2026-12-19",
           "servers": 34,
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3309,6 +3438,7 @@
           "last_seen": "2026-12-19",
           "servers": 109,
           "official": false,
+          "website": "https://www.quakeservers.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3321,6 +3451,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://maraakate.org/",
           "status": "online",
           "servers": 405,
           "last_seen": "2026-12-19",
@@ -3334,6 +3465,7 @@
             "port": 27900
           },
           "official": false,
+          "website": "https://itbacon.com/",
           "status": "online",
           "servers": 28,
           "last_seen": "2026-12-19",
@@ -3377,6 +3509,7 @@
           "last_seen": "2026-12-19",
           "servers": 952,
           "official": false,
+          "website": "https://ioquake3.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3395,6 +3528,7 @@
           "last_seen": "2026-12-19",
           "servers": 230,
           "official": false,
+          "website": "https://www.excessiveplus.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3413,6 +3547,7 @@
           "last_seen": "2026-12-19",
           "servers": 204,
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3464,6 +3599,7 @@
             ]
           },
           "official": false,
+          "website": "https://huxxer.de/",
           "status": "online",
           "servers": 86,
           "last_seen": "2026-12-19",
@@ -3506,6 +3642,7 @@
             "protocol": 131157
           },
           "official": false,
+          "website": "https://quakehub.net/",
           "status": "online",
           "servers": 16,
           "last_seen": "2026-12-19",
@@ -3529,6 +3666,7 @@
           "last_seen": "2026-12-19",
           "servers": 633,
           "official": false,
+          "website": "https://www.quakeservers.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3543,6 +3681,7 @@
           "last_seen": "2026-12-19",
           "servers": 596,
           "official": false,
+          "website": "http://fodquake.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3555,6 +3694,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://maraakate.org/",
           "status": "online",
           "servers": 796,
           "last_seen": "2026-12-19",
@@ -3569,6 +3709,7 @@
             "relay": true
           },
           "official": false,
+          "website": "https://www.quakeworld.nu/",
           "status": "online",
           "servers": 294,
           "last_seen": "2026-12-19",
@@ -3614,6 +3755,7 @@
           "last_seen": "2026-12-19",
           "servers": 55,
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3632,6 +3774,7 @@
           "last_seen": "2026-12-19",
           "servers": 119,
           "official": false,
+          "website": "https://s4ndmod.com/",
           "last_checked": "2026-12-19"
         }
       ],
@@ -3661,6 +3804,7 @@
           "last_seen": "2026-12-19",
           "servers": 32,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3691,6 +3835,7 @@
           "last_seen": "2026-12-19",
           "servers": 31,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -3706,6 +3851,7 @@
           "last_seen": "2026-12-19",
           "servers": 27,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3734,6 +3880,7 @@
             "key": "BnA4a3"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 32,
           "last_seen": "2026-12-19",
@@ -3749,6 +3896,7 @@
             "key": "BnA4a3"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 32,
           "last_seen": "2026-12-19",
@@ -3764,6 +3912,7 @@
             "key": "BnA4a3"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 32,
           "last_seen": "2026-12-19",
@@ -3779,6 +3928,7 @@
             "key": "BnA4a3"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 32,
           "last_seen": "2026-12-19",
@@ -3794,6 +3944,7 @@
             "key": "BnA4a3"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -3810,6 +3961,7 @@
             "key": "BnA4a3"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -3826,6 +3978,7 @@
             "key": "BnA4a3"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -3878,7 +4031,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
     },
     {
       "name": "San Andreas Multiplayer (SA:MP / open.mp)",
@@ -3896,6 +4049,7 @@
           "servers": 1429,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "https://open.mp/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -3914,6 +4068,7 @@
           "servers": 63,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "http://sauerbraten.org/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -3934,6 +4089,7 @@
           "last_seen": "2026-12-19",
           "servers": 41,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3964,6 +4120,7 @@
           "last_seen": "2026-12-19",
           "servers": 42,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -3979,6 +4136,7 @@
           "last_seen": "2026-12-19",
           "servers": 41,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4007,6 +4165,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 41,
           "last_seen": "2026-12-19",
@@ -4022,6 +4181,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 41,
           "last_seen": "2026-12-19",
@@ -4037,6 +4197,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 41,
           "last_seen": "2026-12-19",
@@ -4052,6 +4213,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 41,
           "last_seen": "2026-12-19",
@@ -4093,6 +4255,7 @@
           "last_seen": "2026-12-19",
           "servers": 75,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4123,6 +4286,7 @@
           "last_seen": "2026-12-19",
           "servers": 71,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -4138,6 +4302,7 @@
           "last_seen": "2026-12-19",
           "servers": 72,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4166,6 +4331,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 78,
           "last_seen": "2026-12-19",
@@ -4181,6 +4347,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 78,
           "last_seen": "2026-12-19",
@@ -4196,6 +4363,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 74,
           "last_seen": "2026-12-19",
@@ -4211,6 +4379,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 73,
           "last_seen": "2026-12-19",
@@ -4243,6 +4412,7 @@
             "key": "AKbna4"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -4274,8 +4444,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Smokin' Guns",
@@ -4293,6 +4462,7 @@
           "last_seen": "2026-12-19",
           "servers": 10,
           "official": true,
+          "website": "https://www.smokin-guns.org/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -4313,6 +4483,7 @@
           "servers": 70,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "https://soldat.pl/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -4333,6 +4504,7 @@
           "last_seen": "2026-12-19",
           "servers": 32,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4363,6 +4535,7 @@
           "last_seen": "2026-12-19",
           "servers": 32,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -4378,6 +4551,7 @@
           "last_seen": "2026-12-19",
           "servers": 32,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4406,6 +4580,7 @@
             "key": "iVn3a3"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 32,
           "last_seen": "2026-12-19",
@@ -4421,6 +4596,7 @@
             "key": "iVn3a3"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 32,
           "last_seen": "2026-12-19",
@@ -4436,6 +4612,7 @@
             "key": "iVn3a3"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 32,
           "last_seen": "2026-12-19",
@@ -4451,6 +4628,7 @@
             "key": "iVn3a3"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 32,
           "last_seen": "2026-12-19",
@@ -4524,6 +4702,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4555,6 +4734,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -4571,6 +4751,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4599,6 +4780,7 @@
             "key": "F8vZed"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -4614,6 +4796,7 @@
             "key": "F8vZed"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -4629,6 +4812,7 @@
             "key": "F8vZed"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -4644,6 +4828,7 @@
             "key": "F8vZed"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -4684,6 +4869,7 @@
           "servers": 6,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://hazardmodding.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4714,6 +4900,7 @@
           "servers": 6,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "http://sfu-server.de/",
           "last_checked": "2026-12-19"
         }
       ],
@@ -4758,6 +4945,7 @@
           "last_seen": "2026-12-19",
           "servers": 40,
           "official": false,
+          "website": "https://stvef.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4773,6 +4961,7 @@
           "last_seen": "2026-12-19",
           "servers": 40,
           "official": false,
+          "website": "https://tjps.eu/",
           "last_checked": "2026-12-19"
         }
       ],
@@ -4805,6 +4994,7 @@
           "last_seen": "2026-12-19",
           "servers": 61,
           "official": false,
+          "website": "https://jk2mv.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4823,6 +5013,7 @@
           "servers": 72,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://jkhub.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4838,6 +5029,7 @@
             "label": "Star Wars Jedi Knight II: Jedi Outcast"
           },
           "official": false,
+          "website": "https://ouned.de/",
           "status": "online",
           "servers": 61,
           "last_seen": "2026-12-19",
@@ -4873,6 +5065,7 @@
           "last_seen": "2026-12-19",
           "servers": 269,
           "official": false,
+          "website": "https://jkhub.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4891,6 +5084,7 @@
           "servers": 5,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://jk2mv.org/",
           "last_checked": "2026-12-19"
         }
       ],
@@ -4918,6 +5112,7 @@
           "servers": 4,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "http://tesseract.gg/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -4938,6 +5133,7 @@
           "last_seen": "2026-12-19",
           "servers": 9,
           "official": true,
+          "website": "https://tremulous.net/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -4958,6 +5154,7 @@
           "servers": 34,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://tribesnext.com/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -4978,6 +5175,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5008,6 +5206,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -5023,6 +5222,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5051,6 +5251,7 @@
             "key": "RWd3BG"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5066,6 +5267,7 @@
             "key": "RWd3BG"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5081,6 +5283,7 @@
             "key": "RWd3BG"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5096,6 +5299,7 @@
             "key": "RWd3BG"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5176,6 +5380,7 @@
           "last_seen": "2026-12-19",
           "servers": 85,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5191,6 +5396,7 @@
           "last_seen": "2026-12-19",
           "servers": 85,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -5222,6 +5428,7 @@
           "last_seen": "2026-12-19",
           "servers": 86,
           "official": false,
+          "website": "https://unrealarchive.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5237,6 +5444,7 @@
           "last_seen": "2026-12-19",
           "servers": 85,
           "official": false,
+          "website": "https://eatsleeput.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5252,6 +5460,7 @@
           "last_seen": "2026-12-19",
           "servers": 83,
           "official": false,
+          "website": "https://frag-net.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5267,6 +5476,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "http://exsurge.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5294,6 +5504,7 @@
             "key": "DAncRK"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 85,
           "last_seen": "2026-12-19",
@@ -5309,6 +5520,7 @@
             "key": "DAncRK"
           },
           "official": false,
+          "website": "https://333networks.com/",
           "status": "online",
           "servers": 83,
           "last_seen": "2026-12-19",
@@ -5341,6 +5553,7 @@
             "key": "DAncRK"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -5357,6 +5570,7 @@
             "key": "DAncRK"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -5373,6 +5587,7 @@
             "key": "DAncRK"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5449,7 +5664,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too."
     },
     {
       "name": "Unreal Tournament 2003",
@@ -5467,6 +5682,7 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5497,6 +5713,7 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -5512,6 +5729,7 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5540,6 +5758,7 @@
             "key": "Lw7x0R"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5555,6 +5774,7 @@
             "key": "Lw7x0R"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5570,6 +5790,7 @@
             "key": "Lw7x0R"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5585,6 +5806,7 @@
             "key": "Lw7x0R"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5618,6 +5840,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5633,8 +5856,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Unreal Tournament 2004",
@@ -5652,6 +5874,7 @@
           "last_seen": "2026-12-19",
           "servers": 3,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5668,6 +5891,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -5684,6 +5908,7 @@
           "last_seen": "2026-12-19",
           "servers": 3,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5698,6 +5923,7 @@
           "last_seen": "2026-12-19",
           "servers": 611,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5726,6 +5952,7 @@
           "last_seen": "2026-12-19",
           "servers": 549,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -5754,6 +5981,7 @@
             "key": "y5rP9m"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-19",
@@ -5769,6 +5997,7 @@
             "key": "y5rP9m"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-19",
@@ -5784,6 +6013,7 @@
             "key": "y5rP9m"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-19",
@@ -5799,6 +6029,7 @@
             "key": "y5rP9m"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-19",
@@ -5813,6 +6044,7 @@
             "label": "UT2004"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games/ut2004",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -5828,6 +6060,7 @@
             "label": "UT2004"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games/ut2004",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -5843,6 +6076,7 @@
             "label": "UT2004"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -5883,7 +6117,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a UT2004-protocol master on port 28902; add master.renwspy.com to the game's master server list to use it."
+      "notes": "Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902."
     },
     {
       "name": "Unreal Tournament 99",
@@ -5901,6 +6135,7 @@
           "last_seen": "2026-12-19",
           "servers": 928,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5916,6 +6151,7 @@
           "last_seen": "2026-12-19",
           "servers": 932,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -5931,6 +6167,7 @@
           "last_seen": "2026-12-19",
           "servers": 924,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5961,6 +6198,7 @@
           "last_seen": "2026-12-19",
           "servers": 930,
           "official": false,
+          "website": "https://noccer.de/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5992,6 +6230,7 @@
           "last_seen": "2026-12-19",
           "servers": 930,
           "official": false,
+          "website": "https://unrealarchive.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6007,6 +6246,7 @@
           "last_seen": "2026-12-19",
           "servers": 929,
           "official": false,
+          "website": "https://eatsleeput.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6022,6 +6262,7 @@
           "last_seen": "2026-12-19",
           "servers": 935,
           "official": false,
+          "website": "https://frag-net.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6037,6 +6278,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "http://exsurge.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6081,6 +6323,7 @@
             "addresses": false
           },
           "official": false,
+          "website": "https://github.com/cetteup/GameserverLister",
           "status": "online",
           "servers": 785,
           "last_seen": "2026-12-19",
@@ -6096,6 +6339,7 @@
             "key": "Z5Nfb0"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -6112,6 +6356,7 @@
             "key": "Z5Nfb0"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -6128,6 +6373,7 @@
             "key": "Z5Nfb0"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -6220,7 +6466,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too."
     },
     {
       "name": "Urban Terror",
@@ -6238,6 +6484,7 @@
           "last_seen": "2026-12-19",
           "servers": 281,
           "official": true,
+          "website": "https://www.urbanterror.info/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6253,6 +6500,7 @@
           "last_seen": "2026-12-19",
           "servers": 289,
           "official": true,
+          "website": "https://www.urbanterror.info/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -6273,6 +6521,7 @@
           "servers": 2518,
           "last_seen": "2026-12-19",
           "official": true,
+          "website": "https://www.vintagestory.at/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -6297,6 +6546,7 @@
           "last_seen": "2026-12-19",
           "servers": 92,
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6345,6 +6595,7 @@
           "last_seen": "2026-12-19",
           "servers": 26,
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         }
       ],
@@ -6374,6 +6625,7 @@
           "last_seen": "2026-12-19",
           "servers": 8,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6404,6 +6656,7 @@
           "last_seen": "2026-12-19",
           "servers": 8,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -6419,6 +6672,7 @@
           "last_seen": "2026-12-19",
           "servers": 8,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6447,6 +6701,7 @@
             "key": "RSSSpA"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 8,
           "last_seen": "2026-12-19",
@@ -6462,6 +6717,7 @@
             "key": "RSSSpA"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 8,
           "last_seen": "2026-12-19",
@@ -6477,6 +6733,7 @@
             "key": "RSSSpA"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 8,
           "last_seen": "2026-12-19",
@@ -6492,6 +6749,7 @@
             "key": "RSSSpA"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 8,
           "last_seen": "2026-12-19",
@@ -6507,6 +6765,7 @@
             "key": "RSSSpA"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -6523,6 +6782,7 @@
             "key": "RSSSpA"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -6613,6 +6873,7 @@
           "last_seen": "2026-12-19",
           "servers": 436,
           "official": false,
+          "website": "https://www.etlegacy.com/",
           "last_checked": "2026-12-19"
         }
       ],
@@ -6657,6 +6918,7 @@
           "last_seen": "2026-12-19",
           "servers": 7,
           "official": true,
+          "website": "https://worldofpadman.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6670,6 +6932,7 @@
             "label": "World of Padman"
           },
           "official": true,
+          "website": "https://worldofpadman.net/",
           "status": "online",
           "servers": 7,
           "last_seen": "2026-12-19",
@@ -6695,6 +6958,7 @@
           "last_seen": "2026-12-19",
           "servers": 292,
           "official": false,
+          "website": "https://deathmask.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6739,6 +7003,7 @@
           "last_seen": "2026-12-19",
           "servers": 751,
           "official": true,
+          "website": "https://zandronum.com/",
           "last_checked": "2026-12-19"
         }
       ]
@@ -6757,6 +7022,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://playbf2.ru/",
           "status": "online",
           "servers": 5,
           "last_seen": "2026-12-19",
@@ -6773,6 +7039,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -6788,8 +7055,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Battlefield Vietnam",
@@ -6804,6 +7070,7 @@
             "label": "ECHO"
           },
           "official": false,
+          "website": "https://echo-gaming.com/",
           "status": "online",
           "servers": 10,
           "last_seen": "2026-12-19",
@@ -6820,6 +7087,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -6836,7 +7104,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON."
     },
     {
       "name": "Call of Juarez: Bound in Blood",
@@ -6852,6 +7120,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -6867,8 +7136,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Chaser",
@@ -6884,6 +7152,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -6899,8 +7168,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Contract J.A.C.K.",
@@ -6933,6 +7201,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -6948,8 +7217,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Crysis 2",
@@ -6965,6 +7233,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://www.cryspy.net/",
           "status": "online",
           "servers": 6,
           "last_seen": "2026-12-19",
@@ -6981,6 +7250,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -6997,7 +7267,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2."
     },
     {
       "name": "Deer Hunter 2004",
@@ -7013,6 +7283,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7028,8 +7299,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Deer Hunter 2005",
@@ -7045,6 +7315,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7060,8 +7331,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Dirt Track Racing 2",
@@ -7077,6 +7347,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7092,8 +7363,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "F1 1999-2000 Compilation",
@@ -7109,6 +7379,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7124,12 +7395,11 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "F.E.A.R.",
-      "notes": "The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.",
       "masters": [
         {
           "host": "fear-community.org",
@@ -7141,6 +7411,7 @@
             "label": "SEC2"
           },
           "official": false,
+          "website": "https://fear-community.org/",
           "status": "online",
           "servers": 37,
           "last_seen": "2026-12-19",
@@ -7157,6 +7428,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7176,7 +7448,7 @@
     },
     {
       "name": "F.E.A.R. Perseus Mandate",
-      "notes": "Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.",
       "masters": [
         {
           "host": "master.renwspy.com",
@@ -7189,6 +7461,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7208,7 +7481,7 @@
     },
     {
       "name": "FlatOut 2",
-      "notes": "Covers the retail and Zoom Platform editions, which register under different GameSpy names. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Covers the retail and Zoom Platform editions, which register under different GameSpy names.",
       "masters": [
         {
           "host": "master.renwspy.com",
@@ -7221,6 +7494,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7240,7 +7514,7 @@
     },
     {
       "name": "Gore: Ultimate Soldier",
-      "notes": "Covers the original and Special Edition. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Covers the original and Special Edition.",
       "masters": [
         {
           "host": "master.renwspy.com",
@@ -7253,6 +7527,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7272,7 +7547,7 @@
     },
     {
       "name": "IGI 2: Covert Strike",
-      "notes": "The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -7287,6 +7562,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
+          "website": "https://333networks.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -7317,6 +7593,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
+          "website": "https://github.com/gonespy",
           "last_checked": "2026-12-19"
         },
         {
@@ -7332,6 +7609,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
+          "website": "https://www.newbiesplayground.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -7360,6 +7638,7 @@
             "key": "j4F9cY"
           },
           "official": false,
+          "website": "https://unrealarchive.org/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -7375,6 +7654,7 @@
             "key": "j4F9cY"
           },
           "official": false,
+          "website": "https://noccer.de/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -7390,6 +7670,7 @@
             "key": "j4F9cY"
           },
           "official": false,
+          "website": "https://eatsleeput.com/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -7405,6 +7686,7 @@
             "key": "j4F9cY"
           },
           "official": false,
+          "website": "https://frag-net.com/",
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-19",
@@ -7421,6 +7703,7 @@
             "label": "HcSpy"
           },
           "official": false,
+          "website": "https://igi2multiplayer.pages.dev/",
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-19",
@@ -7437,6 +7720,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7456,7 +7740,7 @@
     },
     {
       "name": "James Bond 007: Nightfire",
-      "notes": "master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement.",
       "masters": [
         {
           "host": "master.renwspy.com",
@@ -7469,6 +7753,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7500,6 +7785,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 2,
           "last_seen": "2026-12-19",
@@ -7515,8 +7801,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Line of Sight: Vietnam",
@@ -7532,6 +7817,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7547,8 +7833,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Need for Speed: Hot Pursuit 2",
@@ -7564,6 +7849,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7579,8 +7865,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "No One Lives Forever",
@@ -7596,6 +7881,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7611,12 +7897,11 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "No One Lives Forever 2",
-      "notes": "qtracker's gsm.qtracker.com also lists the game. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "qtracker's gsm.qtracker.com also lists the game.",
       "masters": [
         {
           "host": "gsm.qtracker.com",
@@ -7646,6 +7931,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7677,6 +7963,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 2,
           "last_seen": "2026-12-19",
@@ -7692,8 +7979,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Saints Row 2",
@@ -7709,6 +7995,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7724,8 +8011,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Sniper Elite",
@@ -7741,6 +8027,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7756,8 +8043,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Star Trek: Bridge Commander",
@@ -7773,6 +8059,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7788,8 +8075,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Star Wars: Republic Commando",
@@ -7805,6 +8091,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games/swrc",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -7822,6 +8109,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7838,11 +8126,11 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address."
     },
     {
       "name": "THUG Pro",
-      "notes": "A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.",
       "masters": [
         {
           "host": "thugpro.master.opnheat.net",
@@ -7856,6 +8144,7 @@
             "label": "OpnHeat feed"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games/thugpro",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -7873,6 +8162,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7892,7 +8182,7 @@
     },
     {
       "name": "Tony Hawk's American Wasteland",
-      "notes": "The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.",
       "masters": [
         {
           "host": "rethawed.master.opnheat.net",
@@ -7906,6 +8196,7 @@
             "label": "OpnHeat feed"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games/rethawed",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -7923,6 +8214,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7954,6 +8246,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -7969,8 +8262,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Tribes: Vengeance",
@@ -7986,6 +8278,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -8001,8 +8294,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "Unreal Tournament 3",
@@ -8019,6 +8311,7 @@
             "label": "OpnHeat feed"
           },
           "official": false,
+          "website": "https://opnheat.net/",
           "source": "https://opnheat.net/games/ut3",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -8036,6 +8329,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://ut3.sk/",
           "source": "https://ut3.sk/en/master-server",
           "status": "online",
           "last_seen": "2026-12-19",
@@ -8053,6 +8347,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -8069,7 +8364,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks."
     },
     {
       "name": "Vietcong 2",
@@ -8085,6 +8380,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -8100,12 +8396,11 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      ]
     },
     {
       "name": "SWAT 4",
-      "notes": "Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com.",
       "masters": [
         {
           "host": "master.swat4stats.com",
@@ -8117,6 +8412,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://swat4stats.com/",
           "status": "online",
           "servers": 65,
           "last_seen": "2026-12-19",
@@ -8133,6 +8429,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -8152,7 +8449,7 @@
     },
     {
       "name": "Crysis",
-      "notes": "CryMP replaces the GameSpy master. Its client points the game at m.crymp.org. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.",
       "masters": [
         {
           "host": "m.crymp.org",
@@ -8164,6 +8461,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://crymp.org/",
           "status": "online",
           "servers": 15,
           "last_seen": "2026-12-19",
@@ -8180,6 +8478,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -8199,7 +8498,7 @@
     },
     {
       "name": "Crysis Wars",
-      "notes": "crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com.",
       "masters": [
         {
           "host": "master.g.jedi95.us",
@@ -8211,6 +8510,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://crysiswarsmp.com/",
           "status": "online",
           "servers": 21,
           "last_seen": "2026-12-19",
@@ -8227,6 +8527,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -8246,7 +8547,7 @@
     },
     {
       "name": "Vietcong",
-      "notes": "Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "notes": "Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list.",
       "masters": [
         {
           "host": "51.68.46.73",
@@ -8295,6 +8596,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -8323,6 +8625,7 @@
             "port": 28800
           },
           "official": true,
+          "website": "https://redeclipse.net/",
           "status": "online",
           "servers": 16,
           "last_seen": "2026-12-19",
@@ -8344,6 +8647,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://maraakate.org/",
           "status": "online",
           "servers": 14,
           "last_seen": "2026-12-19",
@@ -8382,6 +8686,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://maraakate.org/",
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-19",
@@ -8506,6 +8811,7 @@
             "label": "WON2"
           },
           "official": false,
+          "website": "https://steamlessproject.nl/",
           "status": "online",
           "servers": 101,
           "last_seen": "2026-12-19",
@@ -8520,6 +8826,7 @@
             "label": "WON2"
           },
           "official": false,
+          "website": "https://steamlessproject.nl/",
           "status": "online",
           "servers": 101,
           "last_seen": "2026-12-19",
@@ -8534,6 +8841,7 @@
             "label": "WON2"
           },
           "official": false,
+          "website": "https://steamlessproject.nl/",
           "status": "online",
           "servers": 102,
           "last_seen": "2026-12-19",
@@ -8548,6 +8856,7 @@
             "label": "WON2"
           },
           "official": false,
+          "website": "https://steamlessproject.nl/",
           "status": "online",
           "servers": 102,
           "last_seen": "2026-12-19",
@@ -8595,6 +8904,7 @@
             "jq": "length"
           },
           "official": true,
+          "website": "https://spacestation14.com/",
           "status": "online",
           "servers": 203,
           "last_seen": "2026-12-19",
@@ -8614,6 +8924,7 @@
             "jq": ".servers | length"
           },
           "official": true,
+          "website": "https://skyrim-together.com/",
           "status": "online",
           "servers": 96,
           "last_seen": "2026-12-19",
@@ -8633,6 +8944,7 @@
             "jq": "length"
           },
           "official": true,
+          "website": "https://totemarts.games/",
           "status": "online",
           "servers": 8,
           "last_seen": "2026-12-19",
@@ -8652,6 +8964,7 @@
             "jq": ".servers | length"
           },
           "official": true,
+          "website": "https://brickadia.com/",
           "status": "online",
           "servers": 71,
           "last_seen": "2026-12-19",
@@ -8694,6 +9007,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://playbf2.ru/",
           "status": "online",
           "servers": 19,
           "last_seen": "2026-12-19",
@@ -8709,6 +9023,7 @@
             "label": "Web list"
           },
           "official": false,
+          "website": "https://www.bf2hub.com/",
           "status": "online",
           "servers": 25,
           "last_seen": "2026-12-19",
@@ -8724,6 +9039,7 @@
             "label": "Web list"
           },
           "official": false,
+          "website": "https://gameppy.com/",
           "status": "online",
           "servers": 28,
           "last_seen": "2026-12-19",
@@ -8740,6 +9056,7 @@
             "label": "GameSpy"
           },
           "official": false,
+          "website": "https://github.com/dead-game-entrepreneurs/renwspy",
           "status": "online",
           "servers": 0,
           "last_seen": "2026-12-19",
@@ -8756,7 +9073,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
+      "notes": "PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead."
     },
     {
       "name": "7 Days to Die",
