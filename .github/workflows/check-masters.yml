@@ -37,6 +37,7 @@ jobs:
           gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/enctypex scripts/enctypex.c
           gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/gamespy-enctype2 scripts/gamespy-enctype2.c scripts/third_party/gamespy-enctype2/enctype_shared.c
           gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/ut2004-list scripts/ut2004-list.c
+          gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/frame-count scripts/frame-count.c
 
       - name: Check master servers
         env:
@@ -73,6 +74,7 @@ jobs:
           gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/enctypex scripts/enctypex.c
           gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/gamespy-enctype2 scripts/gamespy-enctype2.c scripts/third_party/gamespy-enctype2/enctype_shared.c
           gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/ut2004-list scripts/ut2004-list.c
+          gcc -std=c11 -O2 -Wall -Wextra -Werror -o scripts/frame-count scripts/frame-count.c
 
       - uses: actions/download-artifact@v8
         if: github.event_name != 'push'

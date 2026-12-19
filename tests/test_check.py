@@ -95,8 +95,13 @@ class SteamApi(http.server.ThreadingHTTPServer):
 
 
 class SteamHandler(http.server.BaseHTTPRequestHandler):
+    def do_POST(self):
+        self.reply({"method": ["POST"]})
+
     def do_GET(self):
-        query = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
+        self.reply(urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query))
+
+    def reply(self, query):
         self.server.queries.append(query)
         payload = self.server.body(query) if callable(self.server.body) else self.server.body
         body = payload if isinstance(payload, bytes) else json.dumps(payload).encode()
@@ -479,6 +484,22 @@ class CheckTests(unittest.TestCase):
             probe = {"type": "http", "url": api.url, "jq": "[scan(\"addserver\")] | length", "blocked": "IP\\.is\\.banned"}
             result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe, "status": "online", "servers": 56}])
             self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", expected))
+
+    def test_http_post_probe_sends_a_post(self):
+        api = SteamApi(body=lambda query: "<server-info/><server-info/>" if query.get("method") == ["POST"] else "")
+        self.addCleanup(api.close)
+        probe = {"type": "http", "url": api.url, "pattern": "<server-info", "post": True}
+        result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe}])
+        self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", 2))
+
+    def test_fivem_stream_counts_frames(self):
+        def frame(data):
+            return len(data).to_bytes(4, "little") + data
+        for reply, expected in ((frame(b"one") + frame(b"second") + frame(b"x"), ("online", 3)), (frame(b"one") + b"\x09\0\0\0ab", ("no-response", None))):
+            api = SteamApi(body=reply)
+            self.addCleanup(api.close)
+            result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": {"type": "fivem", "url": api.url}}])
+            self.assertEqual((result[0]["status"], result[0].get("servers")), expected)
 
     def test_mta_list_is_decoded(self):
         def server(ip, port, name):

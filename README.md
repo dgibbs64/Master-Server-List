@@ -167,6 +167,11 @@ Status as of: 2026-12-19
 - [OpenTTD](#openttd)
 - [Freeciv](#freeciv)
 - [Unvanquished](#unvanquished)
+- [FiveM and RedM (Cfx.re)](#fivem-and-redm-cfxre)
+- [SuperTuxKart](#supertuxkart)
+- [Xash3D FWGS (Half-Life)](#xash3d-fwgs-half-life)
+- [Operation Flashpoint / Arma: Cold War Assault](#operation-flashpoint--arma-cold-war-assault)
+- [Codename Eagle](#codename-eagle)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -1919,6 +1924,36 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.unvanquished.net:27950` | [Official](https://unvanquished.net/) | ✅ Online | 17 | 2026-12-19 |
+
+## FiveM and RedM (Cfx.re)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `frontend.cfx-services.net` | [Official](https://fivem.net/) | ✅ Online | 31136 | 2026-12-19 |
+
+## SuperTuxKart
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `online.supertuxkart.net` | [Official](https://supertuxkart.net/) | ✅ Online | 45 | 2026-12-19 |
+
+## Xash3D FWGS (Half-Life)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `xash.su` | [Official](https://xash.su/) | ✅ Online | 9 | 2026-12-19 |
+
+## Operation Flashpoint / Arma: Cold War Assault
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.ofpisnotdead.com` | [Community](https://ofpisnotdead.com/) | ✅ Online | 23 | 2026-12-19 |
+
+## Codename Eagle
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `ceservers.net` | [Community](https://codenameeagle.net/) | ✅ Online | 2 | 2026-12-19 |
 
 ## 7 Days to Die
 
