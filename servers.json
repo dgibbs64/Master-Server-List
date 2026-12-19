@@ -5660,8 +5660,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too."
+      ]
     },
     {
       "name": "Unreal Tournament 2003",
@@ -6462,8 +6461,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too."
+      ]
     },
     {
       "name": "Urban Terror",

@@ -1065,8 +1065,6 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 
 ## Unreal
 
-OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 86 | 2026-12-19 |
@@ -1153,8 +1151,6 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 | `utmaster.openspy.net:28902` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Unreal Tournament 99
-
-OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
