@@ -236,12 +236,13 @@ The master returns its list over HTTP. It answers banned addresses with a single
 
 ## Battlefield 1942
 
-Needs the multiplayer patch from bf1942.org, which points the game at this master.
+Needs the multiplayer patch from bf1942.org, which points the game at this master. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.bf1942.org` | Community | ✅ Online | 87 | 2026-12-19 |
 | `echo-gaming.com` | Community | ✅ Online | 87 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -260,10 +261,13 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Call of Duty
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `codmaster.activision.com:20510` | Official | ✅ Online | 170 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 141 | 2026-12-15 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -273,10 +277,13 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Call of Duty 2
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 561 | 2026-12-15 |
 | `cod2master.activision.com:20710` | Official | ✅ Online | 494 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -311,7 +318,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Clive Barker's Undying
 
-Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -321,6 +328,7 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 | `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-19 |
 | `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -411,6 +419,8 @@ The leaked 2001 build, which still has a small multiplayer community.
 
 ## Global Operations
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.333networks.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
@@ -423,6 +433,7 @@ The leaked 2001 build, which still has a small multiplayer community.
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -433,11 +444,12 @@ The leaked 2001 build, which still has a small multiplayer community.
 
 ## Halo: Combat Evolved
 
-Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry.
+Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `s1.master.hosthpc.com` | Official | ✅ Online | 84 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -446,6 +458,8 @@ Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Heretic II
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -459,6 +473,7 @@ Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
 | `master.maraakate.org:27900` | Community | ✅ Online | 3 | 2026-12-19 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -545,7 +560,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Medal of Honor: Allied Assault
 
-Spearhead and Breakthrough have their own entries below.
+Spearhead and Breakthrough have their own entries below. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -561,6 +576,7 @@ Spearhead and Breakthrough have their own entries below.
 | `master.errorist.eu:27900` | Community | ✅ Online | 219 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 219 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 4 | 2026-12-17 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -572,7 +588,7 @@ Spearhead and Breakthrough have their own entries below.
 
 ## Medal of Honor: Allied Assault Breakthrough
 
-Needs the patched binaries from 333networks.com/instructions/mohaa.
+Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -587,6 +603,7 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 36 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 36 | 2026-12-19 |
 | `master.gonespy.com:27900` | Community | ✅ Online | 35 | 2026-12-19 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -597,7 +614,7 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 
 ## Medal of Honor: Allied Assault Spearhead
 
-Needs the patched binaries from 333networks.com/instructions/mohaa.
+Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -612,6 +629,7 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 | `master.gametir.com:27900` | Community | ✅ Online | 63 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | Community | ✅ Online | 62 | 2026-12-19 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 62 | 2026-12-19 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -816,7 +834,7 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 
 ## Rune
 
-OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -831,6 +849,7 @@ OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configu
 | `master.frag-net.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
 | `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -880,6 +899,8 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Serious Sam: Second Encounter
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.gonespy.com:27900` | Community | ✅ Online | 75 | 2026-12-19 |
@@ -892,6 +913,7 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.noccer.de:27900` | Community | ✅ Online | 73 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 73 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 3 | 2026-12-18 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1059,7 +1081,7 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 
 ## Unreal
 
-OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too.
+OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1078,6 +1100,7 @@ OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate en
 | `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master2.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1095,6 +1118,8 @@ OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate en
 
 ## Unreal Tournament 2003
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-13 |
@@ -1107,6 +1132,7 @@ OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate en
 | `master.noccer.de:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1116,7 +1142,7 @@ OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate en
 
 ## Unreal Tournament 2004
 
-Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902.
+Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a UT2004-protocol master on port 28902; add master.renwspy.com to the game's master server list to use it.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1133,6 +1159,7 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 | `master.frag-net.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
 | `utmaster2.opnheat.net:28902` | Community | ✅ Online | 1 | 2026-12-19 |
 | `utmaster.opnheat.net:28902` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master.renwspy.com:28902` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1145,7 +1172,7 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 
 ## Unreal Tournament 99
 
-OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too.
+OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1164,6 +1191,7 @@ OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=M
 | `master2.opnheat.net:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master.opnheat.net:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28900` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1295,9 +1323,12 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 ## Battlefield 2142
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.playbf2.ru:28910` | Community | ✅ Online | 5 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1307,11 +1338,12 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 ## Battlefield Vietnam
 
-ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON.
+ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `echo-gaming.com` | Community | ✅ Online | 10 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1321,6 +1353,12 @@ ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 a
 
 ## Call of Juarez: Bound in Blood
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1328,6 +1366,12 @@ ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 a
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Chaser
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1337,9 +1381,12 @@ ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 a
 
 ## Contract J.A.C.K.
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 10 | 2026-12-16 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1349,11 +1396,12 @@ ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 a
 
 ## Crysis 2
 
-CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
+CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.cryspy.net:28910` | Community | ✅ Online | 6 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1363,6 +1411,12 @@ CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
 
 ## Deer Hunter 2004
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1370,6 +1424,12 @@ CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Deer Hunter 2005
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1379,6 +1439,12 @@ CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
 
 ## Dirt Track Racing 2
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1386,6 +1452,12 @@ CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## F1 1999-2000 Compilation
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1395,11 +1467,12 @@ CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
 
 ## F.E.A.R.
 
-The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.
+The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `fear-community.org` | Community | ✅ Online | 37 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1409,7 +1482,11 @@ The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC
 
 ## F.E.A.R. Perseus Mandate
 
-Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.
+Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1419,7 +1496,11 @@ Before the shutdown, multiplayer used the openspy-client patch (https://github.c
 
 ## FlatOut 2
 
-Covers the retail and Zoom Platform editions, which register under different GameSpy names.
+Covers the retail and Zoom Platform editions, which register under different GameSpy names. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1429,7 +1510,11 @@ Covers the retail and Zoom Platform editions, which register under different Gam
 
 ## Gore: Ultimate Soldier
 
-Covers the original and Special Edition.
+Covers the original and Special Edition. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1439,7 +1524,7 @@ Covers the original and Special Edition.
 
 ## IGI 2: Covert Strike
 
-The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online.
+The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1453,6 +1538,7 @@ The 333networks master network lists IGI 2 servers through its GameSpy masters. 
 | `master.noccer.de:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master.frag-net.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1462,7 +1548,11 @@ The 333networks master network lists IGI 2 servers through its GameSpy masters. 
 
 ## James Bond 007: Nightfire
 
-master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement.
+master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1472,6 +1562,12 @@ master.nightfirepc.com previously pointed at OpenSpy; it is not an independent r
 
 ## Legends of Might and Magic
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 2 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1479,6 +1575,12 @@ master.nightfirepc.com previously pointed at OpenSpy; it is not an independent r
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Line of Sight: Vietnam
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1488,6 +1590,12 @@ master.nightfirepc.com previously pointed at OpenSpy; it is not an independent r
 
 ## Need for Speed: Hot Pursuit 2
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1495,6 +1603,12 @@ master.nightfirepc.com previously pointed at OpenSpy; it is not an independent r
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## No One Lives Forever
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1504,11 +1618,12 @@ master.nightfirepc.com previously pointed at OpenSpy; it is not an independent r
 
 ## No One Lives Forever 2
 
-qtracker's gsm.qtracker.com also lists the game.
+qtracker's gsm.qtracker.com also lists the game. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-17 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1518,6 +1633,12 @@ qtracker's gsm.qtracker.com also lists the game.
 
 ## Painkiller
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 2 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1525,6 +1646,12 @@ qtracker's gsm.qtracker.com also lists the game.
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Saints Row 2
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1534,6 +1661,12 @@ qtracker's gsm.qtracker.com also lists the game.
 
 ## Sniper Elite
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1541,6 +1674,12 @@ qtracker's gsm.qtracker.com also lists the game.
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Star Trek: Bridge Commander
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1550,11 +1689,12 @@ qtracker's gsm.qtracker.com also lists the game.
 
 ## Star Wars: Republic Commando
 
-OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address.
+OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `swrcommando.master.opnheat.net:27900` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1564,11 +1704,12 @@ OpnHeat requires its patcher on both clients and servers: https://opnheat.net/ga
 
 ## THUG Pro
 
-A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.
+A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `thugpro.master.opnheat.net:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1578,11 +1719,12 @@ A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher
 
 ## Tony Hawk's American Wasteland
 
-The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.
+The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `rethawed.master.opnheat.net:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1592,6 +1734,12 @@ The OpnHeat entry is for the reTHAWed community mod, tested by its operator with
 
 ## Tony Hawk's Pro Skater 4
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1599,6 +1747,12 @@ The OpnHeat entry is for the reTHAWed community mod, tested by its operator with
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Tribes: Vengeance
+
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1608,12 +1762,13 @@ The OpnHeat entry is for the reTHAWed community mod, tested by its operator with
 
 ## Unreal Tournament 3
 
-UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks.
+UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `ut3.sk:28910` | Community | ✅ Online | 15 | 2026-12-19 |
 | `u3.opnheat.net:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1623,6 +1778,12 @@ UT3.sk requires its client patch and a new account; server owners need its patch
 
 ## Vietcong 2
 
+renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
+
 ### Retired master servers
 
 | Master server | Run by | Gone | Notes |
@@ -1631,11 +1792,12 @@ UT3.sk requires its client patch and a new account; server owners need its patch
 
 ## SWAT 4
 
-Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com.
+Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.swat4stats.com:27900` | Community | ✅ Online | 64 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1645,11 +1807,12 @@ Needs the swat4stats Engine.dll patch, which points the game at master.swat4stat
 
 ## Crysis
 
-CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.
+CryMP replaces the GameSpy master. Its client points the game at m.crymp.org. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `m.crymp.org:27900` | Community | ✅ Online | 15 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1659,11 +1822,12 @@ CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.
 
 ## Crysis Wars
 
-crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com.
+crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.g.jedi95.us:28910` | Community | ✅ Online | 20 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1673,12 +1837,13 @@ crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with mast
 
 ## Vietcong
 
-Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list.
+Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `51.68.46.73:28900` | Community | ✅ Online | 54 | 2026-12-19 |
 | `46.28.109.117:28900` | Community | ✅ Online | 54 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -1806,13 +1971,14 @@ The free multiplayer expansion for Halo PC lists under the GameSpy name halom on
 
 ## Battlefield 2
 
-PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead.
+PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gameppy.com` | Community | ✅ Online | 27 | 2026-12-19 |
 | `www.bf2hub.com` | Community | ✅ Online | 24 | 2026-12-19 |
 | `master.playbf2.ru:28910` | Community | ✅ Online | 19 | 2026-12-19 |
+| `master.renwspy.com:28910` | Community | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
