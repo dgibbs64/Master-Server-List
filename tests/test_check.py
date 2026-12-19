@@ -471,6 +471,14 @@ class CheckTests(unittest.TestCase):
             result, _ = self.run_relay(body, status)
             self.assertEqual((result["status"], result["servers"], result["last_checked"]), ("online", 5, "2020-01-01"))
 
+    def test_blocked_http_reply_keeps_the_previous_status(self):
+        for text, expected in (("addserver your.IP.is.banned 8411", 56), ("addserver 192.0.2.1 28763", 1)):
+            api = SteamApi(body=text)
+            self.addCleanup(api.close)
+            probe = {"type": "http", "url": api.url, "jq": "[scan(\"addserver\")] | length", "blocked": "IP\\.is\\.banned"}
+            result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe, "status": "online", "servers": 56}])
+            self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", expected))
+
     def test_http_token_failure_is_no_response(self):
         api = SteamApi(body={"error": "no token"})
         self.addCleanup(api.close)

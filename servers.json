@@ -36,7 +36,7 @@
     },
     {
       "name": "AssaultCube",
-      "notes": "The master returns its list over HTTP.",
+      "notes": "The master returns its list over HTTP. It answers banned addresses with a single placeholder entry, which the check skips.",
       "masters": [
         {
           "host": "ms.cubers.net",
@@ -44,10 +44,11 @@
           "probe": {
             "type": "http",
             "url": "http://ms.cubers.net/retrieve.do?action=list&name=none",
-            "pattern": "^addserver"
+            "pattern": "^addserver",
+            "blocked": "IP\\.is\\.banned"
           },
           "status": "online",
-          "servers": 1,
+          "servers": 56,
           "last_seen": "2026-12-19",
           "official": true,
           "last_checked": "2026-12-19"

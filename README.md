@@ -228,11 +228,11 @@ Status as of: 2026-12-19
 
 ## AssaultCube
 
-The master returns its list over HTTP.
+The master returns its list over HTTP. It answers banned addresses with a single placeholder entry, which the check skips.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ms.cubers.net` | Official | ✅ Online | 1 | 2026-12-19 |
+| `ms.cubers.net` | Official | ✅ Online | 56 | 2026-12-19 |
 
 ## Battlefield 1942
 
