@@ -57,7 +57,7 @@
     },
     {
       "name": "Battlefield 1942",
-      "notes": "Needs the multiplayer patch from bf1942.org, which points the game at this master.",
+      "notes": "Needs the multiplayer patch from bf1942.org, which points the game at this master. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "master.bf1942.org",
@@ -88,6 +88,22 @@
           "official": false,
           "status": "online",
           "servers": 87,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "bfield1942",
+            "key": "HpWx9z",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         }
@@ -170,6 +186,22 @@
           "servers": 141,
           "last_seen": "2026-12-15",
           "last_checked": "2026-12-15"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "callofduty",
+            "key": "K3dV7n",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -181,7 +213,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Call of Duty 2",
@@ -221,6 +254,22 @@
           "servers": 561,
           "last_seen": "2026-12-15",
           "last_checked": "2026-12-15"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "callofduty2",
+            "key": "DSpIxw",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -232,7 +281,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Call of Duty 4: Modern Warfare",
@@ -427,6 +477,22 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 0
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "undying",
+            "key": "      ",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -447,7 +513,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "DDNet / Teeworlds",
@@ -1193,6 +1259,21 @@
           "servers": 1,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "globalops",
+            "key": "AdN3L9"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -1212,11 +1293,12 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Halo: Combat Evolved",
-      "notes": "Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry.",
+      "notes": "Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "s1.master.hosthpc.com",
@@ -1232,6 +1314,22 @@
           "last_seen": "2026-12-19",
           "servers": 84,
           "official": true,
+          "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "halor",
+            "key": "e4Rd9J",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         }
       ],
@@ -1399,6 +1497,21 @@
           "servers": 3,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "heretic2",
+            "key": "2iuCAS"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -1433,7 +1546,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "HeXen II",
@@ -1799,7 +1913,7 @@
     },
     {
       "name": "Medal of Honor: Allied Assault",
-      "notes": "Spearhead and Breakthrough have their own entries below.",
+      "notes": "Spearhead and Breakthrough have their own entries below. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -1983,6 +2097,21 @@
           "servers": 220,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "mohaa",
+            "key": "M5Fdwc"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -2012,7 +2141,7 @@
     },
     {
       "name": "Medal of Honor: Allied Assault Breakthrough",
-      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa.",
+      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -2179,6 +2308,21 @@
           "servers": 42,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "mohaab",
+            "key": "y32FDc"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -2202,7 +2346,7 @@
     },
     {
       "name": "Medal of Honor: Allied Assault Spearhead",
-      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa.",
+      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -2367,6 +2511,21 @@
           "official": false,
           "status": "online",
           "servers": 63,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "mohaas",
+            "key": "h2P1c9"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         }
@@ -3656,6 +3815,21 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 0
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "rune",
+            "key": "BnA4a3"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -3704,7 +3878,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      "notes": "OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "San Andreas Multiplayer (SA:MP / open.mp)",
@@ -4058,6 +4232,21 @@
           "servers": 3,
           "last_seen": "2026-12-18",
           "last_checked": "2026-12-18"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "serioussamse",
+            "key": "AKbna4"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -4085,7 +4274,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Smokin' Guns",
@@ -5172,6 +5362,21 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 0
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "unreal",
+            "key": "DAncRK"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -5244,7 +5449,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too."
+      "notes": "OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Unreal Tournament 2003",
@@ -5401,6 +5606,22 @@
           "servers": 1,
           "last_seen": "2026-12-13",
           "last_checked": "2026-12-13"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "ut2",
+            "key": "Lw7x0R",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -5412,7 +5633,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Unreal Tournament 2004",
@@ -5611,6 +5833,20 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 1
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28902,
+          "probe": {
+            "type": "ut2004",
+            "port": 28902,
+            "label": "UT2004"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -5647,7 +5883,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902."
+      "notes": "Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a UT2004-protocol master on port 28902; add master.renwspy.com to the game's master server list to use it."
     },
     {
       "name": "Unreal Tournament 99",
@@ -5881,6 +6117,21 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 1
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "ut",
+            "key": "Z5Nfb0"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -5969,7 +6220,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too."
+      "notes": "OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Urban Terror",
@@ -6510,6 +6761,22 @@
           "servers": 5,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "stella",
+            "key": "M8o1Qw",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -6521,7 +6788,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Battlefield Vietnam",
@@ -6540,6 +6808,22 @@
           "servers": 10,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "bfvietnam",
+            "key": "h2P9dJ",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -6552,11 +6836,28 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON."
+      "notes": "ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Call of Juarez: Bound in Blood",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "coj2",
+            "key": "H0bx87",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6566,11 +6867,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Chaser",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "chaser",
+            "key": "Pe4W2B",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6580,7 +6899,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Contract J.A.C.K.",
@@ -6601,6 +6921,22 @@
           "servers": 10,
           "last_seen": "2026-12-16",
           "last_checked": "2026-12-16"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "contractjack",
+            "key": "h3K8f2",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -6612,7 +6948,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Crysis 2",
@@ -6632,6 +6969,22 @@
           "servers": 6,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "capricorn",
+            "key": "8TTq4M",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -6644,11 +6997,28 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2."
+      "notes": "CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Deer Hunter 2004",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "dh2004",
+            "key": "E8j4fP",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6658,11 +7028,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Deer Hunter 2005",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "dh2005",
+            "key": "qW56m4",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6672,11 +7060,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Dirt Track Racing 2",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "dtr2",
+            "key": "MIq1wW",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6686,11 +7092,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "F1 1999-2000 Compilation",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "f1comp",
+            "key": "g7W1P8",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6700,11 +7124,12 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "F.E.A.R.",
-      "notes": "The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.",
+      "notes": "The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "fear-community.org",
@@ -6718,6 +7143,22 @@
           "official": false,
           "status": "online",
           "servers": 37,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "fear",
+            "key": "n3V8cj",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         }
@@ -6735,8 +7176,25 @@
     },
     {
       "name": "F.E.A.R. Perseus Mandate",
-      "notes": "Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.",
-      "masters": [],
+      "notes": "Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "fearxp2",
+            "key": "rDAg9r",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6750,8 +7208,25 @@
     },
     {
       "name": "FlatOut 2",
-      "notes": "Covers the retail and Zoom Platform editions, which register under different GameSpy names.",
-      "masters": [],
+      "notes": "Covers the retail and Zoom Platform editions, which register under different GameSpy names. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "flatout2pc",
+            "key": "GtGLyx",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6765,8 +7240,25 @@
     },
     {
       "name": "Gore: Ultimate Soldier",
-      "notes": "Covers the original and Special Edition.",
-      "masters": [],
+      "notes": "Covers the original and Special Edition. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "gore",
+            "key": "Mbz942",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6780,7 +7272,7 @@
     },
     {
       "name": "IGI 2: Covert Strike",
-      "notes": "The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online.",
+      "notes": "The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -6933,6 +7425,22 @@
           "servers": 3,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "projectigi2r",
+            "key": "j4F9cY",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -6948,8 +7456,25 @@
     },
     {
       "name": "James Bond 007: Nightfire",
-      "notes": "master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement.",
-      "masters": [],
+      "notes": "master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "jbnightfire",
+            "key": "S9j3L2",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6963,7 +7488,24 @@
     },
     {
       "name": "Legends of Might and Magic",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "legendsmm",
+            "key": "5Kbawl",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6973,11 +7515,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Line of Sight: Vietnam",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "vietnamso",
+            "key": "E8d3Bo",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -6987,11 +7547,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Need for Speed: Hot Pursuit 2",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "nfs6",
+            "key": "ZIr1wX",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7001,11 +7579,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "No One Lives Forever",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "nolf",
+            "key": "Jn3Ab4",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7015,11 +7611,12 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "No One Lives Forever 2",
-      "notes": "qtracker's gsm.qtracker.com also lists the game.",
+      "notes": "qtracker's gsm.qtracker.com also lists the game. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "gsm.qtracker.com",
@@ -7037,6 +7634,22 @@
           "servers": 1,
           "last_seen": "2026-12-17",
           "last_checked": "2026-12-17"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "nolf2",
+            "key": "g3Fo6x",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -7052,7 +7665,24 @@
     },
     {
       "name": "Painkiller",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "painkiller",
+            "key": "k7F4d2",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7062,11 +7692,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Saints Row 2",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "srow2pc",
+            "key": "odvimE",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7076,11 +7724,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Sniper Elite",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "sniperelpc",
+            "key": "hP58dm",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7090,11 +7756,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Star Trek: Bridge Commander",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "bcommander",
+            "key": "Nm3aZ9",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7104,7 +7788,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Star Wars: Republic Commando",
@@ -7125,6 +7810,22 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 0
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "swrcommando",
+            "key": "y2s8Fh",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -7137,11 +7838,11 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address."
+      "notes": "OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "THUG Pro",
-      "notes": "A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.",
+      "notes": "A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "thugpro.master.opnheat.net",
@@ -7160,6 +7861,22 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 0
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "thugpro",
+            "key": "AdLWaZ",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -7175,7 +7892,7 @@
     },
     {
       "name": "Tony Hawk's American Wasteland",
-      "notes": "The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.",
+      "notes": "The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "rethawed.master.opnheat.net",
@@ -7194,6 +7911,22 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 0
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "thawpc",
+            "key": "v8la4w",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -7209,7 +7942,24 @@
     },
     {
       "name": "Tony Hawk's Pro Skater 4",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "thps4pc",
+            "key": "L3C8s9",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7219,11 +7969,29 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Tribes: Vengeance",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "tribesv",
+            "key": "y3D28k",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7233,7 +8001,8 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Unreal Tournament 3",
@@ -7272,6 +8041,22 @@
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19",
           "servers": 15
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "ut3",
+            "key": "UebAWH",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -7284,11 +8069,28 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks."
+      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "Vietcong 2",
-      "masters": [],
+      "masters": [
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "vietcong2",
+            "key": "zX2pq6",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ],
       "retired": [
         {
           "host": "master.openspy.net",
@@ -7298,11 +8100,12 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ]
+      ],
+      "notes": "renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "SWAT 4",
-      "notes": "Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com.",
+      "notes": "Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "master.swat4stats.com",
@@ -7316,6 +8119,22 @@
           "official": false,
           "status": "online",
           "servers": 64,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "swat4",
+            "key": "tG3j8c",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         }
@@ -7333,7 +8152,7 @@
     },
     {
       "name": "Crysis",
-      "notes": "CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.",
+      "notes": "CryMP replaces the GameSpy master. Its client points the game at m.crymp.org. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "m.crymp.org",
@@ -7347,6 +8166,22 @@
           "official": false,
           "status": "online",
           "servers": 15,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "crysis",
+            "key": "ZvZDcL",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         }
@@ -7364,7 +8199,7 @@
     },
     {
       "name": "Crysis Wars",
-      "notes": "crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com.",
+      "notes": "crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "master.g.jedi95.us",
@@ -7378,6 +8213,22 @@
           "official": false,
           "status": "online",
           "servers": 20,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "crysiswars",
+            "key": "zKbZiM",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         }
@@ -7395,7 +8246,7 @@
     },
     {
       "name": "Vietcong",
-      "notes": "Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list.",
+      "notes": "Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names.",
       "masters": [
         {
           "host": "51.68.46.73",
@@ -7430,6 +8281,22 @@
           "official": false,
           "status": "online",
           "servers": 54,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "vietcong",
+            "key": "bq98mE",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         }
@@ -7861,6 +8728,22 @@
           "servers": 27,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.renwspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "battlefield2",
+            "key": "hW6m9a",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
         }
       ],
       "retired": [
@@ -7873,7 +8756,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead."
+      "notes": "PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead. renwspy (https://github.com/dead-game-entrepreneurs/renwspy), a community port of OpenSpy, runs a GameSpy-compatible master. Clients and servers reach it through renwspy's openspy-client build (https://github.com/dead-game-entrepreneurs/openspy-client) or DNS or hosts entries for GameSpy's names."
     },
     {
       "name": "7 Days to Die",
