@@ -314,7 +314,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Clive Barker's Undying
 
-Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -342,8 +342,6 @@ This game has no classic master server. Its public server list is a web API, che
 | `master1.ddnet.org` | [Official](https://ddnet.org/) | ✅ Online | 1458 | 2026-12-19 |
 
 ## Deus Ex
-
-OpnHeat setup: https://opnheat.net/games/deusex. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -632,8 +630,6 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 
 ## Mobile Forces
 
-OpnHeat setup: https://opnheat.net/games/mobileforces. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 1 | 2026-12-19 |
@@ -657,7 +653,7 @@ OpnHeat setup: https://opnheat.net/games/mobileforces. Both masters answered the
 
 ## Nerf Arena Blast
 
-The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com. OpnHeat setup: https://opnheat.net/games/nerfarena. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
+The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -825,8 +821,6 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 | `wolfmaster.rtcwmp.com:27950` | Community | Not answering since 2026-10-23 | Community master. The hostname resolves but has not answered a check. |
 
 ## Rune
-
-OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1238,8 +1232,6 @@ This game has no classic master server. Its public server list is a web API, che
 | `dpmaster.tchr.no:27950` | Community | Not answering since 2026-10-28 | Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27. |
 
 ## Wheel of Time
-
-OpnHeat setup: https://opnheat.net/games/wot. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|

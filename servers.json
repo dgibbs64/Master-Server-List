@@ -527,7 +527,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key."
     },
     {
       "name": "DDNet / Teeworlds",
@@ -797,8 +797,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/deusex. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      ]
     },
     {
       "name": "Doom 3",
@@ -2843,8 +2842,7 @@
           "reason": "GameSpy master that Unreal Engine 1 games list by default. GameSpy ended all hosted services.",
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/mobileforces. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      ]
     },
     {
       "name": "Nerf Arena Blast",
@@ -3060,7 +3058,7 @@
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
         }
       ],
-      "notes": "The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com. OpnHeat setup: https://opnheat.net/games/nerfarena. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      "notes": "The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com."
     },
     {
       "name": "Nexuiz",
@@ -4030,8 +4028,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      ]
     },
     {
       "name": "San Andreas Multiplayer (SA:MP / open.mp)",
@@ -6815,8 +6812,7 @@
           "reason": "Moved to master.errorist.eu.",
           "replaced_by": "master.errorist.eu"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/wot. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      ]
     },
     {
       "name": "Wolfenstein: Enemy Territory",
