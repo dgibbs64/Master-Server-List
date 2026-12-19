@@ -420,6 +420,7 @@
           "last_seen": "2026-12-19",
           "servers": 2,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -436,7 +437,7 @@
           "last_seen": "2026-12-19",
           "servers": 2,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -527,7 +528,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key. OpnHeat setup: https://opnheat.net/games/undying. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      "notes": "Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key."
     },
     {
       "name": "DDNet / Teeworlds",
@@ -598,6 +599,7 @@
           "last_seen": "2026-12-19",
           "servers": 6,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -613,7 +615,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -797,8 +799,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/deusex. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      ]
     },
     {
       "name": "Doom 3",
@@ -851,6 +852,7 @@
           "servers": 1,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -866,7 +868,7 @@
           "servers": 1,
           "last_seen": "2026-12-19",
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1027,6 +1029,7 @@
           "servers": 4,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1042,7 +1045,7 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1175,6 +1178,7 @@
           "last_seen": "2026-12-19",
           "servers": 4,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1190,7 +1194,7 @@
           "last_seen": "2026-12-19",
           "servers": 4,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1423,6 +1427,7 @@
           "last_seen": "2026-12-19",
           "servers": 2,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1438,7 +1443,7 @@
           "last_seen": "2026-12-19",
           "servers": 3,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1712,6 +1717,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1727,7 +1733,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         }
       ],
@@ -1783,6 +1789,7 @@
           "last_seen": "2026-12-19",
           "servers": 31,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -1798,7 +1805,7 @@
           "last_seen": "2026-12-19",
           "servers": 32,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2013,6 +2020,7 @@
           "last_seen": "2026-12-19",
           "servers": 378,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2028,7 +2036,7 @@
           "last_seen": "2026-12-19",
           "servers": 357,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2250,6 +2258,7 @@
           "servers": 46,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2265,7 +2274,7 @@
           "servers": 40,
           "last_seen": "2026-12-19",
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2464,6 +2473,7 @@
           "servers": 64,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2479,7 +2489,7 @@
           "servers": 64,
           "last_seen": "2026-12-19",
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2677,6 +2687,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2692,7 +2703,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2843,8 +2854,7 @@
           "reason": "GameSpy master that Unreal Engine 1 games list by default. GameSpy ended all hosted services.",
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/mobileforces. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      ]
     },
     {
       "name": "Nerf Arena Blast",
@@ -2893,6 +2903,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -2908,7 +2919,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3060,7 +3071,7 @@
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
         }
       ],
-      "notes": "The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com. OpnHeat setup: https://opnheat.net/games/nerfarena. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      "notes": "The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com."
     },
     {
       "name": "Nexuiz",
@@ -3228,6 +3239,7 @@
           "last_seen": "2026-12-19",
           "servers": 58,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3243,7 +3255,7 @@
           "last_seen": "2026-12-19",
           "servers": 50,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3820,6 +3832,7 @@
           "last_seen": "2026-12-19",
           "servers": 31,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -3835,7 +3848,7 @@
           "last_seen": "2026-12-19",
           "servers": 31,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4030,8 +4043,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/rune. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      ]
     },
     {
       "name": "San Andreas Multiplayer (SA:MP / open.mp)",
@@ -4105,6 +4117,7 @@
           "last_seen": "2026-12-19",
           "servers": 42,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4120,7 +4133,7 @@
           "last_seen": "2026-12-19",
           "servers": 42,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4271,6 +4284,7 @@
           "last_seen": "2026-12-19",
           "servers": 77,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4286,7 +4300,7 @@
           "last_seen": "2026-12-19",
           "servers": 71,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4520,6 +4534,7 @@
           "last_seen": "2026-12-19",
           "servers": 32,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4535,7 +4550,7 @@
           "last_seen": "2026-12-19",
           "servers": 32,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4687,6 +4702,7 @@
           "last_seen": "2026-12-19",
           "servers": 58,
           "official": false,
+          "website": "https://1fxmod.org/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4718,6 +4734,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -4734,7 +4751,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5191,6 +5208,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5206,7 +5224,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5396,7 +5414,7 @@
           "last_seen": "2026-12-19",
           "servers": 85,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5412,6 +5430,7 @@
           "last_seen": "2026-12-19",
           "servers": 85,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5476,7 +5495,6 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
-          "website": "http://exsurge.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5663,8 +5681,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/unreal. Its two masters are separate endpoints; keep other community masters configured too."
+      ]
     },
     {
       "name": "Unreal Tournament 2003",
@@ -5698,6 +5715,7 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5713,7 +5731,7 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5891,7 +5909,7 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5938,6 +5956,7 @@
           "last_seen": "2026-12-19",
           "servers": 568,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -5952,7 +5971,7 @@
           "last_seen": "2026-12-19",
           "servers": 549,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6151,7 +6170,7 @@
           "last_seen": "2026-12-19",
           "servers": 932,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6214,6 +6233,7 @@
           "last_seen": "2026-12-19",
           "servers": 933,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6278,7 +6298,6 @@
           "last_seen": "2026-12-19",
           "servers": 0,
           "official": false,
-          "website": "http://exsurge.net/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6465,8 +6484,7 @@
           "reason": "OpenSpy has shut down its hosted service. The software remains available for self-hosting.",
           "source": "https://openspy.net/"
         }
-      ],
-      "notes": "OldUnreal's masterserver guide (https://www.oldunreal.com/wiki/index.php?title=Masterserver_Guide) gives the ListFactories and ServerActors lines for these masters. lists.gameserverlister.com is a plain HTTP list for the UBrowserHTTPFact browser; it gives game and query ports, so its addresses are not merged with the GameSpy masters'. OpnHeat setup: https://opnheat.net/games/ut99. Its two masters are separate endpoints; keep other community masters configured too."
+      ]
     },
     {
       "name": "Urban Terror",
@@ -6641,6 +6659,7 @@
           "last_seen": "2026-12-19",
           "servers": 8,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6656,7 +6675,7 @@
           "last_seen": "2026-12-19",
           "servers": 8,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
@@ -6815,8 +6834,7 @@
           "reason": "Moved to master.errorist.eu.",
           "replaced_by": "master.errorist.eu"
         }
-      ],
-      "notes": "OpnHeat setup: https://opnheat.net/games/wot. Both masters answered the configured GameSpy list query, but OpnHeat lists in-game compatibility for this game as not yet tested."
+      ]
     },
     {
       "name": "Wolfenstein: Enemy Territory",
@@ -7578,6 +7596,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
+          "website": "https://errorist.eu/",
           "last_checked": "2026-12-19"
         },
         {
@@ -7593,7 +7612,7 @@
           "last_seen": "2026-12-19",
           "servers": 1,
           "official": false,
-          "website": "https://github.com/gonespy",
+          "website": "https://gonespy.com/",
           "last_checked": "2026-12-19"
         },
         {
