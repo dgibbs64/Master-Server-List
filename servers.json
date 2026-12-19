@@ -9087,6 +9087,209 @@
       ]
     },
     {
+      "name": "Multi Theft Auto: San Andreas",
+      "masters": [
+        {
+          "host": "master.multitheftauto.com",
+          "port": null,
+          "probe": {
+            "type": "mta",
+            "url": "https://master.multitheftauto.com/ase/mta/"
+          },
+          "official": true,
+          "website": "https://multitheftauto.com/",
+          "status": "online",
+          "servers": 3414,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Vice City Multiplayer (VC:MP)",
+      "masters": [
+        {
+          "host": "master.vc-mp.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "http://master.vc-mp.org/servers/",
+            "jq": ".servers | length"
+          },
+          "official": true,
+          "website": "https://vc-mp.org/",
+          "status": "online",
+          "servers": 66,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "RAGE Multiplayer (GTA V)",
+      "masters": [
+        {
+          "host": "cdn.rage.mp",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://cdn.rage.mp/master/",
+            "jq": "length"
+          },
+          "official": true,
+          "website": "https://rage.mp/",
+          "status": "online",
+          "servers": 46,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six 3: Raven Shield",
+      "masters": [
+        {
+          "host": "openrvs.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://openrvs.org/servers",
+            "pattern": ",[0-9]{1,3}(\\.[0-9]{1,3}){3},[0-9]{1,5}",
+            "label": "OpenRVS"
+          },
+          "official": false,
+          "website": "https://openrvs.org/",
+          "status": "online",
+          "servers": 24,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Neverwinter Nights: Enhanced Edition",
+      "masters": [
+        {
+          "host": "api.nwn.beamdog.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://api.nwn.beamdog.net/v1/servers",
+            "jq": "length"
+          },
+          "official": true,
+          "website": "https://www.beamdog.com/",
+          "status": "online",
+          "servers": 336,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Command & Conquer (CnCNet)",
+      "masters": [
+        {
+          "host": "api.cncnet.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://api.cncnet.org/status",
+            "jq": ".total",
+            "count": false,
+            "label": "CnCNet"
+          },
+          "official": false,
+          "website": "https://cncnet.org/",
+          "status": "online",
+          "servers": null,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "OpenRA",
+      "masters": [
+        {
+          "host": "master.openra.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://master.openra.net/games?protocol=2&type=json",
+            "jq": "length"
+          },
+          "official": true,
+          "website": "https://www.openra.net/",
+          "status": "online",
+          "servers": 358,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "OpenTTD",
+      "masters": [
+        {
+          "host": "servers.openttd.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://servers.openttd.org/listing",
+            "pattern": "href=\"/server/"
+          },
+          "official": true,
+          "website": "https://www.openttd.org/",
+          "status": "online",
+          "servers": 349,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Freeciv",
+      "masters": [
+        {
+          "host": "meta.freeciv.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://meta.freeciv.org/",
+            "pattern": "server_port="
+          },
+          "official": true,
+          "website": "https://www.freeciv.org/",
+          "status": "online",
+          "servers": 9,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Unvanquished",
+      "masters": [
+        {
+          "host": "master.unvanquished.net",
+          "port": 27950,
+          "probe": {
+            "type": "getservers",
+            "port": 27950,
+            "protocol": 86,
+            "label": "Unvanquished"
+          },
+          "official": true,
+          "website": "https://unvanquished.net/",
+          "status": "online",
+          "servers": 17,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {
