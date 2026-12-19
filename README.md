@@ -320,7 +320,7 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 2 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 2 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 2 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 2 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-19 |
 | `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
@@ -355,7 +355,7 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 6 | 2026-12-19 |
 | `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 6 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-16 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
 
@@ -380,7 +380,7 @@ This game has no classic master server. Its public server list is a web API, che
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 1 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 1 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 1 | 2026-12-19 |
@@ -409,7 +409,7 @@ The leaked 2001 build, which still has a small multiplayer community.
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 4 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 4 | 2026-12-19 |
 | `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 4 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 0 | 2026-12-19 |
 
 ## Global Operations
 
@@ -417,7 +417,7 @@ The leaked 2001 build, which still has a small multiplayer community.
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 4 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 4 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 4 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 4 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 4 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 4 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 4 | 2026-12-19 |
@@ -454,7 +454,7 @@ Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 3 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 3 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 3 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
 | `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 2 | 2026-12-19 |
@@ -506,7 +506,7 @@ qtracker's website is gone, but gsm.qtracker.com still serves GameSpy lists. Its
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 0 | 2026-12-17 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
 
@@ -523,7 +523,7 @@ master.kingpin.info answers Quake II style queries and lists each server's query
 |---|---|---|---|---|
 | `master.kingpin.info:27900` | [Community](https://www.kingpin.info/) | ✅ Online | 37 | 2026-12-19 |
 | `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 36 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 32 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 31 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 31 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 31 | 2026-12-19 |
@@ -560,7 +560,7 @@ Spearhead and Breakthrough have their own entries below.
 | `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 362 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 358 | 2026-12-19 |
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 358 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 357 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 357 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 352 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 336 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 310 | 2026-12-19 |
@@ -591,7 +591,7 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 45 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 43 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 43 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 40 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 40 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 37 | 2026-12-19 |
 | `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
@@ -611,7 +611,7 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 71 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 64 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 64 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 64 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 64 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 64 | 2026-12-19 |
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 64 | 2026-12-19 |
 | `master.x-null.net:27900` | Community | ✅ Online | 64 | 2026-12-19 |
@@ -634,7 +634,7 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 1 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 1 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 1 | 2026-12-19 |
@@ -660,7 +660,7 @@ The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to li
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.oldunreal.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 0 | 2026-12-19 |
@@ -720,7 +720,7 @@ dpmaster.deathmask.net is OpenArena's built-in default master (sv_master1). It i
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 54 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 52 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 51 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 50 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 50 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 46 | 2026-12-19 |
 | `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 45 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 25 | 2026-12-19 |
@@ -831,7 +831,7 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 31 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 31 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 31 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 27 | 2026-12-19 |
 | `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | 0 | 2026-12-19 |
@@ -867,7 +867,7 @@ This game has no classic master server. Its public server list is a web API, che
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.errorist.eu:27900` | Community | ✅ Online | 42 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 42 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 42 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 41 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 41 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 41 | 2026-12-19 |
@@ -895,7 +895,7 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 74 | 2026-12-19 |
 | `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 73 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 72 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 71 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 71 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 3 | 2026-12-18 |
 | `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
@@ -927,7 +927,7 @@ This game has no classic master server. Its public server list is a web API, che
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 32 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 32 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 32 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 32 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 32 | 2026-12-19 |
@@ -950,7 +950,7 @@ This game has no classic master server. Its public server list is a web API, che
 | `master.1fxmod.org:20110` | Community | ✅ Online | 58 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 0 | 2026-12-19 |
@@ -1049,7 +1049,7 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 0 | 2026-12-19 |
@@ -1070,7 +1070,7 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 86 | 2026-12-19 |
 | `master.oldunreal.com:27900` | Community | ✅ Online | 85 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 85 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 85 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 85 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 85 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 85 | 2026-12-19 |
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 85 | 2026-12-19 |
@@ -1105,7 +1105,7 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 0 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 0 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 0 | 2026-12-19 |
@@ -1128,7 +1128,7 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 |---|---|---|---|---|
 | `ut2004master.333networks.com:28902` | [Community](https://333networks.com/) | ✅ Online | 611 | 2026-12-19 |
 | `ut2004master.errorist.eu:28902` | Community | ✅ Online | 568 | 2026-12-19 |
-| `ut2004master.gonespy.com:28902` | [Community](https://github.com/gonespy) | ✅ Online | 549 | 2026-12-19 |
+| `ut2004master.gonespy.com:28902` | [Community](https://gonespy.com/) | ✅ Online | 549 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 3 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 3 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 3 | 2026-12-19 |
@@ -1138,7 +1138,7 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 | `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 3 | 2026-12-19 |
 | `utmaster2.opnheat.net:28902` | [Community](https://opnheat.net/) | ✅ Online | 1 | 2026-12-19 |
 | `utmaster.opnheat.net:28902` | [Community](https://opnheat.net/) | ✅ Online | 1 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 0 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 0 | 2026-12-19 |
 | `master.renwspy.com:28902` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
@@ -1156,7 +1156,7 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 |---|---|---|---|---|
 | `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 935 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 933 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 932 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 932 | 2026-12-19 |
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | 930 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 930 | 2026-12-19 |
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 929 | 2026-12-19 |
@@ -1233,7 +1233,7 @@ This game has no classic master server. Its public server list is a web API, che
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 8 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 8 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 8 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 8 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 8 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 8 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 8 | 2026-12-19 |
@@ -1491,7 +1491,7 @@ The 333networks master network lists IGI 2 servers through its GameSpy masters. 
 | `igi2.alwaysdata.net` | [Community](https://igi2multiplayer.pages.dev/) | ✅ Online | 3 | 2026-12-19 |
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.errorist.eu:27900` | Community | ✅ Online | 1 | 2026-12-19 |
-| `master.gonespy.com:27900` | [Community](https://github.com/gonespy) | ✅ Online | 1 | 2026-12-19 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | 1 | 2026-12-19 |
 | `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | 1 | 2026-12-19 |
 | `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-19 |
 | `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | 1 | 2026-12-19 |
