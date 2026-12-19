@@ -167,7 +167,7 @@ addresses_tribes1() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" token replied version
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" token replied version
 	local -a versions
 	if [[ "${relay}" == true ]]; then
 		if ! curl -fsS --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
@@ -209,10 +209,12 @@ probe_once() {
 			url="${url//\{token\}/${token}}"
 		fi
 		read -ra pages <<<"${url}"
+		method=()
+		[[ "${post}" == true ]] && method=(--data "")
 		fetched=true
 		: >"${reply}"
 		for page in "${pages[@]}"; do
-			if ! curl -fsSL --max-time 25 -A "Master-Server-List checker" "${page}" >>"${reply}" 2>/dev/null; then
+			if ! curl -fsSL --max-time 25 -A "Master-Server-List checker" "${method[@]}" "${page}" >>"${reply}" 2>/dev/null; then
 				fetched=false
 				break
 			fi
@@ -230,6 +232,12 @@ probe_once() {
 			fi
 			[[ "${count}" =~ ^[0-9]+$ ]] || count=""
 			save_addresses addresses_http
+			echo "online|${count}"
+		fi
+		;;
+	fivem)
+		if curl -fsSL --max-time 120 -A "Master-Server-List checker" "${url}" -o "${reply}" 2>/dev/null &&
+			count="$("${here}/frame-count" <"${reply}")"; then
 			echo "online|${count}"
 		fi
 		;;
@@ -361,7 +369,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false

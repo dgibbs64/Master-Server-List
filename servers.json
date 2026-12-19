@@ -9290,6 +9290,106 @@
       ]
     },
     {
+      "name": "FiveM and RedM (Cfx.re)",
+      "masters": [
+        {
+          "host": "frontend.cfx-services.net",
+          "port": null,
+          "probe": {
+            "type": "fivem",
+            "url": "https://frontend.cfx-services.net/api/servers/stream/"
+          },
+          "official": true,
+          "website": "https://fivem.net/",
+          "status": "online",
+          "servers": 31136,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "SuperTuxKart",
+      "masters": [
+        {
+          "host": "online.supertuxkart.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://online.supertuxkart.net/api/v2/server/get-all/",
+            "pattern": "<server-info ",
+            "post": true
+          },
+          "official": true,
+          "website": "https://supertuxkart.net/",
+          "status": "online",
+          "servers": 45,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Xash3D FWGS (Half-Life)",
+      "masters": [
+        {
+          "host": "xash.su",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "http://xash.su/server-list/v1/servers/valve",
+            "pattern": "^(ip|gs) "
+          },
+          "official": true,
+          "website": "https://xash.su/",
+          "status": "online",
+          "servers": 9,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Operation Flashpoint / Arma: Cold War Assault",
+      "masters": [
+        {
+          "host": "master.ofpisnotdead.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://master.ofpisnotdead.com/servers.txt",
+            "pattern": "[0-9]{1,3}(\\.[0-9]{1,3}){3}:[0-9]{1,5}"
+          },
+          "official": false,
+          "website": "https://ofpisnotdead.com/",
+          "status": "online",
+          "servers": 23,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Codename Eagle",
+      "masters": [
+        {
+          "host": "ceservers.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://ceservers.net/",
+            "pattern": "cneagle://"
+          },
+          "official": false,
+          "website": "https://codenameeagle.net/",
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-19",
+          "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {
