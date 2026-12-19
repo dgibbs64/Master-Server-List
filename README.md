@@ -228,8 +228,6 @@ Status as of: 2026-12-19
 
 ## AssaultCube
 
-The master returns its list over HTTP. It answers banned addresses with a single placeholder entry, which the check skips.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `ms.cubers.net` | [Official](https://assault.cubers.net/) | ✅ Online | 57 | 2026-12-19 |
@@ -252,8 +250,6 @@ Needs the multiplayer patch from bf1942.org, which points the game at this maste
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## BeamMP
-
-This game has no classic master server. Its public server list is a web API, checked the same way and counted from the API's response.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -314,7 +310,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Clive Barker's Undying
 
-Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal). Masters are checked with an Undying GameSpy server-list request. The masters listed here accept Undying's registered key.
+Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -334,8 +330,6 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## DDNet / Teeworlds
-
-This game has no classic master server. Its public server list is a web API, checked the same way and counted from the API's response.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -436,7 +430,7 @@ The leaked 2001 build, which still has a small multiplayer community.
 
 ## Halo: Combat Evolved
 
-Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master: the server list comes from s1.master.hosthpc.com, servers report to s1.ms01.hosthpc.com, and NAT negotiation uses natneg1 and natneg2.hosthpc.com. The Chimera client mod uses the same hosts by default. Retail Halo lists under the GameSpy name halor; Custom Edition has its own entry.
+Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master. The Chimera client mod uses the same hosts by default.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -476,15 +470,11 @@ Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to
 
 ## HeXen II
 
-Only master.maraakate.org is known to list HeXen II servers. It is a GameSpy-compatible master run by Maraakate, and publishes its list at http://maraakate.org/gamespy/, which is where the count comes from. The original HexenWorld master at hexenworld.org no longer resolves.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 1 | 2026-12-19 |
 
 ## HeXenWorld
-
-Only master.maraakate.org is known to list HeXenWorld servers. It is a GameSpy-compatible master run by Maraakate, and publishes its list at http://maraakate.org/gamespy/, which is where the count comes from. The original HexenWorld master at hexenworld.org no longer resolves.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -498,8 +488,6 @@ Only master.maraakate.org is known to list HeXenWorld servers. It is a GameSpy-c
 | `thyrion.hexenworld.org:27900` | Community | Not answering since 2026-10-23 | Community master. The hostname no longer resolves. |
 
 ## Iron Storm
-
-qtracker's website is gone, but gsm.qtracker.com still serves GameSpy lists. Its encrypted list port answers reliably where the plain one often does not.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -516,8 +504,6 @@ qtracker's website is gone, but gsm.qtracker.com still serves GameSpy lists. Its
 | `master.errorist.tk:27900` | Community | Not answering since 2026-10-23 | Moved to master.errorist.eu. |
 
 ## Kingpin
-
-master.kingpin.info answers Quake II style queries and lists each server's query port, which is the game port plus 10, so its addresses are not merged with the other masters'.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -542,15 +528,11 @@ master.kingpin.info answers Quake II style queries and lists each server's query
 
 ## Luanti (Minetest)
 
-This game has no classic master server. Its public server list is a web API, checked the same way and counted from the API's response.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `servers.luanti.org` | [Official](https://www.luanti.org/) | ✅ Online | 454 | 2026-12-19 |
 
 ## Medal of Honor: Allied Assault
-
-Spearhead and Breakthrough have their own entries below.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -679,8 +661,6 @@ The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to li
 
 ## Nexuiz
 
-dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 22 | 2026-12-19 |
@@ -694,8 +674,6 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 ## Odamex
 
-master1.odamex.net and voxelsoft.com are default masters in the Odamex launcher.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master1.odamex.net:15000` | [Official](https://odamex.net/) | ✅ Online | 153 | 2026-12-19 |
@@ -703,8 +681,6 @@ master1.odamex.net and voxelsoft.com are default masters in the Odamex launcher.
 | `voxelsoft.com:15000` | [Community](http://voxelsoft.com/) | ✅ Online | 122 | 2026-12-19 |
 
 ## OpenArena
-
-dpmaster.deathmask.net is OpenArena's built-in default master (sv_master1). It is run by a community admin, not by the OpenArena project.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -739,8 +715,6 @@ dpmaster.deathmask.net is OpenArena's built-in default master (sv_master1). It i
 
 ## Quake (DarkPlaces)
 
-dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 34 | 2026-12-19 |
@@ -753,8 +727,6 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 | `dpmaster.tchr.no:27950` | Community | Not answering since 2026-10-28 | Community DarkPlaces master. The hostname resolves but has not answered a check since 2026-10-27. |
 
 ## Quake 2
-
-master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browsers, run by Maraakate. It publishes its lists at http://maraakate.org/gamespy/, which is where the count comes from.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -788,7 +760,7 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 
 ## Quake 4
 
-master.quakehub.net runs the open-source quakehub-q4master (https://github.com/booskibro/quakehub-q4master) and relays client authorisation to id's master, so connecting still works. Players set it with seta net_master0, the only slot the client reads for its server list; server operators use net_master1 to net_master4.
+Players set master.quakehub.net with seta net_master0, the only slot the client reads for its server list; server operators use net_master1 to net_master4.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -796,8 +768,6 @@ master.quakehub.net runs the open-source quakehub-q4master (https://github.com/b
 | `master.quakehub.net:27650` | [Community](https://quakehub.net/) | ✅ Online | 16 | 2026-12-19 |
 
 ## QuakeWorld
-
-master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browsers, run by Maraakate. It publishes its lists at http://maraakate.org/gamespy/, which is where the count comes from.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -849,8 +819,6 @@ master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browser
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## San Andreas Multiplayer (SA:MP / open.mp)
-
-This game has no classic master server. Its public server list is a web API, checked the same way and counted from the API's response.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -915,8 +883,6 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Soldat
 
-This game has no classic master server. Its public server list is a web API, checked the same way and counted from the API's response.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.soldat.pl` | [Official](https://soldat.pl/) | ✅ Online | 70 | 2026-12-19 |
@@ -967,7 +933,7 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## Star Trek: Elite Force II
 
-The game needs the community master server patch (or a hosts file entry for ef2master.activision.com) to use these masters. EF2 masters listen on UDP 29250 and answer getservers with protocol 66. master.hazardmodding.com and master.stef2.daggolin.de are the same master at 51.75.78.236; ef2master.sfu-server.de is the SFU clan's master.
+The game needs the community master server patch (or a hosts file entry for ef2master.activision.com) to use these masters.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1122,8 +1088,6 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 
 ## Unreal Tournament 2004
 
-Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked with a UT2004 client handshake and server-list request. OpnHeat setup: https://opnheat.net/games/ut2004. utmaster.opnheat.net and utmaster2.opnheat.net use the native UT2004 protocol on TCP 28902.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `ut2004master.333networks.com:28902` | [Community](https://333networks.com/) | ✅ Online | 611 | 2026-12-19 |
@@ -1196,8 +1160,6 @@ Port 28900 is GameSpy; port 28902 is the native UT2004 master service, checked w
 
 ## Vintage Story
 
-This game has no classic master server. Its public server list is a web API, checked the same way and counted from the API's response.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `masterserver.vintagestory.at` | [Official](https://www.vintagestory.at/) | ✅ Online | 2518 | 2026-12-19 |
@@ -1269,16 +1231,12 @@ This game has no classic master server. Its public server list is a web API, che
 
 ## World of Padman
 
-Servers on World of Padman 1.7 report protocol 72, which is what these masters are checked with. https://worldofpadman.net/en/servers/ shows the same servers.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.worldofpadman.net:27955` | [Official](https://worldofpadman.net/) | ✅ Online | 7 | 2026-12-19 |
 | `master.worldofpadman.com:27955` | [Official](https://worldofpadman.net/) | ✅ Online | 7 | 2026-12-19 |
 
 ## Xonotic
-
-dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces engine's built-in default masters. Each is run by a community admin, not by the game's project.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1311,8 +1269,6 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Battlefield Vietnam
-
-ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 and Battlefield Vietnam and publishes its list as JSON.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1363,8 +1319,6 @@ ECHO (https://echo-gaming.com) runs an independent master for Battlefield 1942 a
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Crysis 2
-
-CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1427,7 +1381,7 @@ CrySpy (https://www.cryspy.net) runs a GameSpy-compatible master for Crysis 2.
 
 ## F.E.A.R.
 
-The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC2 2.0.6 or later lists its servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs. Its public server list page is checked. The free F.E.A.R. Combat registers under the same name, so its servers are counted here.
+SEC2 2.0.6 or later lists the FEAR Combat community's servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1442,8 +1396,6 @@ The FEAR Combat community (https://fear-community.org) runs the SEC2 master; SEC
 
 ## F.E.A.R. Perseus Mandate
 
-Before the shutdown, multiplayer used the openspy-client patch (https://github.com/anzz1/openspy-client) plus fearservmod (https://github.com/Vityacv/fearservmod), which also adds a co-op mode.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
@@ -1455,8 +1407,6 @@ Before the shutdown, multiplayer used the openspy-client patch (https://github.c
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## FlatOut 2
-
-Covers the retail and Zoom Platform editions, which register under different GameSpy names.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1470,8 +1420,6 @@ Covers the retail and Zoom Platform editions, which register under different Gam
 
 ## Gore: Ultimate Soldier
 
-Covers the original and Special Edition.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
@@ -1484,7 +1432,7 @@ Covers the original and Special Edition.
 
 ## IGI 2: Covert Strike
 
-The 333networks master network lists IGI 2 servers through its GameSpy masters. The HcSpy master network (https://igi2multiplayer.pages.dev) serves IGI 2 through its HcLauncheR, which shows server addresses to signed-in players. Its public server status API is checked and counts the HcSpy servers online.
+The HcSpy network (https://igi2multiplayer.pages.dev) lists its servers through its HcLauncheR.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1507,8 +1455,6 @@ The 333networks master network lists IGI 2 servers through its GameSpy masters. 
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## James Bond 007: Nightfire
-
-master.nightfirepc.com previously pointed at OpenSpy; it is not an independent replacement.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1569,8 +1515,6 @@ master.nightfirepc.com previously pointed at OpenSpy; it is not an independent r
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## No One Lives Forever 2
-
-qtracker's gsm.qtracker.com also lists the game.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1633,7 +1577,7 @@ qtracker's gsm.qtracker.com also lists the game.
 
 ## Star Wars: Republic Commando
 
-OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc. The master is queried on TCP 28910; UDP 27900 is the registration address.
+OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1648,7 +1592,7 @@ OpnHeat requires its patcher on both clients and servers: https://opnheat.net/ga
 
 ## THUG Pro
 
-A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.
+A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1663,7 +1607,7 @@ A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher
 
 ## Tony Hawk's American Wasteland
 
-The OpnHeat entry is for the reTHAWed community mod, tested by its operator with reTHAWed 5.0.1.0; it does not establish support for the unmodified retail game. Setup requires the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed. Counts come from the public OpnHeat feed; lobby login and NAT negotiation are not checked here.
+The OpnHeat entry is for the reTHAWed community mod. Setup needs the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1702,7 +1646,7 @@ The OpnHeat entry is for the reTHAWed community mod, tested by its operator with
 
 ## Unreal Tournament 3
 
-UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. Its GameSpy EnctypeX check retrieves and decodes the UT3 PC server list on TCP 28910; returned addresses use the servers' query ports. Player-account login is not checked. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. Its count comes from the public OpnHeat feed, not a UT3 login or list query. The two services are separate networks.
+UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. The two services are separate networks.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1760,7 +1704,7 @@ CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.
 
 ## Crysis Wars
 
-crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with master.g.jedi95.us as its master. Get the game working with the installer from crysiswarsmp.com. The count comes from the service's public server list at api.crysiswarsmp.com.
+Get the game working with the installer from crysiswarsmp.com.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1775,7 +1719,7 @@ crysiswarsmp.com runs the replacement GameSpy service for Crysis Wars, with mast
 
 ## Vietcong
 
-Two community masters replace GameSpy for Vietcong. Players point master.gamespy.com at one in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73. Both stream a GameSpy Enctype 2 server list on connection; checks decrypt and validate the complete list.
+Players point master.gamespy.com at one of the two community masters in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1797,16 +1741,12 @@ Two community masters replace GameSpy for Vietcong. Players point master.gamespy
 
 ## Daikatana
 
-master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browsers, run by Maraakate. It publishes its lists at http://maraakate.org/gamespy/, which is where its count comes from. qtracker's gsm.qtracker.com also lists Daikatana.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 14 | 2026-12-19 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 0 | 2026-12-16 |
 
 ## SiN
-
-Only master.maraakate.org is known to list SiN servers. master.maraakate.org is a GameSpy-compatible master for GameSpy 3D style browsers, run by Maraakate. It publishes its lists at http://maraakate.org/gamespy/, which is where the count comes from.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1836,7 +1776,7 @@ Point the game at the community masters by pasting $Server::MasterAddressN0 into
 
 ## Unreal Tournament 4 (pre-alpha)
 
-UT4MasterServer (https://github.com/timiimit/UT4MasterServer) is an open-source replacement for Epic's backend, with accounts at https://ut4.timiimit.com. The count comes from its public matchmaking list. Its API is behind Cloudflare, which answers requests from GitHub's runners with a browser challenge, so the daily check here shows no response even while the master is up. Check https://ut4.timiimit.com for its live status.
+UT4MasterServer (https://github.com/timiimit/UT4MasterServer) needs an account at https://ut4.timiimit.com. The daily check here cannot reach it, so check that site for its live status.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1844,7 +1784,7 @@ UT4MasterServer (https://github.com/timiimit/UT4MasterServer) is an open-source 
 
 ## Half-Life (WON)
 
-WON2, started by SteamlessProject.nl and NoWon, replaces Valve's WON service (shut down 31 July 2004) for the pre-Steam Half-Life and its mods, such as Counter-Strike 1.5. Players install the WON2 patch, which sets these masters in woncomm.lst. master and master2 share one machine, and master3 and master4 another.
+Players install the WON2 patch, which sets these masters in woncomm.lst.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1861,15 +1801,11 @@ WON2, started by SteamlessProject.nl and NoWon, replaces Valve's WON service (sh
 
 ## Mount & Blade: Warband
 
-TaleWorlds still runs Warband's master server. The count comes from its public list.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `warbandmain.taleworlds.com` | Official | ✅ Online | 261 | 2026-12-19 |
 
 ## Space Station 14
-
-The Space Station 14 hub lists public servers. The count comes from its API.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1877,15 +1813,11 @@ The Space Station 14 hub lists public servers. The count comes from its API.
 
 ## Skyrim Together Reborn
 
-Servers with bAnnounceServer on report to the mod's own list server, which its source code names. The count comes from its public list.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `skyrim-reborn-list.skyrim-together.com` | [Official](https://skyrim-together.com/) | ✅ Online | 96 | 2026-12-19 |
 
 ## Renegade X
-
-Totem Arts, Renegade X's developer, publishes the server list. The count comes from it.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1893,23 +1825,17 @@ Totem Arts, Renegade X's developer, publishes the server list. The count comes f
 
 ## Brickadia
 
-Brickadia's own API lists public servers. Servers connect through Epic Online Services, so the list has no addresses and only the count is kept.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `brickadia.com` | [Official](https://brickadia.com/) | ✅ Online | 71 | 2026-12-19 |
 
 ## Halo: Custom Edition
 
-The free multiplayer expansion for Halo PC lists under the GameSpy name halom on the same master Bungie's patch 1.0.10 set up for retail Halo.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `s1.master.hosthpc.com` | Official | ✅ Online | 223 | 2026-12-19 |
 
 ## Battlefield 2
-
-PlayBF2 (https://playbf2.ru) and GamePpy (https://gameppy.com) answer GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) runs its master through its own client, so its public conquest and coop server lists are checked instead.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1926,15 +1852,11 @@ PlayBF2 (https://playbf2.ru) and GamePpy (https://gameppy.com) answer GameSpy se
 
 ## 7 Days to Die
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 251570).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 14916 | 2026-12-19 |
 
 ## Action: Source
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 977050).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1942,15 +1864,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## American Truck Simulator
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 270880).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 846 | 2026-12-19 |
 
 ## ARK: Survival Evolved
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 346110).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1958,15 +1876,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Arma 3
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 107410).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 3962 | 2026-12-19 |
 
 ## Barotrauma
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 602960).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1974,15 +1888,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Base Defense
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 632730).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 3 | 2026-12-19 |
 
 ## Black Mesa
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 362890).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1990,15 +1900,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Blade Symphony
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 225600).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 3 | 2026-12-19 |
 
 ## BrainBread 2
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 346330).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2006,15 +1912,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Colony Survival
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 366090).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 4 | 2026-12-19 |
 
 ## Core Keeper
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 1621690).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2022,15 +1924,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Counter-Strike
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 10).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 71440 | 2026-12-19 |
 
 ## Counter-Strike 2
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 730).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2038,15 +1936,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Counter-Strike: Condition Zero
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 80).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 473 | 2026-12-19 |
 
 ## Counter-Strike: Source
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 240).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2054,15 +1948,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Day of Defeat
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 30).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 172 | 2026-12-19 |
 
 ## Day of Defeat: Source
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 300).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2070,15 +1960,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Day of Dragons
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 1088090).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 84 | 2026-12-19 |
 
 ## Day of Infamy
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 447820).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2086,15 +1972,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## DayZ
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 221100).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 46074 | 2026-12-19 |
 
 ## Deathmatch Classic
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 40).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2102,15 +1984,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Double Action: Boogaloo
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 317360).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 7 | 2026-12-19 |
 
 ## Dystopia
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17580).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2118,15 +1996,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Empires
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17740).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 16 | 2026-12-19 |
 
 ## Euro Truck Simulator 2
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 227300).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2134,15 +2008,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Fistful of Frags
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 265630).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 97 | 2026-12-19 |
 
 ## Garry's Mod
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 4000).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2150,15 +2020,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Half-Life 2: Deathmatch
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 320).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 257 | 2026-12-19 |
 
 ## Half-Life Deathmatch: Source
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 360).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2166,15 +2032,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Half-Life: Deathmatch
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 70).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 1537 | 2026-12-19 |
 
 ## Half-Life: Opposing Force
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 50).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2182,15 +2044,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## HumanitZ
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 1766060).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 1 | 2026-12-19 |
 
 ## Insurgency: Sandstorm
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 581320).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2198,15 +2056,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Jabroni Brawl: Episode 3
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 869480).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 9 | 2026-12-19 |
 
 ## Just Cause 2: Multiplayer Mod
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 259080).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2214,15 +2068,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Killing Floor
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 1250).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 460 | 2026-12-19 |
 
 ## Killing Floor 2
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 232090).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2230,15 +2080,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Left 4 Dead 2
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 550).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 18114 | 2026-12-19 |
 
 ## Natural Selection 2
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 4920).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2246,15 +2092,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## No More Room in Hell
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 224260).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 349 | 2026-12-19 |
 
 ## NS2: Combat
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 310110).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2262,15 +2104,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Nuclear Dawn
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17710).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 7 | 2026-12-19 |
 
 ## Pirates, Vikings, and Knights II
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17570).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2278,15 +2116,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Post Scriptum
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 736220).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 36 | 2026-12-19 |
 
 ## Project Zomboid
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 108600).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2294,15 +2128,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Quake Live
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 282440).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 974 | 2026-12-19 |
 
 ## Ricochet
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 60).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2310,15 +2140,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Rust
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 252490).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 11455 | 2026-12-19 |
 
 ## Soulmask
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 2646460).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2326,15 +2152,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Survive the Nights
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 541300).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 86 | 2026-12-19 |
 
 ## Sven Co-op
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 225840).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2342,15 +2164,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Team Fortress 2
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 440).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 2068 | 2026-12-19 |
 
 ## Team Fortress 2 Classified
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 3545060).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2358,15 +2176,11 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Team Fortress Classic
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 20).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 160 | 2026-12-19 |
 
 ## The Front
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 2285150).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2374,23 +2188,17 @@ Listed by Steam's master server and checked through the Steam Web API (GetServer
 
 ## Unturned
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 304930).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 1677 | 2026-12-19 |
 
 ## Valheim
 
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 892970).
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | Official | ✅ Online | 18263 | 2026-12-19 |
 
 ## Zombie Panic! Source
-
-Listed by Steam's master server and checked through the Steam Web API (GetServerList, filtered by app ID 17500).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
