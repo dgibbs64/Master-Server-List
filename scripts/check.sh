@@ -124,6 +124,18 @@ count_chocolatedoom() {
 	reply_bytes | awk 'NR > 2 && $1 == 0 { c++ } END { print c + 0 }'
 }
 
+addresses_mta() {
+	reply_bytes | awk '{ b[NR] = $1 } END {
+		p = 17
+		while (p + 7 <= NR) {
+			len = b[p] * 256 + b[p + 1]
+			if (len < 8 || p + len - 1 > NR) exit
+			printf "%d.%d.%d.%d:%d\n", b[p + 5], b[p + 4], b[p + 3], b[p + 2], b[p + 6] * 256 + b[p + 7]
+			p += len
+		}
+	}'
+}
+
 addresses_tribes1() {
 	reply_bytes | awk '{ b[NR] = $1 } END {
 		for (i = 1; i + 7 <= NR; i++) {
@@ -219,6 +231,13 @@ probe_once() {
 			[[ "${count}" =~ ^[0-9]+$ ]] || count=""
 			save_addresses addresses_http
 			echo "online|${count}"
+		fi
+		;;
+	mta)
+		if curl -fsSL --max-time 25 -A "Master-Server-List checker" "${url}" -o "${reply}" 2>/dev/null &&
+			[[ "$(od -An -N4 -tu1 "${reply}" | tr -s ' ')" == " 0 0 0 2" ]]; then
+			save_addresses addresses_mta
+			echo "online|$(addresses_mta | wc -l)"
 		fi
 		;;
 	gamespy)

@@ -157,6 +157,16 @@ Status as of: 2026-12-19
 - [Brickadia](#brickadia)
 - [Halo: Custom Edition](#halo-custom-edition)
 - [Battlefield 2](#battlefield-2)
+- [Multi Theft Auto: San Andreas](#multi-theft-auto-san-andreas)
+- [Vice City Multiplayer (VC:MP)](#vice-city-multiplayer-vcmp)
+- [RAGE Multiplayer (GTA V)](#rage-multiplayer-gta-v)
+- [Tom Clancy's Rainbow Six 3: Raven Shield](#tom-clancys-rainbow-six-3-raven-shield)
+- [Neverwinter Nights: Enhanced Edition](#neverwinter-nights-enhanced-edition)
+- [Command & Conquer (CnCNet)](#command--conquer-cncnet)
+- [OpenRA](#openra)
+- [OpenTTD](#openttd)
+- [Freeciv](#freeciv)
+- [Unvanquished](#unvanquished)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -1849,6 +1859,66 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Gone | Notes |
 |---|---|---|---|
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
+
+## Multi Theft Auto: San Andreas
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.multitheftauto.com` | [Official](https://multitheftauto.com/) | ✅ Online | 3414 | 2026-12-19 |
+
+## Vice City Multiplayer (VC:MP)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.vc-mp.org` | [Official](https://vc-mp.org/) | ✅ Online | 66 | 2026-12-19 |
+
+## RAGE Multiplayer (GTA V)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `cdn.rage.mp` | [Official](https://rage.mp/) | ✅ Online | 46 | 2026-12-19 |
+
+## Tom Clancy's Rainbow Six 3: Raven Shield
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `openrvs.org` | [Community](https://openrvs.org/) | ✅ Online | 24 | 2026-12-19 |
+
+## Neverwinter Nights: Enhanced Edition
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.nwn.beamdog.net` | [Official](https://www.beamdog.com/) | ✅ Online | 336 | 2026-12-19 |
+
+## Command & Conquer (CnCNet)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.cncnet.org` | [Community](https://cncnet.org/) | ✅ Online | - | 2026-12-19 |
+
+## OpenRA
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.openra.net` | [Official](https://www.openra.net/) | ✅ Online | 358 | 2026-12-19 |
+
+## OpenTTD
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `servers.openttd.org` | [Official](https://www.openttd.org/) | ✅ Online | 349 | 2026-12-19 |
+
+## Freeciv
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `meta.freeciv.org` | [Official](https://www.freeciv.org/) | ✅ Online | 9 | 2026-12-19 |
+
+## Unvanquished
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.unvanquished.net:27950` | [Official](https://unvanquished.net/) | ✅ Online | 17 | 2026-12-19 |
 
 ## 7 Days to Die
 

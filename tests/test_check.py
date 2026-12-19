@@ -98,7 +98,8 @@ class SteamHandler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         query = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
         self.server.queries.append(query)
-        body = json.dumps(self.server.body(query) if callable(self.server.body) else self.server.body).encode()
+        payload = self.server.body(query) if callable(self.server.body) else self.server.body
+        body = payload if isinstance(payload, bytes) else json.dumps(payload).encode()
         self.send_response(self.server.status)
         self.send_header("Content-Type", "application/json")
         self.send_header("Content-Length", str(len(body)))
@@ -478,6 +479,21 @@ class CheckTests(unittest.TestCase):
             probe = {"type": "http", "url": api.url, "jq": "[scan(\"addserver\")] | length", "blocked": "IP\\.is\\.banned"}
             result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe, "status": "online", "servers": 56}])
             self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", expected))
+
+    def test_mta_list_is_decoded(self):
+        def server(ip, port, name):
+            data = bytes(reversed([int(part) for part in ip.split(".")])) + port.to_bytes(2, "big") + name
+            return (len(data) + 2).to_bytes(2, "big") + data
+        body = bytes([0, 0, 0, 2]) + bytes(12) + server("192.0.2.1", 22003, b"one") + server("192.0.2.2", 22004, b"second")
+        for reply, expected in ((body, ("online", 2)), (b"<html>busy</html>", ("no-response", None))):
+            api = SteamApi(body=reply)
+            self.addCleanup(api.close)
+            result, _, _, addresses = self.run_check([{"host": "127.0.0.1", "port": None, "probe": {"type": "mta", "url": api.url}}])
+            self.assertEqual((result[0]["status"], result[0].get("servers")), expected)
+        api = SteamApi(body=body)
+        self.addCleanup(api.close)
+        _, _, _, addresses = self.run_check([{"host": "127.0.0.1", "port": None, "probe": {"type": "mta", "url": api.url}}])
+        self.assertEqual(next(iter(addresses.values())), "192.0.2.1:22003\n192.0.2.2:22004\n")
 
     def test_http_url_list_counts_every_page(self):
         first = SteamApi(body="1.2.3.4:29900 5.6.7.8:29900")
