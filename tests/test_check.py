@@ -479,6 +479,22 @@ class CheckTests(unittest.TestCase):
             result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe, "status": "online", "servers": 56}])
             self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", expected))
 
+    def test_http_url_list_counts_every_page(self):
+        first = SteamApi(body="1.2.3.4:29900 5.6.7.8:29900")
+        second = SteamApi(body="9.9.9.9:29900")
+        self.addCleanup(first.close)
+        self.addCleanup(second.close)
+        probe = {"type": "http", "url": [first.url, second.url], "pattern": "[0-9.]+:[0-9]+"}
+        result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe}])
+        self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", 3))
+
+    def test_http_url_list_with_a_failed_page_is_no_response(self):
+        first = SteamApi(body="1.2.3.4:29900")
+        self.addCleanup(first.close)
+        probe = {"type": "http", "url": [first.url, "http://127.0.0.1:9/missing"], "pattern": "[0-9.]+:[0-9]+"}
+        result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe}])
+        self.assertEqual(result[0]["status"], "no-response")
+
     def test_http_token_failure_is_no_response(self):
         api = SteamApi(body={"error": "no token"})
         self.addCleanup(api.close)
