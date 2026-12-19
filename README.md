@@ -1295,8 +1295,6 @@ dpmaster.deathmask.net, dpmaster.tchr.no and dpm.dpmaster.org are the DarkPlaces
 
 ## Battlefield 2142
 
-PlayBF2 (https://playbf2.ru) also serves Battlefield 2142 over GameSpy.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.playbf2.ru:28910` | Community | ✅ Online | 5 | 2026-12-19 |
