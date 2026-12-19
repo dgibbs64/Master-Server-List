@@ -1909,11 +1909,11 @@ The free multiplayer expansion for Halo PC lists under the GameSpy name halom on
 
 ## Battlefield 2
 
-PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead.
+PlayBF2 (https://playbf2.ru) and GamePpy (https://gameppy.com) answer GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) runs its master through its own client, so its public conquest and coop server lists are checked instead.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `gameppy.com` | [Community](https://gameppy.com/) | ✅ Online | 28 | 2026-12-19 |
+| `battlefield2.master.gameppy.com:28910` | [Community](https://gameppy.com/) | ✅ Online | 119 | 2026-12-19 |
 | `www.bf2hub.com` | [Community](https://www.bf2hub.com/) | ✅ Online | 25 | 2026-12-19 |
 | `master.playbf2.ru:28910` | [Community](https://playbf2.ru/) | ✅ Online | 19 | 2026-12-19 |
 | `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |

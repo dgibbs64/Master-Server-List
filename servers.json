@@ -9037,7 +9037,10 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://www.bf2hub.com/servers",
+            "url": [
+              "https://www.bf2hub.com/servers/conquest/",
+              "https://www.bf2hub.com/servers/coop/"
+            ],
             "pattern": "[0-9]{1,3}(\\.[0-9]{1,3}){3}:[0-9]{1,5}",
             "label": "Web list"
           },
@@ -9049,18 +9052,19 @@
           "last_checked": "2026-12-19"
         },
         {
-          "host": "gameppy.com",
-          "port": null,
+          "host": "battlefield2.master.gameppy.com",
+          "port": 28910,
           "probe": {
-            "type": "http",
-            "url": "https://gameppy.com/list",
-            "pattern": "/list/detail\\?ip=[0-9.]+&(amp;)?port=[0-9]+",
-            "label": "Web list"
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "battlefield2",
+            "key": "hW6m9a",
+            "label": "GameSpy"
           },
           "official": false,
           "website": "https://gameppy.com/",
           "status": "online",
-          "servers": 28,
+          "servers": 119,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
         },
@@ -9092,7 +9096,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "PlayBF2 (https://playbf2.ru) answers GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) and GamePpy (https://gameppy.com) run their own masters through their own clients, so their public web lists are checked instead."
+      "notes": "PlayBF2 (https://playbf2.ru) and GamePpy (https://gameppy.com) answer GameSpy server-list queries. BF2Hub (https://www.bf2hub.com) runs its master through its own client, so its public conquest and coop server lists are checked instead."
     },
     {
       "name": "7 Days to Die",

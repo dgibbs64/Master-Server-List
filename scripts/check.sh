@@ -196,7 +196,16 @@ probe_once() {
 			fi
 			url="${url//\{token\}/${token}}"
 		fi
-		if curl -fsSL --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${url}" 2>/dev/null; then
+		read -ra pages <<<"${url}"
+		fetched=true
+		: >"${reply}"
+		for page in "${pages[@]}"; do
+			if ! curl -fsSL --max-time 25 -A "Master-Server-List checker" "${page}" >>"${reply}" 2>/dev/null; then
+				fetched=false
+				break
+			fi
+		done
+		if [[ "${fetched}" == true ]]; then
 			if [[ -n "${blocked}" ]] && grep -aqE "${blocked}" "${reply}"; then
 				echo "skip||blocked"
 				return 0
@@ -333,7 +342,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, .url, .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false
