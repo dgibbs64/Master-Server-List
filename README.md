@@ -172,6 +172,8 @@ Status as of: 2026-12-19
 - [Xash3D FWGS (Half-Life)](#xash3d-fwgs-half-life)
 - [Operation Flashpoint / Arma: Cold War Assault](#operation-flashpoint--arma-cold-war-assault)
 - [Codename Eagle](#codename-eagle)
+- [Aliens versus Predator 2](#aliens-versus-predator-2)
+- [Serious Sam 2](#serious-sam-2)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -915,6 +917,7 @@ Players set master.quakehub.net with seta net_master0, the only slot the client 
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [32](https://master.noccer.de/s/sofretail) | 2026-12-19 |
 | `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 32 | 2026-12-19 |
 | `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 32 | 2026-12-19 |
+| `sof1master.megalag.org:28900` | [Community](http://sof1.megalag.org/sofplus/) | ✅ Online | [31](http://sof1.megalag.org/server/) | 2026-12-20 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 30 | 2026-12-18 |
 
 ### Retired master servers
@@ -1275,6 +1278,7 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.playbf2.ru:28910` | [Community](https://playbf2.ru/) | ✅ Online | 5 | 2026-12-19 |
+| `battlefield2142.co` | [Community](https://battlefield2142.co/) | ✅ Online | [2](https://battlefield2142.co/servers/) | 2026-12-20 |
 | `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
@@ -1437,6 +1441,7 @@ SEC2 2.0.6 or later lists the FEAR Combat community's servers in game. fearservm
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
+| `master.zorgspy.com:28910` | [Community](https://www.goreultimatesoldier.com/) | ✅ Online | 2 | 2026-12-20 |
 | `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-19 |
 
 ### Retired master servers
@@ -1954,6 +1959,18 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `ceservers.net` | [Community](https://codenameeagle.net/) | ✅ Online | [2](https://ceservers.net/) | 2026-12-19 |
+
+## Aliens versus Predator 2
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `serverlist.avpunknown.com` | [Community](https://avpunknown.com/avp2master/index.html) | ✅ Online | [88](https://serverlist.avpunknown.com/) | 2026-12-20 |
+
+## Serious Sam 2
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `42amsterdam.net:28910` | [Community](https://42amsterdam.net/) | ✅ Online | 7 | 2026-12-20 |
 
 ## 7 Days to Die
 

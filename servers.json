@@ -4792,6 +4792,23 @@
           "servers": 30,
           "last_seen": "2026-12-18",
           "last_checked": "2026-12-18"
+        },
+        {
+          "host": "sof1master.megalag.org",
+          "port": 28900,
+          "probe": {
+            "type": "gamespy",
+            "port": 28900,
+            "gamename": "sofretail",
+            "key": "iVn3a3"
+          },
+          "official": false,
+          "website": "http://sof1.megalag.org/sofplus/",
+          "server_list": "http://sof1.megalag.org/server/",
+          "status": "online",
+          "servers": 31,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
         }
       ],
       "retired": [
@@ -7248,6 +7265,23 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "battlefield2142.co",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://battlefield2142.co/servers/",
+            "pattern": "IP:</b>",
+            "label": "Reclamation"
+          },
+          "official": false,
+          "website": "https://battlefield2142.co/",
+          "server_list": "https://battlefield2142.co/servers/",
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
         }
       ],
       "retired": [
@@ -7732,6 +7766,23 @@
           "servers": 0,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        },
+        {
+          "host": "master.zorgspy.com",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "gore",
+            "key": "Mbz942",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "website": "https://www.goreultimatesoldier.com/",
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
         }
       ],
       "retired": [
@@ -9601,6 +9652,49 @@
           "servers": 2,
           "last_seen": "2026-12-19",
           "last_checked": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Aliens versus Predator 2",
+      "masters": [
+        {
+          "host": "serverlist.avpunknown.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://serverlist.avpunknown.com/",
+            "pattern": "\\\\\"hostname\\\\\":"
+          },
+          "official": false,
+          "website": "https://avpunknown.com/avp2master/index.html",
+          "server_list": "https://serverlist.avpunknown.com/",
+          "status": "online",
+          "servers": 88,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Serious Sam 2",
+      "masters": [
+        {
+          "host": "42amsterdam.net",
+          "port": 28910,
+          "probe": {
+            "type": "enctypex",
+            "port": 28910,
+            "gamename": "serioussam2",
+            "key": "8dA9mN",
+            "label": "GameSpy"
+          },
+          "official": false,
+          "website": "https://42amsterdam.net/",
+          "status": "online",
+          "servers": 7,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
         }
       ]
     },
