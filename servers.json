@@ -9948,6 +9948,181 @@
       ]
     },
     {
+      "name": "Firestorm",
+      "masters": [
+        {
+          "host": "tacc.totemarts.games",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://tacc.totemarts.games/api/serverlist?game=firestorm",
+            "jq": "[.[] | select(.Game == \"Firestorm\")] | length",
+            "label": "Totem Arts"
+          },
+          "official": true,
+          "website": "https://totemarts.games/",
+          "status": "online",
+          "servers": 39,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Delta Force",
+      "masters": [
+        {
+          "host": "nw.novahq.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://nw.novahq.net/df",
+            "pattern": "/df/info/[0-9]+",
+            "label": "NovaHQ"
+          },
+          "official": false,
+          "website": "https://novahq.net/",
+          "server_list": "https://nw.novahq.net/df",
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Delta Force 2",
+      "masters": [
+        {
+          "host": "nw.novahq.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://nw.novahq.net/df2",
+            "pattern": "/df2/info/[0-9]+",
+            "label": "NovaHQ"
+          },
+          "official": false,
+          "website": "https://novahq.net/",
+          "server_list": "https://nw.novahq.net/df2",
+          "status": "online",
+          "servers": 14,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Delta Force: Land Warrior",
+      "masters": [
+        {
+          "host": "nw.novahq.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://nw.novahq.net/lw",
+            "pattern": "/lw/info/[0-9]+",
+            "label": "NovaHQ"
+          },
+          "official": false,
+          "website": "https://novahq.net/",
+          "server_list": "https://nw.novahq.net/lw",
+          "status": "online",
+          "servers": 12,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Delta Force: Task Force Dagger",
+      "masters": [
+        {
+          "host": "nw.novahq.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://nw.novahq.net/tfd",
+            "pattern": "/tfd/info/[0-9]+",
+            "label": "NovaHQ"
+          },
+          "official": false,
+          "website": "https://novahq.net/",
+          "server_list": "https://nw.novahq.net/tfd",
+          "status": "online",
+          "servers": 3,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Delta Force: Black Hawk Down",
+      "masters": [
+        {
+          "host": "nw.novahq.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://nw.novahq.net/bhd",
+            "pattern": "/bhd/info/[0-9]+",
+            "label": "NovaHQ"
+          },
+          "official": false,
+          "website": "https://novahq.net/",
+          "server_list": "https://nw.novahq.net/bhd",
+          "status": "online",
+          "servers": 40,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Comanche 4",
+      "masters": [
+        {
+          "host": "nw.novahq.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://nw.novahq.net/c4",
+            "pattern": "/c4/info/[0-9]+",
+            "label": "NovaHQ"
+          },
+          "official": false,
+          "website": "https://novahq.net/",
+          "server_list": "https://nw.novahq.net/c4",
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Unreal 2: XMP",
+      "masters": [
+        {
+          "host": "xmpcommunity.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://xmpcommunity.com/serverlist.do",
+            "pattern": "server\\?ip=[0-9.]+&port=[0-9]+",
+            "label": "XMP Community"
+          },
+          "official": false,
+          "website": "https://xmpcommunity.com/",
+          "server_list": "https://xmpcommunity.com/ms/",
+          "status": "online",
+          "servers": 4,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {
