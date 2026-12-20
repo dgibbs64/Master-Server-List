@@ -1,4 +1,5 @@
 import datetime
+import gzip
 import http.server
 import json
 import os
@@ -78,9 +79,10 @@ class Handler(socketserver.BaseRequestHandler):
 class SteamApi(http.server.ThreadingHTTPServer):
     daemon_threads = True
 
-    def __init__(self, status=200, body=None):
+    def __init__(self, status=200, body=None, encoding=None):
         self.status = status
         self.body = body
+        self.encoding = encoding
         self.queries = []
         super().__init__(("127.0.0.1", 0), SteamHandler)
         threading.Thread(target=self.serve_forever, daemon=True).start()
@@ -107,6 +109,8 @@ class SteamHandler(http.server.BaseHTTPRequestHandler):
         body = payload if isinstance(payload, bytes) else json.dumps(payload).encode()
         self.send_response(self.server.status)
         self.send_header("Content-Type", "application/json")
+        if self.server.encoding:
+            self.send_header("Content-Encoding", self.server.encoding)
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         self.wfile.write(body)
@@ -515,6 +519,26 @@ class CheckTests(unittest.TestCase):
         self.addCleanup(api.close)
         _, _, _, addresses = self.run_check([{"host": "127.0.0.1", "port": None, "probe": {"type": "mta", "url": api.url}}])
         self.assertEqual(next(iter(addresses.values())), "192.0.2.1:22003\n192.0.2.2:22004\n")
+
+    def test_gzip_encoded_http_reply_is_decoded(self):
+        api = SteamApi(body=gzip.compress(b'{"GET":[{"__rowId":"a"},{"__rowId":"b"}]}'), encoding="gzip")
+        self.addCleanup(api.close)
+        probe = {"type": "http", "url": [api.url], "pattern": '"__rowId"'}
+        result, _, _, _ = self.run_check([{"host": "127.0.0.1", "port": None, "probe": probe}])
+        self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", 2))
+
+    def test_jj2_list_is_counted(self):
+        class ListHandler(socketserver.BaseRequestHandler):
+            def handle(self):
+                self.request.sendall(b"192.0.2.1:10052 local public ctf 1.24   100 [2/16] One\r\n192.0.2.2:10060 mirror private battle 1.24   50 [0/8] Two\r\n")
+        server = socketserver.ThreadingTCPServer(("127.0.0.1", 0), ListHandler)
+        server.daemon_threads = True
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        result, _, _, addresses = self.run_check([{"host": "127.0.0.1", "port": server.server_address[1], "probe": {"type": "jj2", "port": server.server_address[1]}}])
+        self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", 2))
+        self.assertEqual(next(iter(addresses.values())), "192.0.2.1:10052\n192.0.2.2:10060\n")
 
     def test_http_url_list_counts_every_page(self):
         first = SteamApi(body="1.2.3.4:29900 5.6.7.8:29900")

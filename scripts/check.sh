@@ -89,6 +89,10 @@ addresses_cube2() {
 	awk '/^addserver/ { print $2 ":" $3 }' "${reply}"
 }
 
+addresses_jj2() {
+	awk '/^[0-9.]+:[0-9]+ / { print $1 }' "${reply}"
+}
+
 addresses_http() {
 	if jq -e . "${reply}" >/dev/null 2>&1; then
 		jq -r -f "${here}/addresses.jq" "${reply}"
@@ -190,6 +194,14 @@ probe_once() {
 			echo "no-response||connection-failed"
 		fi
 		;;
+	jj2)
+		# shellcheck disable=SC2016 # Positional arguments expand in the child shell.
+		timeout 8 bash -c 'exec 3<>"/dev/tcp/$1/$2" && cat <&3' _ "${host}" "${port}" >"${reply}" 2>/dev/null || true
+		if [[ -s "${reply}" ]]; then
+			save_addresses addresses_jj2
+			echo "online|$(grep -cE '^[0-9.]+:[0-9]+ ' "${reply}" || true)"
+		fi
+		;;
 	cube2)
 		{
 			printf 'list\n'
@@ -214,7 +226,7 @@ probe_once() {
 		fetched=true
 		: >"${reply}"
 		for page in "${pages[@]}"; do
-			if ! curl -fsSL --max-time 25 -A "Master-Server-List checker" "${method[@]}" "${page}" >>"${reply}" 2>/dev/null; then
+			if ! curl -fsSL --compressed --max-time 25 -A "Master-Server-List checker" "${method[@]}" "${page}" >>"${reply}" 2>/dev/null; then
 				fetched=false
 				break
 			fi
