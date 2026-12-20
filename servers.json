@@ -9699,6 +9699,235 @@
       ]
     },
     {
+      "name": "Call of Duty: World at War",
+      "masters": [
+        {
+          "host": "plutonium.pw",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://plutonium.pw/api/servers",
+            "jq": "[.[] | select(.game | startswith(\"t4\"))] | length",
+            "label": "Plutonium"
+          },
+          "official": false,
+          "website": "https://plutonium.pw/",
+          "status": "online",
+          "servers": 161,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty: Black Ops",
+      "masters": [
+        {
+          "host": "plutonium.pw",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://plutonium.pw/api/servers",
+            "jq": "[.[] | select(.game | startswith(\"t5\"))] | length",
+            "label": "Plutonium"
+          },
+          "official": false,
+          "website": "https://plutonium.pw/",
+          "status": "online",
+          "servers": 247,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty: Black Ops II",
+      "masters": [
+        {
+          "host": "plutonium.pw",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://plutonium.pw/api/servers",
+            "jq": "[.[] | select(.game | startswith(\"t6\"))] | length",
+            "label": "Plutonium"
+          },
+          "official": false,
+          "website": "https://plutonium.pw/",
+          "status": "online",
+          "servers": 785,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 3",
+      "masters": [
+        {
+          "host": "plutonium.pw",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://plutonium.pw/api/servers",
+            "jq": "[.[] | select(.game | startswith(\"iw5\"))] | length",
+            "label": "Plutonium"
+          },
+          "official": false,
+          "website": "https://plutonium.pw/",
+          "status": "online",
+          "servers": 113,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Ace of Spades (Build and Shoot)",
+      "masters": [
+        {
+          "host": "services.buildandshoot.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://services.buildandshoot.com/serverlist.json",
+            "jq": "length"
+          },
+          "official": false,
+          "website": "https://buildandshoot.com/",
+          "status": "online",
+          "servers": 41,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 2 (IW4x)",
+      "masters": [
+        {
+          "host": "master.iw4x.io",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://master.iw4x.io/v1/servers/iw4x?protocol=153",
+            "jq": ".servers | length"
+          },
+          "official": false,
+          "website": "https://iw4x.io/",
+          "server_list": "https://iw4x.io/servers",
+          "status": "online",
+          "servers": 202,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Halo Online (ElDewrito)",
+      "masters": [
+        {
+          "host": "ed.thebeerkeg.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "http://ed.thebeerkeg.net/server/list",
+            "jq": ".result.servers | length"
+          },
+          "official": false,
+          "website": "https://eldewrito.org/",
+          "status": "online",
+          "servers": 13,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Battlefield Heroes (RisingHub)",
+      "masters": [
+        {
+          "host": "risinghub.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://risinghub.net/games",
+            "pattern": "href=\"/games/[0-9]+\""
+          },
+          "official": false,
+          "website": "https://risinghub.net/",
+          "server_list": "https://risinghub.net/games",
+          "status": "online",
+          "servers": 17,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Command & Conquer: Renegade",
+      "masters": [
+        {
+          "host": "gsh.w3dhub.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "jq": "[.[] | select(.game == \"ren\")] | length",
+            "label": "W3D Hub"
+          },
+          "official": false,
+          "website": "https://w3dhub.com/",
+          "status": "online",
+          "servers": 27,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Red Alert: A Path Beyond",
+      "masters": [
+        {
+          "host": "gsh.w3dhub.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "jq": "[.[] | select(.game == \"apb\")] | length",
+            "label": "W3D Hub"
+          },
+          "official": false,
+          "website": "https://w3dhub.com/",
+          "status": "online",
+          "servers": 3,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Tiberian Sun: Reborn",
+      "masters": [
+        {
+          "host": "gsh.w3dhub.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "jq": "[.[] | select(.game == \"tsr\")] | length",
+            "label": "W3D Hub"
+          },
+          "official": false,
+          "website": "https://w3dhub.com/",
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {
