@@ -9699,6 +9699,110 @@
       ]
     },
     {
+      "name": "Call of Duty: World at War",
+      "masters": [
+        {
+          "host": "plutonium.pw",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://plutonium.pw/api/servers",
+            "jq": "[.[] | select(.game | startswith(\"t4\"))] | length",
+            "label": "Plutonium"
+          },
+          "official": false,
+          "website": "https://plutonium.pw/",
+          "status": "online",
+          "servers": 161,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty: Black Ops",
+      "masters": [
+        {
+          "host": "plutonium.pw",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://plutonium.pw/api/servers",
+            "jq": "[.[] | select(.game | startswith(\"t5\"))] | length",
+            "label": "Plutonium"
+          },
+          "official": false,
+          "website": "https://plutonium.pw/",
+          "status": "online",
+          "servers": 247,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty: Black Ops II",
+      "masters": [
+        {
+          "host": "plutonium.pw",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://plutonium.pw/api/servers",
+            "jq": "[.[] | select(.game | startswith(\"t6\"))] | length",
+            "label": "Plutonium"
+          },
+          "official": false,
+          "website": "https://plutonium.pw/",
+          "status": "online",
+          "servers": 785,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 3",
+      "masters": [
+        {
+          "host": "plutonium.pw",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://plutonium.pw/api/servers",
+            "jq": "[.[] | select(.game | startswith(\"iw5\"))] | length",
+            "label": "Plutonium"
+          },
+          "official": false,
+          "website": "https://plutonium.pw/",
+          "status": "online",
+          "servers": 113,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Ace of Spades (Build and Shoot)",
+      "masters": [
+        {
+          "host": "services.buildandshoot.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://services.buildandshoot.com/serverlist.json",
+            "jq": "length"
+          },
+          "official": false,
+          "website": "https://buildandshoot.com/",
+          "status": "online",
+          "servers": 41,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {

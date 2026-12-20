@@ -174,6 +174,11 @@ Status as of: 2026-12-19
 - [Codename Eagle](#codename-eagle)
 - [Aliens versus Predator 2](#aliens-versus-predator-2)
 - [Serious Sam 2](#serious-sam-2)
+- [Call of Duty: World at War](#call-of-duty-world-at-war)
+- [Call of Duty: Black Ops](#call-of-duty-black-ops)
+- [Call of Duty: Black Ops II](#call-of-duty-black-ops-ii)
+- [Call of Duty: Modern Warfare 3](#call-of-duty-modern-warfare-3)
+- [Ace of Spades (Build and Shoot)](#ace-of-spades-build-and-shoot)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -1971,6 +1976,36 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `42amsterdam.net:28910` | [Community](https://42amsterdam.net/) | ✅ Online | 7 | 2026-12-20 |
+
+## Call of Duty: World at War
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 161 | 2026-12-20 |
+
+## Call of Duty: Black Ops
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 247 | 2026-12-20 |
+
+## Call of Duty: Black Ops II
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 785 | 2026-12-20 |
+
+## Call of Duty: Modern Warfare 3
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 113 | 2026-12-20 |
+
+## Ace of Spades (Build and Shoot)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `services.buildandshoot.com` | [Community](https://buildandshoot.com/) | ✅ Online | 41 | 2026-12-20 |
 
 ## 7 Days to Die
 
