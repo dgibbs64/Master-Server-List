@@ -10750,6 +10750,27 @@
       ]
     },
     {
+      "name": "Beyond All Reason",
+      "masters": [
+        {
+          "host": "api.bar-rts.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://api.bar-rts.com/battles",
+            "jq": "length",
+            "label": "Battle list"
+          },
+          "official": true,
+          "website": "https://www.beyondallreason.info/",
+          "status": "online",
+          "servers": 134,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {
