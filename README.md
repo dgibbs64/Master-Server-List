@@ -221,6 +221,7 @@ Status as of: 2026-12-19
 - [Savage: The Battle for Newerth](#savage-the-battle-for-newerth)
 - [Don't Starve Together](#dont-starve-together)
 - [Jazz Jackrabbit 2](#jazz-jackrabbit-2)
+- [Beyond All Reason](#beyond-all-reason)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -2303,6 +2304,12 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | `list.digiex.net:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-20 |
 | `list.jazzjackrabbit.net:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-20 |
 | `list.jazz2online.com:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-20 |
+
+## Beyond All Reason
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.bar-rts.com` | [Official](https://www.beyondallreason.info/) | ✅ Online | 134 | 2026-12-20 |
 
 ## 7 Days to Die
 
