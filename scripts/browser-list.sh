@@ -7,7 +7,6 @@ out="${3:-browser}"
 work="$(mktemp -d)"
 trap 'rm -rf "${work}"' EXIT
 
-exclude="$(jq -Rn '[inputs | select(length > 0)]' "${BROWSER_EXCLUDE:-$(dirname "$0")/browser-exclude.txt}")"
 index="$(jq -Rn '[inputs | split("\t") | {key: .[0], value: .[1]}] | from_entries' "${dir}/index.tsv")"
 
 while IFS=$'\t' read -r game socket file; do
@@ -17,10 +16,9 @@ while IFS=$'\t' read -r game socket file; do
 		[[ -s "${info}" ]] && awk -F '\t' -v g="${game}" -v m="${socket}" 'NF { print g "\t" $1 "\t" $2 "\t" $3 "\t" $4 "\t" $5 "\t" m }' "${info}"
 		awk -v g="${game}" -v m="${socket}" 'NF { print g "\t" $1 "\t\t\t\t\t" m }' "${file}"
 	} >>"${work}/rows.tsv"
-done < <(jq -r --argjson index "${index}" --argjson exclude "${exclude}" '
+done < <(jq -r --argjson index "${index}" '
 	.games[] | .name as $g | .masters[]
 	| select(.status == "online")
-	| select(.host as $h | $exclude | index($h) | not)
 	| $index[[.host, .probe] | tojson] as $file
 	| select($file != null)
 	| [$g, (if .port then "\(.host):\(.port)" else .host end), $file] | @tsv
