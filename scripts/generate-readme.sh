@@ -25,7 +25,7 @@ Masters are checked daily. This README is a snapshot, updated when a status chan
 | ⚠️ No response | Check failed, including connection or query errors |
 | ❌ No DNS | Checking network could not resolve a usable address |
 
-**Official** means run by the developer, publisher or game's own project; **Community** means independently run. Retired masters are no longer checked and can be removed from configs. Retirement dates are sourced shutdown dates or the first failed check, as labelled.
+**Official** means run by the developer, publisher or game's own project; **Community** means independently run. Retired masters are no longer checked and can be removed from configs. Retirement dates are sourced shutdown dates or the first failed check, as labelled. A linked server count opens the master's own web page listing its servers.
 
 <details>
 <summary>Data and checker details</summary>
@@ -56,7 +56,7 @@ EOF
 			(if (.masters | length) > 0 then
 				"| Master server | Run by | Status | Servers | Last seen |",
 				"|---|---|---|---|---|",
-				(.masters | sort_by([(.status | status_rank), -(.servers // -1)])[] | "| `\(.host)\(if .port then ":\(.port)" else "" end)` | \((if .official == true then "Official" elif .official == false then "Community" else "-" end) as $by | if .website then "[\($by)](\(.website))" else $by end) | \(.status | status_label) | \(.servers // "-") | \(.last_seen // "Never") |"),
+				(.masters | sort_by([(.status | status_rank), -(.servers // -1)])[] | "| `\(.host)\(if .port then ":\(.port)" else "" end)` | \((if .official == true then "Official" elif .official == false then "Community" else "-" end) as $by | if .website then "[\($by)](\(.website))" else $by end) | \(.status | status_label) | \(if .server_list then "[\(.servers // "List")](\(.server_list))" else .servers // "-" end) | \(.last_seen // "Never") |"),
 				""
 			else empty end),
 			(if (.retired // [] | length) > 0 then
