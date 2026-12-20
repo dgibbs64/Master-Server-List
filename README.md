@@ -185,6 +185,7 @@ Status as of: 2026-12-19
 - [Command & Conquer: Renegade](#command--conquer-renegade)
 - [Red Alert: A Path Beyond](#red-alert-a-path-beyond)
 - [Tiberian Sun: Reborn](#tiberian-sun-reborn)
+- [Halo 2 (Project Cartographer)](#halo-2-project-cartographer)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -2048,6 +2049,12 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 2 | 2026-12-20 |
+
+## Halo 2 (Project Cartographer)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `cartographer.online` | [Community](https://www.halo2.online/) | ✅ Online | 225 | 2026-12-20 |
 
 ## 7 Days to Die
 

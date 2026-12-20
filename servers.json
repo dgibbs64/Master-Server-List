@@ -9928,6 +9928,26 @@
       ]
     },
     {
+      "name": "Halo 2 (Project Cartographer)",
+      "masters": [
+        {
+          "host": "cartographer.online",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://cartographer.online/live/server_list.php",
+            "jq": ".servers | length"
+          },
+          "official": false,
+          "website": "https://www.halo2.online/",
+          "status": "online",
+          "servers": 225,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {
