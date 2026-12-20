@@ -29,7 +29,7 @@ collect() {
 	fi
 	returned="$(jq '.response.servers // [] | length' "${reply}")"
 	jq -r '.response.servers[]?.addr // empty' "${reply}" >>"${found}"
-	jq -r '.response.servers[]? | select(.addr) | [.addr, ((.name // "") | gsub("[[:cntrl:]]"; " ") | gsub("^ +| +$"; "") | .[0:100]), (.max_players // "" | tostring), (.gameport // "" | tostring)] | join("\t")' "${reply}" >>"${found_details}"
+	jq -r '.response.servers[]? | select(.addr) | [.addr, ((.name // "") | gsub("[[:cntrl:]]"; " ") | gsub("^ +| +$"; "") | .[0:100]), (.max_players // "" | tostring), (.gameport // "" | tostring), ((.version // "") | tostring | gsub("[[:cntrl:]]"; "") | .[0:40])] | join("\t")' "${reply}" >>"${found_details}"
 	((returned >= split_at)) || return 0
 	if ((depth < ${#splits[@]})); then
 		collect "${filter}${splits[depth]}" $((depth + 1))

@@ -14,8 +14,8 @@ while IFS=$'\t' read -r game file; do
 	[[ -s "${file}" ]] || continue
 	info="${file%.txt}.info"
 	{
-		[[ -s "${info}" ]] && awk -F '\t' -v g="${game}" 'NF { print g "\t" $1 "\t" $2 "\t" $3 "\t" $4 }' "${info}"
-		awk -v g="${game}" 'NF { print g "\t" $1 "\t\t\t" }' "${file}"
+		[[ -s "${info}" ]] && awk -F '\t' -v g="${game}" 'NF { print g "\t" $1 "\t" $2 "\t" $3 "\t" $4 "\t" $5 }' "${info}"
+		awk -v g="${game}" 'NF { print g "\t" $1 "\t\t\t\t" }' "${file}"
 	} >>"${work}/rows.tsv"
 done < <(jq -r --argjson index "${index}" --argjson exclude "${exclude}" '
 	.games[] | .name as $g | .masters[]
@@ -36,6 +36,7 @@ awk -F '\t' -v d="${work}/games" '
 		if (name[k] == "" && $3 != "") name[k] = $3
 		if (max[k] == "" && $4 ~ /^[0-9]+$/) max[k] = $4
 		if (port[k] == "" && $5 ~ /^[0-9]+$/) port[k] = $5
+		if (ver[k] == "" && $6 != "") ver[k] = $6
 	}
 	END {
 		for (i = 1; i <= n; i++) {
@@ -43,7 +44,7 @@ awk -F '\t' -v d="${work}/games" '
 			if (!(game[k] in file)) { file[game[k]] = d "/" (++files) ".tsv"; print game[k] > (d "/" files ".name") }
 			a = addr[k]
 			if (port[k] != "") sub(/:[0-9]+$/, ":" port[k], a)
-			print a "\t" name[k] "\t" max[k] > file[game[k]]
+			print a "\t" name[k] "\t" max[k] "\t" ver[k] > file[game[k]]
 		}
 	}
 ' "${work}/rows.tsv"
@@ -53,7 +54,7 @@ for list in "${work}"/games/*.tsv; do
 	[[ -e "${list}" ]] || continue
 	name="$(cat "${list%.tsv}.name")"
 	jq -Rnc --arg name "${name}" --arg checked "${checked}" '
-		[inputs | split("\t") | [.[0], (if .[1] == "" then null else .[1] end), (if .[2] == "" then null else (.[2] | tonumber) end)]]
+		[inputs | split("\t") | [.[0], (if .[1] == "" then null else .[1] end), (if .[2] == "" then null else (.[2] | tonumber) end)] + (if (.[3] // "") == "" then [] else [.[3]] end)]
 		| unique_by(.[0])
 		| sort_by((.[1] == null), (.[1] // "" | ascii_downcase))
 		| {name: $name, slug: ($name | ascii_downcase | gsub("[^a-z0-9 -]"; "") | gsub(" "; "-")), checked: $checked, servers: .}
