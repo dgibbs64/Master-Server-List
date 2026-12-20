@@ -98,6 +98,30 @@ jobs:
         continue-on-error: true
         run: ./scripts/server-list.sh servers.json "$RUNNER_TEMP/addresses" servers-list.json
 
+      - name: Build server browser data
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: ./scripts/browser-list.sh servers.json "$RUNNER_TEMP/addresses" browser
+
+      - name: Upload server browser data to R2
+        if: github.event_name != 'push' && hashFiles('browser/index.json') != ''
+        continue-on-error: true
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_BUCKET: ismygameserver-data
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$R2_ENDPOINT" ]; then
+            echo "R2 secrets not set, skipping upload"
+            exit 0
+          fi
+          aws s3 sync browser/ "s3://$R2_BUCKET/servers/" --endpoint-url "$R2_ENDPOINT" --exclude index.json --delete --content-type application/json --cache-control "public, max-age=3600"
+          aws s3 cp browser/index.json "s3://$R2_BUCKET/servers/index.json" --endpoint-url "$R2_ENDPOINT" --content-type application/json --cache-control "public, max-age=3600"
+
       - name: Open or close master-down issues
         if: github.event_name != 'push'
         continue-on-error: true
