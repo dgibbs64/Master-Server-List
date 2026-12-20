@@ -186,6 +186,14 @@ Status as of: 2026-12-19
 - [Red Alert: A Path Beyond](#red-alert-a-path-beyond)
 - [Tiberian Sun: Reborn](#tiberian-sun-reborn)
 - [Halo 2 (Project Cartographer)](#halo-2-project-cartographer)
+- [Firestorm](#firestorm)
+- [Delta Force](#delta-force)
+- [Delta Force 2](#delta-force-2)
+- [Delta Force: Land Warrior](#delta-force-land-warrior)
+- [Delta Force: Task Force Dagger](#delta-force-task-force-dagger)
+- [Delta Force: Black Hawk Down](#delta-force-black-hawk-down)
+- [Comanche 4](#comanche-4)
+- [Unreal 2: XMP](#unreal-2-xmp)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -2055,6 +2063,54 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `cartographer.online` | [Community](https://www.halo2.online/) | ✅ Online | 225 | 2026-12-20 |
+
+## Firestorm
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `tacc.totemarts.games` | [Official](https://totemarts.games/) | ✅ Online | 39 | 2026-12-20 |
+
+## Delta Force
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [2](https://nw.novahq.net/df) | 2026-12-20 |
+
+## Delta Force 2
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [14](https://nw.novahq.net/df2) | 2026-12-20 |
+
+## Delta Force: Land Warrior
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [12](https://nw.novahq.net/lw) | 2026-12-20 |
+
+## Delta Force: Task Force Dagger
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [3](https://nw.novahq.net/tfd) | 2026-12-20 |
+
+## Delta Force: Black Hawk Down
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [40](https://nw.novahq.net/bhd) | 2026-12-20 |
+
+## Comanche 4
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [2](https://nw.novahq.net/c4) | 2026-12-20 |
+
+## Unreal 2: XMP
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `xmpcommunity.com` | [Community](https://xmpcommunity.com/) | ✅ Online | [4](https://xmpcommunity.com/ms/) | 2026-12-20 |
 
 ## 7 Days to Die
 
