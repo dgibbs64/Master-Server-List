@@ -10123,6 +10123,136 @@
       ]
     },
     {
+      "name": "Descent 3",
+      "masters": [
+        {
+          "host": "pxo.nottheeye.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://pxo.nottheeye.com/api/v2/games/active",
+            "jq": "[.[] | select(.game_tag == \"descent3\") | .servers[]] | length",
+            "label": "PXO"
+          },
+          "official": false,
+          "website": "https://pxo.nottheeye.com/",
+          "server_list": "https://pxo.nottheeye.com/games/active",
+          "status": "online",
+          "servers": 5,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "FreeSpace 2",
+      "masters": [
+        {
+          "host": "pxo.nottheeye.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://pxo.nottheeye.com/api/v2/games/active",
+            "jq": "[.[] | select(.game_tag == \"freespace2\" or .game_tag == \"fs2open\") | .servers[]] | length",
+            "label": "PXO"
+          },
+          "official": false,
+          "website": "https://pxo.nottheeye.com/",
+          "server_list": "https://pxo.nottheeye.com/games/active",
+          "status": "online",
+          "servers": 4,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "FreeSpace",
+      "masters": [
+        {
+          "host": "pxo.nottheeye.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://pxo.nottheeye.com/api/v2/games/active",
+            "jq": "[.[] | select(.game_tag == \"freespace\" or .game_tag == \"fsport\") | .servers[]] | length",
+            "label": "PXO"
+          },
+          "official": false,
+          "website": "https://pxo.nottheeye.com/",
+          "server_list": "https://pxo.nottheeye.com/games/active",
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Fate of the Galaxy",
+      "masters": [
+        {
+          "host": "pxo.nottheeye.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://pxo.nottheeye.com/api/v2/games/active",
+            "jq": "[.[] | select(.game_tag == \"fotg\") | .servers[]] | length",
+            "label": "PXO"
+          },
+          "official": false,
+          "website": "https://pxo.nottheeye.com/",
+          "server_list": "https://pxo.nottheeye.com/games/active",
+          "status": "online",
+          "servers": 5,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Need for Speed: World (Soapbox Race World)",
+      "masters": [
+        {
+          "host": "api.worldunited.gg",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://api.worldunited.gg/serverlist.json",
+            "jq": "[.[] | select(.category == \"SBRW\")] | length",
+            "label": "WorldUnited"
+          },
+          "official": false,
+          "website": "https://soapboxrace.world/",
+          "status": "online",
+          "servers": 6,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls III: Morrowind (TES3MP)",
+      "masters": [
+        {
+          "host": "master.tes3mp.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "http://master.tes3mp.com:8081/api/servers",
+            "pattern": "\"[0-9]{1,3}(\\.[0-9]{1,3}){3}:[0-9]+\":",
+            "label": "TES3MP"
+          },
+          "official": true,
+          "website": "https://tes3mp.com/",
+          "status": "online",
+          "servers": 111,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {

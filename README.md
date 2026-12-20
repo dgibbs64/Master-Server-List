@@ -194,6 +194,12 @@ Status as of: 2026-12-19
 - [Delta Force: Black Hawk Down](#delta-force-black-hawk-down)
 - [Comanche 4](#comanche-4)
 - [Unreal 2: XMP](#unreal-2-xmp)
+- [Descent 3](#descent-3)
+- [FreeSpace 2](#freespace-2)
+- [FreeSpace](#freespace)
+- [Fate of the Galaxy](#fate-of-the-galaxy)
+- [Need for Speed: World (Soapbox Race World)](#need-for-speed-world-soapbox-race-world)
+- [The Elder Scrolls III: Morrowind (TES3MP)](#the-elder-scrolls-iii-morrowind-tes3mp)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -2111,6 +2117,42 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `xmpcommunity.com` | [Community](https://xmpcommunity.com/) | ✅ Online | [4](https://xmpcommunity.com/ms/) | 2026-12-20 |
+
+## Descent 3
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [5](https://pxo.nottheeye.com/games/active) | 2026-12-20 |
+
+## FreeSpace 2
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [4](https://pxo.nottheeye.com/games/active) | 2026-12-20 |
+
+## FreeSpace
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [1](https://pxo.nottheeye.com/games/active) | 2026-12-20 |
+
+## Fate of the Galaxy
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [5](https://pxo.nottheeye.com/games/active) | 2026-12-20 |
+
+## Need for Speed: World (Soapbox Race World)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.worldunited.gg` | [Community](https://soapboxrace.world/) | ✅ Online | 6 | 2026-12-20 |
+
+## The Elder Scrolls III: Morrowind (TES3MP)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.tes3mp.com` | [Official](https://tes3mp.com/) | ✅ Online | 111 | 2026-12-20 |
 
 ## 7 Days to Die
 
