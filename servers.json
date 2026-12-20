@@ -10253,6 +10253,70 @@
       ]
     },
     {
+      "name": "BZFlag",
+      "masters": [
+        {
+          "host": "my.bzflag.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://my.bzflag.org/db/?action=LIST",
+            "pattern": "^[^ ]+:[0-9]+ BZFS[0-9]+",
+            "label": "List server"
+          },
+          "official": true,
+          "website": "https://www.bzflag.org/",
+          "status": "online",
+          "servers": 274,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Simutrans",
+      "masters": [
+        {
+          "host": "servers.simutrans.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://servers.simutrans.org/list?format=csv",
+            "pattern": ",1(,\\[[^]]*\\])?$",
+            "label": "List server"
+          },
+          "official": true,
+          "website": "https://www.simutrans.com/",
+          "server_list": "https://servers.simutrans.org/list",
+          "status": "online",
+          "servers": 3,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Crossfire",
+      "masters": [
+        {
+          "host": "crossfire.real-time.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "http://crossfire.real-time.com/metaserver2/meta_client.php",
+            "pattern": "START_SERVER_DATA",
+            "label": "Metaserver"
+          },
+          "official": true,
+          "website": "https://crossfire.real-time.com/",
+          "status": "online",
+          "servers": 4,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {

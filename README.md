@@ -200,6 +200,9 @@ Status as of: 2026-12-19
 - [Fate of the Galaxy](#fate-of-the-galaxy)
 - [Need for Speed: World (Soapbox Race World)](#need-for-speed-world-soapbox-race-world)
 - [The Elder Scrolls III: Morrowind (TES3MP)](#the-elder-scrolls-iii-morrowind-tes3mp)
+- [BZFlag](#bzflag)
+- [Simutrans](#simutrans)
+- [Crossfire](#crossfire)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -2153,6 +2156,24 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.tes3mp.com` | [Official](https://tes3mp.com/) | ✅ Online | 111 | 2026-12-20 |
+
+## BZFlag
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `my.bzflag.org` | [Official](https://www.bzflag.org/) | ✅ Online | 274 | 2026-12-20 |
+
+## Simutrans
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `servers.simutrans.org` | [Official](https://www.simutrans.com/) | ✅ Online | [3](https://servers.simutrans.org/list) | 2026-12-20 |
+
+## Crossfire
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `crossfire.real-time.com` | [Official](https://crossfire.real-time.com/) | ✅ Online | 4 | 2026-12-20 |
 
 ## 7 Days to Die
 
