@@ -179,6 +179,12 @@ Status as of: 2026-12-19
 - [Call of Duty: Black Ops II](#call-of-duty-black-ops-ii)
 - [Call of Duty: Modern Warfare 3](#call-of-duty-modern-warfare-3)
 - [Ace of Spades (Build and Shoot)](#ace-of-spades-build-and-shoot)
+- [Call of Duty: Modern Warfare 2 (IW4x)](#call-of-duty-modern-warfare-2-iw4x)
+- [Halo Online (ElDewrito)](#halo-online-eldewrito)
+- [Battlefield Heroes (RisingHub)](#battlefield-heroes-risinghub)
+- [Command & Conquer: Renegade](#command--conquer-renegade)
+- [Red Alert: A Path Beyond](#red-alert-a-path-beyond)
+- [Tiberian Sun: Reborn](#tiberian-sun-reborn)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -2006,6 +2012,42 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `services.buildandshoot.com` | [Community](https://buildandshoot.com/) | ✅ Online | 41 | 2026-12-20 |
+
+## Call of Duty: Modern Warfare 2 (IW4x)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.iw4x.io` | [Community](https://iw4x.io/) | ✅ Online | [202](https://iw4x.io/servers) | 2026-12-20 |
+
+## Halo Online (ElDewrito)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `ed.thebeerkeg.net` | [Community](https://eldewrito.org/) | ✅ Online | 13 | 2026-12-20 |
+
+## Battlefield Heroes (RisingHub)
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `risinghub.net` | [Community](https://risinghub.net/) | ✅ Online | [17](https://risinghub.net/games) | 2026-12-20 |
+
+## Command & Conquer: Renegade
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 27 | 2026-12-20 |
+
+## Red Alert: A Path Beyond
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 3 | 2026-12-20 |
+
+## Tiberian Sun: Reborn
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 2 | 2026-12-20 |
 
 ## 7 Days to Die
 
