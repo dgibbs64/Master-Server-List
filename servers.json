@@ -10423,6 +10423,333 @@
       ]
     },
     {
+      "name": "King Arthur's Gold",
+      "masters": [
+        {
+          "host": "api.kag2d.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://api.kag2d.com/v1/game/thd/kag/servers?filters=%5B%7B%22field%22%3A%22current%22%2C%22op%22%3A%22eq%22%2C%22value%22%3Atrue%7D%5D",
+            "jq": ".serverList | length",
+            "label": "Server list"
+          },
+          "official": true,
+          "website": "https://kag2d.com/",
+          "status": "online",
+          "servers": 40,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Broke Protocol",
+      "masters": [
+        {
+          "host": "brokeprotocol.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://brokeprotocol.com/servers.json",
+            "jq": "length",
+            "label": "Server list"
+          },
+          "official": true,
+          "website": "https://brokeprotocol.com/",
+          "status": "online",
+          "servers": 8,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Transfusion",
+      "masters": [
+        {
+          "host": "dpmaster.deathmask.net",
+          "port": 27950,
+          "probe": {
+            "type": "getservers",
+            "port": 27950,
+            "game": "Transfusion",
+            "protocol": 3,
+            "label": "Transfusion"
+          },
+          "official": false,
+          "website": "http://www.transfusion-game.com/",
+          "status": "online",
+          "servers": 0,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "MegaGlest",
+      "masters": [
+        {
+          "host": "master.megaglest.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "http://master.megaglest.org/showServersForGlest.php",
+            "pattern": "^v[0-9]",
+            "label": "Master server"
+          },
+          "official": true,
+          "website": "https://megaglest.org/",
+          "status": "online",
+          "servers": 2,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Robo Blast 2",
+      "masters": [
+        {
+          "host": "ds.ms.srb2.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://ds.ms.srb2.org/MS/0/servers",
+            "pattern": "^[0-9]{1,3}(\\.[0-9]{1,3}){3} [0-9]+",
+            "label": "Master server"
+          },
+          "official": true,
+          "website": "https://www.srb2.org/",
+          "status": "online",
+          "servers": 51,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        },
+        {
+          "host": "ms.weissblatt.cc",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://ms.weissblatt.cc/api/srb2http/servers",
+            "pattern": "^[0-9]{1,3}(\\.[0-9]{1,3}){3} [0-9]+",
+            "label": "Weissblatt"
+          },
+          "official": false,
+          "website": "https://www.srb2.org/",
+          "status": "online",
+          "servers": 52,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "SRB2Kart",
+      "masters": [
+        {
+          "host": "ms.kartkrew.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://ms.kartkrew.org/ms/api/games/SRB2Kart/7/servers?v=2",
+            "pattern": "^[0-9]{1,3}(\\.[0-9]{1,3}){3} [0-9]+",
+            "label": "Kart Krew"
+          },
+          "official": true,
+          "website": "https://www.kartkrew.org/",
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Robotnik's Ring Racers",
+      "masters": [
+        {
+          "host": "ms.kartkrew.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://ms.kartkrew.org/ms/api/games/RingRacers/4/servers?v=2",
+            "pattern": "^[0-9]{1,3}(\\.[0-9]{1,3}){3} [0-9]+",
+            "label": "Kart Krew"
+          },
+          "official": true,
+          "website": "https://www.kartkrew.org/",
+          "status": "online",
+          "servers": 4,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Mumble",
+      "masters": [
+        {
+          "host": "publist.mumble.info",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://publist.mumble.info/v1/list",
+            "pattern": "<server ",
+            "post": true,
+            "label": "Public list"
+          },
+          "official": true,
+          "website": "https://www.mumble.info/",
+          "status": "online",
+          "servers": 315,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "ARK: Survival Ascended",
+      "masters": [
+        {
+          "host": "cdn2.arkdedicated.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://cdn2.arkdedicated.com/servers/asa/officialserverlist.json",
+            "jq": "length",
+            "label": "Official servers"
+          },
+          "official": true,
+          "website": "https://survivetheark.com/",
+          "status": "online",
+          "servers": 3005,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Project Reality: BF2",
+      "masters": [
+        {
+          "host": "servers.realitymod.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://servers.realitymod.com/api/ServerInfo",
+            "jq": ".servers | length",
+            "label": "PRSPY"
+          },
+          "official": true,
+          "website": "https://www.realitymod.com/",
+          "server_list": "https://www.realitymod.com/prspy",
+          "status": "online",
+          "servers": 22,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Savage: The Battle for Newerth",
+      "masters": [
+        {
+          "host": "savagedrx.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://savagedrx.com/api/server/online",
+            "jq": "length",
+            "label": "Savage DRX"
+          },
+          "official": false,
+          "website": "https://savagedrx.com/",
+          "server_list": "https://savagedrx.com/servers",
+          "status": "online",
+          "servers": 8,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Don't Starve Together",
+      "masters": [
+        {
+          "host": "lobby-v2-cdn.klei.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": [
+              "https://lobby-v2-cdn.klei.com/us-east-1-Steam.json.gz",
+              "https://lobby-v2-cdn.klei.com/eu-central-1-Steam.json.gz",
+              "https://lobby-v2-cdn.klei.com/ap-southeast-1-Steam.json.gz",
+              "https://lobby-v2-cdn.klei.com/ap-east-1-Steam.json.gz"
+            ],
+            "pattern": "\"__rowId\"",
+            "label": "Klei lobby"
+          },
+          "official": true,
+          "website": "https://www.klei.com/games/dont-starve-together",
+          "status": "online",
+          "servers": 10675,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Jazz Jackrabbit 2",
+      "masters": [
+        {
+          "host": "list.digiex.net",
+          "port": 10057,
+          "probe": {
+            "type": "jj2",
+            "port": 10057,
+            "label": "List server"
+          },
+          "official": false,
+          "website": "https://jj2.plus/",
+          "status": "online",
+          "servers": 14,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        },
+        {
+          "host": "list.jazzjackrabbit.net",
+          "port": 10057,
+          "probe": {
+            "type": "jj2",
+            "port": 10057,
+            "label": "List server"
+          },
+          "official": false,
+          "website": "https://jj2.plus/",
+          "status": "online",
+          "servers": 14,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        },
+        {
+          "host": "list.jazz2online.com",
+          "port": 10057,
+          "probe": {
+            "type": "jj2",
+            "port": 10057,
+            "label": "List server"
+          },
+          "official": false,
+          "website": "https://jj2.plus/",
+          "status": "online",
+          "servers": 14,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {
@@ -10465,6 +10792,22 @@
     {
       "name": "American Truck Simulator",
       "masters": [
+        {
+          "host": "api.truckersmp.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://api.truckersmp.com/v2/servers",
+            "jq": "[.response[] | select(.game == \"ATS\" and .online)] | length",
+            "label": "TruckersMP"
+          },
+          "official": false,
+          "website": "https://truckersmp.com/",
+          "status": "online",
+          "servers": 3,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        },
         {
           "host": "api.steampowered.com",
           "port": null,
@@ -10925,6 +11268,22 @@
     {
       "name": "Euro Truck Simulator 2",
       "masters": [
+        {
+          "host": "api.truckersmp.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://api.truckersmp.com/v2/servers",
+            "jq": "[.response[] | select(.game == \"ETS2\" and .online)] | length",
+            "label": "TruckersMP"
+          },
+          "official": false,
+          "website": "https://truckersmp.com/",
+          "status": "online",
+          "servers": 7,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        },
         {
           "host": "api.steampowered.com",
           "port": null,

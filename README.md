@@ -208,6 +208,19 @@ Status as of: 2026-12-19
 - [Rigs of Rods](#rigs-of-rods)
 - [Space Station 13](#space-station-13)
 - [Terasology](#terasology)
+- [King Arthur's Gold](#king-arthurs-gold)
+- [Broke Protocol](#broke-protocol)
+- [Transfusion](#transfusion)
+- [MegaGlest](#megaglest)
+- [Sonic Robo Blast 2](#sonic-robo-blast-2)
+- [SRB2Kart](#srb2kart)
+- [Dr. Robotnik's Ring Racers](#dr-robotniks-ring-racers)
+- [Mumble](#mumble)
+- [ARK: Survival Ascended](#ark-survival-ascended)
+- [Project Reality: BF2](#project-reality-bf2)
+- [Savage: The Battle for Newerth](#savage-the-battle-for-newerth)
+- [Don't Starve Together](#dont-starve-together)
+- [Jazz Jackrabbit 2](#jazz-jackrabbit-2)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -2210,6 +2223,87 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 |---|---|---|---|---|
 | `meta.terasology.org` | [Official](https://terasology.org/) | ✅ Online | 1 | 2026-12-20 |
 
+## King Arthur's Gold
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.kag2d.com` | [Official](https://kag2d.com/) | ✅ Online | 40 | 2026-12-20 |
+
+## Broke Protocol
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `brokeprotocol.com` | [Official](https://brokeprotocol.com/) | ✅ Online | 8 | 2026-12-20 |
+
+## Transfusion
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `dpmaster.deathmask.net:27950` | [Community](http://www.transfusion-game.com/) | ✅ Online | 0 | 2026-12-20 |
+
+## MegaGlest
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `master.megaglest.org` | [Official](https://megaglest.org/) | ✅ Online | 2 | 2026-12-20 |
+
+## Sonic Robo Blast 2
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `ms.weissblatt.cc` | [Community](https://www.srb2.org/) | ✅ Online | 52 | 2026-12-20 |
+| `ds.ms.srb2.org` | [Official](https://www.srb2.org/) | ✅ Online | 51 | 2026-12-20 |
+
+## SRB2Kart
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `ms.kartkrew.org` | [Official](https://www.kartkrew.org/) | ✅ Online | 1 | 2026-12-20 |
+
+## Dr. Robotnik's Ring Racers
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `ms.kartkrew.org` | [Official](https://www.kartkrew.org/) | ✅ Online | 4 | 2026-12-20 |
+
+## Mumble
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `publist.mumble.info` | [Official](https://www.mumble.info/) | ✅ Online | 315 | 2026-12-20 |
+
+## ARK: Survival Ascended
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `cdn2.arkdedicated.com` | [Official](https://survivetheark.com/) | ✅ Online | 3005 | 2026-12-20 |
+
+## Project Reality: BF2
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `servers.realitymod.com` | [Official](https://www.realitymod.com/) | ✅ Online | [22](https://www.realitymod.com/prspy) | 2026-12-20 |
+
+## Savage: The Battle for Newerth
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `savagedrx.com` | [Community](https://savagedrx.com/) | ✅ Online | [8](https://savagedrx.com/servers) | 2026-12-20 |
+
+## Don't Starve Together
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `lobby-v2-cdn.klei.com` | [Official](https://www.klei.com/games/dont-starve-together) | ✅ Online | 10675 | 2026-12-20 |
+
+## Jazz Jackrabbit 2
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `list.digiex.net:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-20 |
+| `list.jazzjackrabbit.net:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-20 |
+| `list.jazz2online.com:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-20 |
+
 ## 7 Days to Die
 
 | Master server | Run by | Status | Servers | Last seen |
@@ -2227,6 +2321,7 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 846 | 2026-12-19 |
+| `api.truckersmp.com` | [Community](https://truckersmp.com/) | ✅ Online | 3 | 2026-12-20 |
 
 ## ARK: Survival Evolved
 
@@ -2365,6 +2460,7 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1692 | 2026-12-19 |
+| `api.truckersmp.com` | [Community](https://truckersmp.com/) | ✅ Online | 7 | 2026-12-20 |
 
 ## Fistful of Frags
 
