@@ -1869,7 +1869,7 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.multitheftauto.com` | [Official](https://multitheftauto.com/) | ✅ Online | 3414 | 2026-12-19 |
+| `master.multitheftauto.com` | [Official](https://multitheftauto.com/) | ✅ Online | [3414](https://community.multitheftauto.com/index.php?p=servers) | 2026-12-19 |
 
 ## Vice City Multiplayer (VC:MP)
 
@@ -1881,7 +1881,7 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `cdn.rage.mp` | [Official](https://rage.mp/) | ✅ Online | 46 | 2026-12-19 |
+| `cdn.rage.mp` | [Official](https://rage.mp/) | ✅ Online | [46](https://rage.mp/servers) | 2026-12-19 |
 
 ## Tom Clancy's Rainbow Six 3: Raven Shield
 
@@ -1893,7 +1893,7 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.nwn.beamdog.net` | [Official](https://www.beamdog.com/) | ✅ Online | 336 | 2026-12-19 |
+| `api.nwn.beamdog.net` | [Official](https://www.beamdog.com/) | ✅ Online | [336](https://nwn.beamdog.net/) | 2026-12-19 |
 
 ## Command & Conquer (CnCNet)
 
@@ -1905,31 +1905,31 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.openra.net` | [Official](https://www.openra.net/) | ✅ Online | 358 | 2026-12-19 |
+| `master.openra.net` | [Official](https://www.openra.net/) | ✅ Online | [358](https://www.openra.net/games/) | 2026-12-19 |
 
 ## OpenTTD
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `servers.openttd.org` | [Official](https://www.openttd.org/) | ✅ Online | 349 | 2026-12-19 |
+| `servers.openttd.org` | [Official](https://www.openttd.org/) | ✅ Online | [349](https://servers.openttd.org/) | 2026-12-19 |
 
 ## Freeciv
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `meta.freeciv.org` | [Official](https://www.freeciv.org/) | ✅ Online | 9 | 2026-12-19 |
+| `meta.freeciv.org` | [Official](https://www.freeciv.org/) | ✅ Online | [9](https://meta.freeciv.org/) | 2026-12-19 |
 
 ## Unvanquished
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.unvanquished.net:27950` | [Official](https://unvanquished.net/) | ✅ Online | 17 | 2026-12-19 |
+| `master.unvanquished.net:27950` | [Official](https://unvanquished.net/) | ✅ Online | [17](https://unvanquished.net/servers/) | 2026-12-19 |
 
 ## FiveM and RedM (Cfx.re)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `frontend.cfx-services.net` | [Official](https://fivem.net/) | ✅ Online | 31136 | 2026-12-19 |
+| `frontend.cfx-services.net` | [Official](https://fivem.net/) | ✅ Online | [31136](https://servers.fivem.net/) | 2026-12-19 |
 
 ## SuperTuxKart
 
@@ -1953,7 +1953,7 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ceservers.net` | [Community](https://codenameeagle.net/) | ✅ Online | 2 | 2026-12-19 |
+| `ceservers.net` | [Community](https://codenameeagle.net/) | ✅ Online | [2](https://ceservers.net/) | 2026-12-19 |
 
 ## 7 Days to Die
 
