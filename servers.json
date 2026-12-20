@@ -10317,6 +10317,112 @@
       ]
     },
     {
+      "name": "OpenRCT2",
+      "masters": [
+        {
+          "host": "servers.openrct2.io",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://servers.openrct2.io/",
+            "pattern": "<div class=\"description\"",
+            "label": "Master server"
+          },
+          "official": true,
+          "website": "https://openrct2.io/",
+          "server_list": "https://servers.openrct2.io/",
+          "status": "online",
+          "servers": 94,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "ClassiCube",
+      "masters": [
+        {
+          "host": "www.classicube.net",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://www.classicube.net/api/servers",
+            "jq": ".servers | length",
+            "label": "Server list"
+          },
+          "official": true,
+          "website": "https://www.classicube.net/",
+          "status": "online",
+          "servers": 80,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Rigs of Rods",
+      "masters": [
+        {
+          "host": "api.rigsofrods.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://api.rigsofrods.org/server-list?json=true",
+            "jq": "length",
+            "label": "Server list"
+          },
+          "official": true,
+          "website": "https://www.rigsofrods.org/",
+          "status": "online",
+          "servers": 16,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Space Station 13",
+      "masters": [
+        {
+          "host": "www.byond.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "https://www.byond.com/games/exadv1/spacestation13?format=text",
+            "pattern": "^world/[0-9]+",
+            "label": "BYOND hub"
+          },
+          "official": true,
+          "website": "https://www.spacestation13.com/",
+          "status": "online",
+          "servers": 87,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Terasology",
+      "masters": [
+        {
+          "host": "meta.terasology.org",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": "http://meta.terasology.org/servers/list",
+            "jq": "length",
+            "label": "Meta server"
+          },
+          "official": true,
+          "website": "https://terasology.org/",
+          "status": "online",
+          "servers": 1,
+          "last_seen": "2026-12-20",
+          "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
       "name": "7 Days to Die",
       "masters": [
         {

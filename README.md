@@ -203,6 +203,11 @@ Status as of: 2026-12-19
 - [BZFlag](#bzflag)
 - [Simutrans](#simutrans)
 - [Crossfire](#crossfire)
+- [OpenRCT2](#openrct2)
+- [ClassiCube](#classicube)
+- [Rigs of Rods](#rigs-of-rods)
+- [Space Station 13](#space-station-13)
+- [Terasology](#terasology)
 - [7 Days to Die](#7-days-to-die)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
@@ -2174,6 +2179,36 @@ Players install the WON2 patch, which sets these masters in woncomm.lst.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `crossfire.real-time.com` | [Official](https://crossfire.real-time.com/) | ✅ Online | 4 | 2026-12-20 |
+
+## OpenRCT2
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `servers.openrct2.io` | [Official](https://openrct2.io/) | ✅ Online | [94](https://servers.openrct2.io/) | 2026-12-20 |
+
+## ClassiCube
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `www.classicube.net` | [Official](https://www.classicube.net/) | ✅ Online | 80 | 2026-12-20 |
+
+## Rigs of Rods
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.rigsofrods.org` | [Official](https://www.rigsofrods.org/) | ✅ Online | 16 | 2026-12-20 |
+
+## Space Station 13
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `www.byond.com` | [Official](https://www.spacestation13.com/) | ✅ Online | 87 | 2026-12-20 |
+
+## Terasology
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `meta.terasology.org` | [Official](https://terasology.org/) | ✅ Online | 1 | 2026-12-20 |
 
 ## 7 Days to Die
 
