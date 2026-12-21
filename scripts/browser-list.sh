@@ -86,7 +86,12 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 	END {
 		for (i = 1; i <= n; i++) {
 			k = order[i]
-			if (port[k] != "") sub(/:[0-9]+$/, ":" port[k], addr[k])
+			if (port[k] != "") {
+				listed_port = addr[k]
+				sub(/^.*:/, "", listed_port)
+				if (listed_port + 0 > 0 && listed_port + 0 != port[k] + 0) qport[k] = listed_port + 0
+				sub(/:[0-9]+$/, ":" port[k], addr[k])
+			}
 			if (addr[k] ~ /:0+$/) { order[i] = ""; continue }
 			sk = game[k] SUBSEP addr[k]
 			if (!(sk in head)) { head[sk] = k; continue }
@@ -99,6 +104,7 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 			c = split(sock[k], parts, ",")
 			for (j = 1; j <= c; j++) sock[h] = addto(sock[h], parts[j])
 			if (!(k in silent)) delete silent[h]
+			if (!(h in qport) && (k in qport)) qport[h] = qport[k]
 			order[i] = ""
 		}
 		for (i = 1; i <= n; i++) {
@@ -108,7 +114,7 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 			sk = game[k] SUBSEP a
 			since = (sk in first && first[sk] != "") ? first[sk] : today
 			if (!(sk in listed)) { listed[sk] = 1; print game[k] "\t" a "\t" since "\t" today "\t" name[k] "\t" max[k] "\t" ver[k] "\t" sock[k] > next_state }
-			emit(game[k], a "\t" name[k] "\t" max[k] "\t" ml[k] "\t" ver[k] "\t" since "\t" today "\t" ((k in silent) ? 0 : ""))
+			emit(game[k], a "\t" name[k] "\t" max[k] "\t" ml[k] "\t" ver[k] "\t" since "\t" today "\t" ((k in silent) ? 0 : qport[k]))
 		}
 		for (pk in first) {
 			if ((pk in listed) || last[pk] < cutoff) continue
@@ -136,7 +142,7 @@ for list in "${work}"/games/*.tsv; do
 			gsub("</?colou?r[^>]*>|<#[0-9a-f]{3,8}>"; ""; "i")
 			| if $name | test("^(Call of Duty|Quake|Multi Theft Auto|SRB2|Sonic Robo Blast)") then gsub("\\^[0-9]"; "") else . end
 			| gsub("^ +| +$"; "");
-		[inputs | split("\t") | [.[0], ((.[1] | plain) as $plain | if $plain == "" then null else $plain end), (if .[2] == "" then null else (.[2] | tonumber) end), (.[3] | split(",") | map(tonumber)), (if (.[4] // "") == "" then null else .[4] end), .[5], .[6]] + (if .[7] == "0" then [0] else [] end)]
+		[inputs | split("\t") | [.[0], ((.[1] | plain) as $plain | if $plain == "" then null else $plain end), (if .[2] == "" then null else (.[2] | tonumber) end), (.[3] | split(",") | map(tonumber)), (if (.[4] // "") == "" then null else .[4] end), .[5], .[6]] + (if (.[7] // "") == "" then [] else [.[7] | tonumber] end)]
 		| unique_by(.[0])
 		| sort_by((.[1] == null), (.[1] // "" | ascii_downcase))
 		| {name: $name, slug: ($name | ascii_downcase | gsub("[^a-z0-9 -]"; "") | gsub(" "; "-")), checked: $checked, masters: ($masters | split("\n") | map(select(length > 0))), servers: .}
