@@ -1,4 +1,5 @@
 #define _POSIX_C_SOURCE 200809L
+#include <limits.h>
 #include <netdb.h>
 #include <stdint.h>
 #include <stdio.h>
@@ -103,6 +104,82 @@ static int expect(const char *word)
 	return ok ? 0 : 5;
 }
 
+static long read_compact(const unsigned char *f, long len, long *pos)
+{
+	long v, shift = 6;
+	int neg;
+	unsigned char b;
+
+	if (*pos >= len)
+		return LONG_MIN;
+	b = f[(*pos)++];
+	neg = b & 0x80;
+	v = b & 0x3f;
+	if (b & 0x40) {
+		do {
+			if (*pos >= len || shift > 27)
+				return LONG_MIN;
+			b = f[(*pos)++];
+			v |= (long)(b & 0x7f) << shift;
+			shift += 7;
+		} while (b & 0x80);
+	}
+	return neg ? -v : v;
+}
+
+static int read_name(const unsigned char *f, long len, long *pos, char *out, size_t size)
+{
+	long n = read_compact(f, len, pos), width = 1, i;
+	size_t o = 0;
+
+	if (n == LONG_MIN)
+		return 0;
+	if (n < 0) {
+		n = -n;
+		width = 2;
+	}
+	if (n > 4096 || *pos + n * width > len)
+		return 0;
+	for (i = 0; i < n; i++) {
+		unsigned int c = f[*pos + i * width];
+		if (width == 2)
+			c |= (unsigned int)f[*pos + i * width + 1] << 8;
+		if (c == 0)
+			break;
+		if (c == 0x1b) {
+			i += 3;
+			continue;
+		}
+		if (o + 4 >= size)
+			continue;
+		if (c < 0x20 || c == 0x7f)
+			out[o++] = ' ';
+		else if (c < 0x80 && width == 1)
+			out[o++] = (char)c;
+		else if (c < 0x800) {
+			out[o++] = (char)(0xc0 | c >> 6);
+			out[o++] = (char)(0x80 | (c & 0x3f));
+		} else {
+			out[o++] = (char)(0xe0 | c >> 12);
+			out[o++] = (char)(0x80 | (c >> 6 & 0x3f));
+			out[o++] = (char)(0x80 | (c & 0x3f));
+		}
+	}
+	out[o] = 0;
+	*pos += n * width;
+	return 1;
+}
+
+static void write_info(FILE *info, const unsigned char *f, long len)
+{
+	char name[512], skip[512];
+	long pos = 8;
+
+	if (!read_name(f, len, &pos, name, sizeof(name)) || !read_name(f, len, &pos, skip, sizeof(skip)) || !read_name(f, len, &pos, skip, sizeof(skip)) || pos + 2 > len)
+		return;
+	fprintf(info, "%u.%u.%u.%u:%u\t%s\t%u\t\t\n", f[0], f[1], f[2], f[3], (unsigned)(f[4] | f[5] << 8), name, f[pos + 1]);
+}
+
 static int connect_to(const char *host, const char *port)
 {
 	struct addrinfo hints = {0}, *res, *ai;
@@ -131,14 +208,14 @@ static int connect_to(const char *host, const char *port)
 int main(int argc, char **argv)
 {
 	unsigned char msg[128], *frame;
-	FILE *addresses = NULL;
+	FILE *addresses = NULL, *info = NULL;
 	uint32_t expected, count = 0;
 	size_t n = 0;
 	long len;
 	int rc = 0;
 
 	if (argc < 3) {
-		fprintf(stderr, "usage: %s host port [address-file]\n", argv[0]);
+		fprintf(stderr, "usage: %s host port [address-file [info-file]]\n", argv[0]);
 		return 2;
 	}
 	fd = connect_to(argv[1], argv[2]);
@@ -193,17 +270,23 @@ int main(int argc, char **argv)
 	}
 	if (argc > 3 && argv[3][0])
 		addresses = fopen(argv[3], "w");
+	if (argc > 4 && argv[4][0])
+		info = fopen(argv[4], "w");
 	while (count < expected) {
 		len = read_frame(&frame);
 		if (len < 8)
 			break;
 		if (addresses)
 			fprintf(addresses, "%u.%u.%u.%u:%u\n", frame[0], frame[1], frame[2], frame[3], (unsigned)(frame[4] | frame[5] << 8));
+		if (info)
+			write_info(info, frame, len);
 		free(frame);
 		count++;
 	}
 	if (addresses)
 		fclose(addresses);
+	if (info)
+		fclose(info);
 	close(fd);
 	if (count < expected)
 		return 5;

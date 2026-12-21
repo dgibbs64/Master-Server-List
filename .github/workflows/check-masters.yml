@@ -98,6 +98,14 @@ jobs:
         continue-on-error: true
         run: ./scripts/server-list.sh servers.json "$RUNNER_TEMP/addresses" servers-list.json
 
+      - name: Scan servers for names
+        if: github.event_name != 'push'
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          SCAN_BUDGET: "600"
+        run: python3 scripts/server-scan.py "$RUNNER_TEMP/addresses" servers.json
+
       - name: Build server browser data
         if: github.event_name != 'push'
         continue-on-error: true
