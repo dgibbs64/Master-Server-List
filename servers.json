@@ -10368,8 +10368,10 @@
           "probe": {
             "type": "http",
             "url": "https://servers.openrct2.io/",
-            "pattern": "<div class=\"description\"",
-            "label": "Master server"
+            "accept": "application/json",
+            "jq": ".servers | length",
+            "label": "Master server",
+            "details": ".servers[] | (.name | gsub(\"\\\\{[A-Z0-9_]+\\\\}\"; \"\")) as $n | [\"\\(.ip.v4[]):\\(.port)\", $n, .maxPlayers, null, .version]"
           },
           "official": true,
           "website": "https://openrct2.io/",

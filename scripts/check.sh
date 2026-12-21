@@ -302,7 +302,7 @@ fetch_pages() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" next="${19:-}" token replied version try saved
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" next="${19:-}" accept="${20:-}" token replied version try saved
 	local -a versions unanswered
 	if [[ "${relay}" == true ]]; then
 		if ! curl -fsS --max-time 25 -A "${user_agent}" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
@@ -355,6 +355,7 @@ probe_once() {
 		read -ra pages <<<"${url}"
 		method=()
 		[[ "${post}" == true ]] && method=(--data "")
+		[[ -n "${accept}" ]] && method+=(-H "Accept: ${accept}")
 		fetched=true
 		: >"${reply}"
 		for page in "${pages[@]}"; do
@@ -363,7 +364,7 @@ probe_once() {
 				fetched=false
 				break
 			fi
-			saved="${work}/$(printf '%s' "${post}|${page}" | sha1sum | cut -c1-16).body"
+			saved="${work}/$(printf '%s' "${post}|${accept}|${page}" | sha1sum | cut -c1-16).body"
 			if [[ ! -e "${saved}" ]]; then
 				if ! curl -fsSL --compressed --max-time 25 -A "${user_agent}" "${method[@]}" "${page}" >"${saved}.part" 2>/dev/null; then
 					rm -f "${saved}.part"
@@ -541,7 +542,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post, .details, .next) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post, .details, .next, .accept) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false
