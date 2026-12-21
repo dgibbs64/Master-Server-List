@@ -299,7 +299,7 @@ Status as of: 2026-12-20
 
 ## Battlefield 1942
 
-Needs the multiplayer patch from bf1942.org, which points the game at this master.
+Needs the multiplayer patch from bf1942.org.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -456,8 +456,6 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 
 ## Duke Nukem Forever (2001)
 
-The leaked 2001 build, which still has a small multiplayer community.
-
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [4](https://master.333networks.com/s/dnf) | 2026-12-20 |
@@ -495,7 +493,7 @@ The leaked 2001 build, which still has a small multiplayer community.
 
 ## Halo: Combat Evolved
 
-Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master. The Chimera client mod uses the same hosts by default.
+Needs Bungie's patch 1.0.10.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -700,7 +698,7 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 
 ## Nerf Arena Blast
 
-The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com.
+Needs the NerfArena.net Community Pack (http://www.nerfarena.net/).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -825,7 +823,7 @@ The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to li
 
 ## Quake 4
 
-Players set master.quakehub.net with seta net_master0, the only slot the client reads for its server list; server operators use net_master1 to net_master4.
+Players set net_master0 to master.quakehub.net. Server owners set it in net_master1 to net_master4.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -999,7 +997,7 @@ Players set master.quakehub.net with seta net_master0, the only slot the client 
 
 ## Star Trek: Elite Force II
 
-The game needs the community master server patch (or a hosts file entry for ef2master.activision.com) to use these masters.
+Needs the community master server patch, or a hosts file entry for ef2master.activision.com.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1068,7 +1066,7 @@ The game needs the community master server patch (or a hosts file entry for ef2m
 
 ## Tribes 2
 
-TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it automatically once TribesNext is installed.
+Needs TribesNext.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1448,7 +1446,7 @@ TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it
 
 ## F.E.A.R.
 
-SEC2 2.0.6 or later lists the FEAR Combat community's servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs.
+Players need SEC2 2.0.6 or later to see the FEAR Combat community's servers in game.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1500,7 +1498,7 @@ SEC2 2.0.6 or later lists the FEAR Combat community's servers in game. fearservm
 
 ## IGI 2: Covert Strike
 
-The HcSpy network (https://igi2multiplayer.pages.dev) lists its servers through its HcLauncheR.
+Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1645,7 +1643,7 @@ The HcSpy network (https://igi2multiplayer.pages.dev) lists its servers through 
 
 ## Star Wars: Republic Commando
 
-OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc.
+Players and server owners need the OpnHeat patcher: https://opnheat.net/games/swrc.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1660,7 +1658,7 @@ OpnHeat requires its patcher on both clients and servers: https://opnheat.net/ga
 
 ## THUG Pro
 
-A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro.
+Needs the OpnHeat patcher or its hosts file entries: https://opnheat.net/games/thugpro.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1675,7 +1673,7 @@ A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher
 
 ## Tony Hawk's American Wasteland
 
-The OpnHeat entry is for the reTHAWed community mod. Setup needs the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed.
+Needs the reTHAWed mod, plus the OpnHeat patcher or its hosts file entries: https://opnheat.net/games/rethawed.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1714,7 +1712,7 @@ The OpnHeat entry is for the reTHAWed community mod. Setup needs the OpnHeat pat
 
 ## Unreal Tournament 3
 
-UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. The two services are separate networks.
+UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. OpnHeat requires its own patcher: https://opnheat.net/games/ut3.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1742,7 +1740,7 @@ UT3.sk requires its client patch and a new account; server owners need its patch
 
 ## SWAT 4
 
-Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com.
+Needs the swat4stats Engine.dll patch.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1757,7 +1755,7 @@ Needs the swat4stats Engine.dll patch, which points the game at master.swat4stat
 
 ## Crysis
 
-CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.
+Needs the CryMP client.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1772,7 +1770,7 @@ CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.
 
 ## Crysis Wars
 
-Get the game working with the installer from crysiswarsmp.com.
+Needs the installer from crysiswarsmp.com.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1787,7 +1785,7 @@ Get the game working with the installer from crysiswarsmp.com.
 
 ## Vietcong
 
-Players point master.gamespy.com at one of the two community masters in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73.
+Players point master.gamespy.com at one of the community masters in the Windows hosts file: 46.28.109.117 (https://www.vietcong1.de/en/alternative-server-list/) or 51.68.46.73 (vietcong.tk).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1822,7 +1820,7 @@ Players point master.gamespy.com at one of the two community masters in the Wind
 
 ## Starsiege: Tribes
 
-Point the game at the community masters by pasting $Server::MasterAddressN0 into the console, as tribesmasterserver.com explains. Dynamix's own masters are gone.
+Point the game at the community masters by pasting $Server::MasterAddressN0 into the console, as tribesmasterserver.com explains.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1844,7 +1842,7 @@ Point the game at the community masters by pasting $Server::MasterAddressN0 into
 
 ## Unreal Tournament 4 (pre-alpha)
 
-UT4MasterServer (https://github.com/timiimit/UT4MasterServer) needs an account at https://ut4.timiimit.com. The daily check here cannot reach it, so check that site for its live status.
+Needs an account at https://ut4.timiimit.com.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1852,7 +1850,7 @@ UT4MasterServer (https://github.com/timiimit/UT4MasterServer) needs an account a
 
 ## Half-Life (WON)
 
-Players install the WON2 patch, which sets these masters in woncomm.lst.
+Players install the WON2 patch.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
