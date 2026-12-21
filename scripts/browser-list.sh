@@ -123,7 +123,7 @@ for list in "${work}"/games/*.tsv; do
 done
 
 jq -sc --arg checked "${checked}" '
-	{checked: $checked, games: (map({name, slug, servers: (.servers | length), named: ([.servers[] | select(.[1] != null)] | length), missing: ([.servers[] | select(.[6] != $checked)] | length)}) | sort_by(.name | ascii_downcase))}
+	{checked: $checked, games: (map({name, slug, servers: (.servers | length), named: ([.servers[] | select(.[1] != null)] | length), masters: (.masters | length), missing: ([.servers[] | select(.[6] != $checked)] | length)}) | sort_by(.name | ascii_downcase))}
 ' "${out}.tmp"/*.json >"${work}/index.json" 2>/dev/null || jq -nc --arg checked "${checked}" '{checked: $checked, games: []}' >"${work}/index.json"
 mv "${work}/index.json" "${out}.tmp/index.json"
 rm -rf "${out}"
