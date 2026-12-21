@@ -223,6 +223,7 @@ Status as of: 2026-12-20
 - [Jazz Jackrabbit 2](#jazz-jackrabbit-2)
 - [Beyond All Reason](#beyond-all-reason)
 - [7 Days to Die](#7-days-to-die)
+- [Abiotic Factor](#abiotic-factor)
 - [Action: Source](#action-source)
 - [American Truck Simulator](#american-truck-simulator)
 - [ARK: Survival Evolved](#ark-survival-evolved)
@@ -250,21 +251,28 @@ Status as of: 2026-12-20
 - [Euro Truck Simulator 2](#euro-truck-simulator-2)
 - [Fistful of Frags](#fistful-of-frags)
 - [Garry's Mod](#garrys-mod)
+- [Ground Branch](#ground-branch)
 - [Half-Life 2: Deathmatch](#half-life-2-deathmatch)
 - [Half-Life Deathmatch: Source](#half-life-deathmatch-source)
 - [Half-Life: Deathmatch](#half-life-deathmatch)
 - [Half-Life: Opposing Force](#half-life-opposing-force)
+- [Hell Let Loose](#hell-let-loose)
 - [HumanitZ](#humanitz)
+- [Icarus](#icarus)
 - [Insurgency: Sandstorm](#insurgency-sandstorm)
 - [Jabroni Brawl: Episode 3](#jabroni-brawl-episode-3)
 - [Just Cause 2: Multiplayer Mod](#just-cause-2-multiplayer-mod)
 - [Killing Floor](#killing-floor)
 - [Killing Floor 2](#killing-floor-2)
 - [Left 4 Dead 2](#left-4-dead-2)
+- [Mordhau](#mordhau)
+- [Myth of Empires](#myth-of-empires)
 - [Natural Selection 2](#natural-selection-2)
 - [No More Room in Hell](#no-more-room-in-hell)
 - [NS2: Combat](#ns2-combat)
 - [Nuclear Dawn](#nuclear-dawn)
+- [Operation: Harsh Doorstop](#operation-harsh-doorstop)
+- [Palworld](#palworld)
 - [Pirates, Vikings, and Knights II](#pirates-vikings-and-knights-ii)
 - [Post Scriptum](#post-scriptum)
 - [Project Zomboid](#project-zomboid)
@@ -2316,6 +2324,12 @@ Players install the WON2 patch.
 |---|---|---|---|---|
 | `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 14968 | 2026-12-20 |
 
+## Abiotic Factor
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | Unchecked | - | Never |
+
 ## Action: Source
 
 | Master server | Run by | Status | Servers | Last seen |
@@ -2480,6 +2494,12 @@ Players install the WON2 patch.
 |---|---|---|---|---|
 | `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 5620 | 2026-12-20 |
 
+## Ground Branch
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | Unchecked | - | Never |
+
 ## Half-Life 2: Deathmatch
 
 | Master server | Run by | Status | Servers | Last seen |
@@ -2504,11 +2524,23 @@ Players install the WON2 patch.
 |---|---|---|---|---|
 | `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 52 | 2026-12-20 |
 
+## Hell Let Loose
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | Unchecked | - | Never |
+
 ## HumanitZ
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1 | 2026-12-20 |
+
+## Icarus
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | Unchecked | - | Never |
 
 ## Insurgency: Sandstorm
 
@@ -2546,6 +2578,18 @@ Players install the WON2 patch.
 |---|---|---|---|---|
 | `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 17857 | 2026-12-20 |
 
+## Mordhau
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | Unchecked | - | Never |
+
+## Myth of Empires
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | Unchecked | - | Never |
+
 ## Natural Selection 2
 
 | Master server | Run by | Status | Servers | Last seen |
@@ -2569,6 +2613,18 @@ Players install the WON2 patch.
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 7 | 2026-12-20 |
+
+## Operation: Harsh Doorstop
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | Unchecked | - | Never |
+
+## Palworld
+
+| Master server | Run by | Status | Servers | Last seen |
+|---|---|---|---|---|
+| `api.palworldgame.com` | [Official](https://www.pocketpair.jp/palworld) | Unchecked | - | Never |
 
 ## Pirates, Vikings, and Knights II
 
