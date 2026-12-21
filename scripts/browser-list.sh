@@ -30,6 +30,7 @@ while IFS=$'\t' read -r game socket file; do
 	info="${file%.txt}.info"
 	{
 		[[ -s "${info}" ]] && awk -F '\t' -v g="${game}" -v m="${socket}" 'NF { print g "\t" $1 "\t" $2 "\t" $3 "\t" $4 "\t" $5 "\t" m }' "${info}"
+		[[ -s "${file%.txt}.silent" ]] && awk -v g="${game}" -v m="${socket}" 'NF { print g "\t" $1 "\t\t\t\t\t" m "\t0" }' "${file%.txt}.silent"
 		awk -v g="${game}" -v m="${socket}" 'NF { print g "\t" $1 "\t\t\t\t\t" m }' "${file}"
 	} >>"${work}/rows.tsv"
 done < <(jq -r --argjson index "${index}" '
@@ -78,6 +79,7 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 		if (max[k] == "" && $4 ~ /^[0-9]+$/) max[k] = $4
 		if (port[k] == "" && $5 ~ /^[0-9]+$/) port[k] = $5
 		if (ver[k] == "" && $6 != "") ver[k] = $6
+		if ($8 == "0") silent[k] = 1
 		ml[k] = addto(ml[k], midx($1, $7))
 		sock[k] = addto(sock[k], $7)
 	}
@@ -89,7 +91,7 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 			sk = game[k] SUBSEP a
 			since = (sk in first && first[sk] != "") ? first[sk] : today
 			if (!(sk in listed)) { listed[sk] = 1; print game[k] "\t" a "\t" since "\t" today "\t" name[k] "\t" max[k] "\t" ver[k] "\t" sock[k] > next_state }
-			emit(game[k], a "\t" name[k] "\t" max[k] "\t" ml[k] "\t" ver[k] "\t" since "\t" today)
+			emit(game[k], a "\t" name[k] "\t" max[k] "\t" ml[k] "\t" ver[k] "\t" since "\t" today "\t" ((k in silent) ? 0 : ""))
 		}
 		for (pk in first) {
 			if ((pk in listed) || last[pk] < cutoff) continue
@@ -113,7 +115,7 @@ for list in "${work}"/games/*.tsv; do
 	[[ -e "${list}" ]] || continue
 	name="$(cat "${list%.tsv}.name")"
 	jq -Rnc --arg name "${name}" --arg checked "${checked}" --rawfile masters "${list%.tsv}.masters" '
-		[inputs | split("\t") | [.[0], (if .[1] == "" then null else .[1] end), (if .[2] == "" then null else (.[2] | tonumber) end), (.[3] | split(",") | map(tonumber)), (if (.[4] // "") == "" then null else .[4] end), .[5], .[6]]]
+		[inputs | split("\t") | [.[0], (if .[1] == "" then null else .[1] end), (if .[2] == "" then null else (.[2] | tonumber) end), (.[3] | split(",") | map(tonumber)), (if (.[4] // "") == "" then null else .[4] end), .[5], .[6]] + (if .[7] == "0" then [0] else [] end)]
 		| unique_by(.[0])
 		| sort_by((.[1] == null), (.[1] // "" | ascii_downcase))
 		| {name: $name, slug: ($name | ascii_downcase | gsub("[^a-z0-9 -]"; "") | gsub(" "; "-")), checked: $checked, masters: ($masters | split("\n") | map(select(length > 0))), servers: .}
@@ -123,7 +125,7 @@ for list in "${work}"/games/*.tsv; do
 done
 
 jq -sc --arg checked "${checked}" '
-	{checked: $checked, games: (map({name, slug, servers: (.servers | length), named: ([.servers[] | select(.[1] != null)] | length), masters: (.masters | length), missing: ([.servers[] | select(.[6] != $checked)] | length)}) | sort_by(.name | ascii_downcase))}
+	{checked: $checked, games: (map({name, slug, servers: (.servers | length), named: ([.servers[] | select(.[1] != null)] | length), masters: (.masters | length), missing: ([.servers[] | select(.[6] != $checked)] | length), silent: ([.servers[] | select(.[7] == 0)] | length)}) | sort_by(.name | ascii_downcase))}
 ' "${out}.tmp"/*.json >"${work}/index.json" 2>/dev/null || jq -nc --arg checked "${checked}" '{checked: $checked, games: []}' >"${work}/index.json"
 mv "${work}/index.json" "${out}.tmp/index.json"
 rm -rf "${out}"

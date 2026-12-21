@@ -9902,10 +9902,10 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2?statusLevel=2",
             "jq": "[.[] | select(.game == \"ren\")] | length",
             "label": "W3D Hub",
-            "details": ".[] | select(.game == \"ren\") | [\"\\(.address):\\(.port)\", null, null]"
+            "details": ".[] | select(.game == \"ren\") | [\"\\(.address):\\(.port)\", .status.name, .status.maxplayers]"
           },
           "official": false,
           "website": "https://w3dhub.com/",
@@ -9924,10 +9924,10 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2?statusLevel=2",
             "jq": "[.[] | select(.game == \"apb\")] | length",
             "label": "W3D Hub",
-            "details": ".[] | select(.game == \"apb\") | [\"\\(.address):\\(.port)\", null, null]"
+            "details": ".[] | select(.game == \"apb\") | [\"\\(.address):\\(.port)\", .status.name, .status.maxplayers]"
           },
           "official": false,
           "website": "https://w3dhub.com/",
@@ -9946,10 +9946,10 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2?statusLevel=2",
             "jq": "[.[] | select(.game == \"tsr\")] | length",
             "label": "W3D Hub",
-            "details": ".[] | select(.game == \"tsr\") | [\"\\(.address):\\(.port)\", null, null]"
+            "details": ".[] | select(.game == \"tsr\") | [\"\\(.address):\\(.port)\", .status.name, .status.maxplayers]"
           },
           "official": false,
           "website": "https://w3dhub.com/",
