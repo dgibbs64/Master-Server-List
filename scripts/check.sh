@@ -273,8 +273,8 @@ addresses_tribes1() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" token replied version
-	local -a versions
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" token replied version try
+	local -a versions unanswered
 	if [[ "${relay}" == true ]]; then
 		if ! curl -fsS --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
 			! jq -e '(.status | IN("online", "no-response")) and (.servers | type == "array")' "${reply}" >/dev/null 2>&1; then
@@ -396,14 +396,23 @@ probe_once() {
 		replied=false
 		: >"${collected}"
 		read -ra versions <<<"${protocol}"
-		for version in "${versions[@]}"; do
-			udp_query "${host}" "${port}" "\xff\xff\xff\xffgetservers ${game:+${game} }${version} full empty" || continue
-			replied=true
-			addresses_getservers >>"${collected}"
+		for try in 1 2 3; do
+			unanswered=()
+			for version in "${versions[@]}"; do
+				if udp_query "${host}" "${port}" "\xff\xff\xff\xffgetservers ${game:+${game} }${version} full empty"; then
+					replied=true
+					addresses_getservers >>"${collected}"
+				else
+					unanswered+=("${version}")
+				fi
+			done
+			versions=("${unanswered[@]}")
+			if [[ "${replied}" == false ]] || ((${#versions[@]} == 0 || try == 3)); then break; fi
+			sleep "${min_interval}"
 		done
 		if [[ "${replied}" == true ]]; then
 			save_addresses cat "${collected}"
-			echo "online|$(sort -u "${collected}" | grep -c . || true)"
+			echo "online|$(sort -u "${collected}" | grep -c . || true)$( ((${#versions[@]})) && echo "|partial-count")"
 		fi
 		;;
 	q2query)
@@ -591,7 +600,7 @@ while IFS= read -r queue_file; do
 done <"${work}/order"
 find "${work}" -name '*.result' -exec cat {} + | jq -s 'add // {}' >"${work}/results.json"
 
-jq --slurpfile results "${work}/results.json" --arg today "${today}" '
+jq --slurpfile results "${work}/results.json" --arg today "${today}" --arg full_since "$(date -u -d "${today} -14 days" +%F)" '
 	.checked = $today
 	| .games[].masters[] |= (
 		$results[0][[.host, .probe] | tojson] as $r
@@ -599,7 +608,9 @@ jq --slurpfile results "${work}/results.json" --arg today "${today}" '
 		(.last_checked == $today) as $again
 		| (.status == "no-response" or .status == "no-dns") as $was_down
 		| .status = $r.status
-		| .servers = (if .probe.count == false then null else $r.servers end)
+		| ($r.error == "partial-count" and .last_full_count != null and .last_full_count > $full_since and (.servers // 0) > ($r.servers // 0)) as $keep_count
+		| .servers = (if .probe.count == false then null elif $keep_count then .servers else $r.servers end)
+		| if $r.status == "online" and $r.error == "" and .probe.count != false and ((.probe.protocol | type) == "array" or .probe.type == "steam") then .last_full_count = $today else . end
 		| if $r.error != "" then .check_error = $r.error else del(.check_error) end
 		| if .status == "no-response" or .status == "no-dns" then
 			.failed_checks = ([(if $again then (.failed_checks // 1) else (.failed_checks // (if $was_down then 1 else 0 end)) + 1 end), 3] | min)
