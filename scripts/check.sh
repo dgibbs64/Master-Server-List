@@ -93,12 +93,24 @@ addresses_jj2() {
 	awk '/^[0-9.]+:[0-9]+ / { print $1 }' "${reply}"
 }
 
-addresses_http() {
+details_http() {
+	local program
+	program="$(cat "${here}/details.jq") (${details:-generic}) | row"
 	if jq -e . "${reply}" >/dev/null 2>&1; then
-		jq -r -f "${here}/addresses.jq" "${reply}"
+		jq -r "${program}" "${reply}"
+	elif [[ -n "${details}" ]]; then
+		jq -Rrs "${program}" "${reply}"
 	else
 		{ grep -aoE '[0-9]{1,3}(\.[0-9]{1,3}){3}(:|[[:blank:]]+)[0-9]{1,5}' "${reply}" || true; } | sed -E 's/[[:blank:]]+/:/'
 	fi
+}
+
+save_http() {
+	[[ -n "${addrfile:-}" ]] || return 0
+	{ details_http 2>/dev/null || true; } | awk -F '\t' '$1 ~ /^[a-z0-9.-]+:[0-9]+$/' | sort -t $'\t' -k1,1 -u >"${collected}"
+	cut -f1 "${collected}" >"${addrfile}"
+	awk -F '\t' '$2 != "" || $3 != "" || $4 != "" || $5 != ""' "${collected}" >"${addrfile%.txt}.info"
+	[[ -s "${addrfile%.txt}.info" ]] || rm -f "${addrfile%.txt}.info"
 }
 
 save_addresses() {
@@ -118,6 +130,37 @@ count_zandronum() {
 		}
 		print c
 	}'
+}
+
+addresses_zandronum() {
+	reply_bytes | awk '{ b[NR] = $1 } END {
+		i = 1
+		while (i <= NR) {
+			if (b[i] == 255 && b[i + 1] == 6 && b[i + 2] == 0 && b[i + 3] == 0 && b[i + 4] == 0 && b[i + 6] == 8) {
+				i += 7
+				while (i <= NR && b[i] != 0) {
+					n = b[i]
+					for (k = 0; k < n && i + 6 + k * 2 <= NR; k++) printf "%d.%d.%d.%d:%d\n", b[i + 1], b[i + 2], b[i + 3], b[i + 4], b[i + 5 + k * 2] + b[i + 6 + k * 2] * 256
+					i += 1 + 4 + n * 2
+				}
+			}
+			i++
+		}
+	}'
+}
+
+addresses_odamex() {
+	reply_bytes | awk '{ b[NR] = $1 } END {
+		n = b[5] + b[6] * 256
+		for (k = 0; k < n && 12 + k * 6 <= NR; k++) {
+			p = 7 + k * 6
+			printf "%d.%d.%d.%d:%d\n", b[p], b[p + 1], b[p + 2], b[p + 3], b[p + 4] + b[p + 5] * 256
+		}
+	}'
+}
+
+addresses_chocolatedoom() {
+	tail -c +3 "${reply}" | tr '\0' '\n' | grep -aE '^[0-9]{1,3}(\.[0-9]{1,3}){3}:[0-9]{1,5}$' || true
 }
 
 count_odamex() {
@@ -171,7 +214,7 @@ addresses_tribes1() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" token replied version
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" token replied version
 	local -a versions
 	if [[ "${relay}" == true ]]; then
 		if ! curl -fsS --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
@@ -243,13 +286,17 @@ probe_once() {
 				count="$({ grep -aoE "${pattern}" "${reply}" || true; } | wc -l)"
 			fi
 			[[ "${count}" =~ ^[0-9]+$ ]] || count=""
-			save_addresses addresses_http
+			save_http
 			echo "online|${count}"
 		fi
 		;;
 	fivem)
 		if curl -fsSL --max-time 120 -A "Master-Server-List checker" "${url}" -o "${reply}" 2>/dev/null &&
-			count="$("${here}/frame-count" <"${reply}")"; then
+			count="$("${here}/frame-count" "${addrfile:-}" "${addrfile:+${collected}}" <"${reply}")"; then
+			if [[ -n "${addrfile:-}" ]]; then
+				sort -u -o "${addrfile}" "${addrfile}"
+				sort -t $'\t' -k1,1 -u "${collected}" >"${addrfile%.txt}.info"
+			fi
 			echo "online|${count}"
 		fi
 		;;
@@ -307,13 +354,13 @@ probe_once() {
 		udp_query "${host}" "${port}" "\xff\xffgetServers\x00$(int32le "${protocol}")\x00\x00\x00\x00" && save_addresses addresses_packed 10 && echo "online|$(count_packed 10)"
 		;;
 	zandronum)
-		udp_query "${host}" "${port}" "\xff\x7c\x5d\x56\x00\x02\x00" && echo "online|$(count_zandronum)"
+		udp_query "${host}" "${port}" "\xff\x7c\x5d\x56\x00\x02\x00" && save_addresses addresses_zandronum && echo "online|$(count_zandronum)"
 		;;
 	odamex)
-		udp_query "${host}" "${port}" "\xa3\xdb\x0b\x00" && echo "online|$(count_odamex)"
+		udp_query "${host}" "${port}" "\xa3\xdb\x0b\x00" && save_addresses addresses_odamex && echo "online|$(count_odamex)"
 		;;
 	chocolatedoom)
-		udp_query "${host}" "${port}" "\x00\x02" && echo "online|$(count_chocolatedoom)"
+		udp_query "${host}" "${port}" "\x00\x02" && save_addresses addresses_chocolatedoom && echo "online|$(count_chocolatedoom)"
 		;;
 	tribes1)
 		udp_query "${host}" "${port}" "\x10\x03\xff\x00\x01\x02" && save_addresses addresses_tribes1 && echo "online|$(addresses_tribes1 | sort -u | wc -l)"
@@ -381,7 +428,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post, .details) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false
