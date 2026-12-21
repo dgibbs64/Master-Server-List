@@ -338,7 +338,7 @@ probe_once() {
 			echo "skip||no-api-key"
 		else
 			rc=0
-			count="$(timeout 600 "${here}/steam-list.sh" "${appid}" "${addrfile:-}")" || rc=$?
+			count="$(timeout 600 "${here}/steam-list.sh" "${appid}" "${addrfile:-}" "${addrfile:+${addrfile%.txt}.info}")" || rc=$?
 			case "${rc}" in
 			0) echo "online|${count}" ;;
 			3) echo "online|${count}|partial-count" ;;
@@ -401,7 +401,7 @@ check_group() {
 					addrfile=""
 					if [[ -n "${ADDRESS_DIR:-}" ]] && [[ "$(jq -r '.[1].addresses' <<<"${entry}")" != false ]]; then
 						addrfile="${ADDRESS_DIR}/$(printf '%s' "${entry}" | sha1sum | cut -c1-16).txt"
-						rm -f "${addrfile}"
+						rm -f "${addrfile}" "${addrfile%.txt}.info"
 						if [[ -z "${address_indexed[${entry}]:-}" ]]; then
 							printf '%s\t%s\n' "${entry}" "${addrfile}" >>"${ADDRESS_DIR}/index.tsv"
 							address_indexed["${entry}"]=1
