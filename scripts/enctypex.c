@@ -99,12 +99,26 @@ static int take_string(struct reader *r)
 	return take(r, (size_t)(end - r->p) + 1, NULL);
 }
 
-static long parse_list(const unsigned char *data, size_t len, FILE *addresses)
+static const char *take_text(struct reader *r)
+{
+	const char *start = (const char *)r->p;
+
+	return take_string(r) ? start : NULL;
+}
+
+static void put_clean(FILE *out, const char *s)
+{
+	for (; s && *s; s++)
+		fputc((unsigned char)*s < 0x20 || *s == 0x7f ? ' ' : *s, out);
+}
+
+static long parse_list(const unsigned char *data, size_t len, FILE *addresses, FILE *info)
 {
 	struct reader r = {data, len};
 	const unsigned char *b;
 	unsigned int default_port, keys, popular;
 	unsigned char types[256];
+	const char *names[256], *strings[256];
 	long count = 0;
 
 	if (!take(&r, 6, &b))
@@ -117,19 +131,21 @@ static long parse_list(const unsigned char *data, size_t len, FILE *addresses)
 		if (!take(&r, 1, &b))
 			return -1;
 		types[i] = b[0];
-		if (!take_string(&r))
+		if (!(names[i] = take_text(&r)))
 			return -1;
 	}
 	if (!take(&r, 1, &b))
 		return -1;
 	popular = b[0];
 	for (unsigned int i = 0; i < popular; i++)
-		if (!take_string(&r))
+		if (!(strings[i] = take_text(&r)))
 			return -1;
 	for (;;) {
 		const unsigned char *ip;
+		const char *hostname = NULL;
 		unsigned char flags;
 		unsigned int port;
+		long maxplayers = -1;
 
 		if (!take(&r, 1, &b))
 			return -1;
@@ -152,14 +168,27 @@ static long parse_list(const unsigned char *data, size_t len, FILE *addresses)
 			return -1;
 		if (flags & 0x40) {
 			for (unsigned int i = 0; i < keys; i++) {
+				const char *text = NULL;
+				long number = -1;
+
 				if (types[i] == 0) {
 					if (!take(&r, 1, &b))
 						return -1;
-					if (b[0] == 0xff && !take_string(&r))
-						return -1;
-				} else if (!take(&r, types[i] == 1 ? 1 : 2, NULL)) {
+					if (b[0] == 0xff) {
+						if (!(text = take_text(&r)))
+							return -1;
+					} else if (b[0] < popular) {
+						text = strings[b[0]];
+					}
+				} else if (!take(&r, types[i] == 1 ? 1 : 2, &b)) {
 					return -1;
+				} else {
+					number = types[i] == 1 ? b[0] : (long)(b[0] << 8 | b[1]);
 				}
+				if (strcmp(names[i], "hostname") == 0)
+					hostname = text;
+				else if (strcmp(names[i], "maxplayers") == 0)
+					maxplayers = text ? strtol(text, NULL, 10) : number;
 			}
 		}
 		if (flags & 0x80) {
@@ -172,10 +201,18 @@ static long parse_list(const unsigned char *data, size_t len, FILE *addresses)
 		count++;
 		if (addresses)
 			fprintf(addresses, "%u.%u.%u.%u:%u\n", ip[0], ip[1], ip[2], ip[3], port);
+		if (info && (hostname || maxplayers >= 0)) {
+			fprintf(info, "%u.%u.%u.%u:%u\t", ip[0], ip[1], ip[2], ip[3], port);
+			put_clean(info, hostname);
+			if (maxplayers >= 0)
+				fprintf(info, "\t%ld\t\t\n", maxplayers);
+			else
+				fputs("\t\t\t\n", info);
+		}
 	}
 }
 
-static long decode(const unsigned char *reply, size_t len, const unsigned char *challenge_in, const char *key, FILE *addresses)
+static long decode(const unsigned char *reply, size_t len, const unsigned char *challenge_in, const char *key, FILE *addresses, FILE *info)
 {
 	unsigned char challenge[8], *plain;
 	size_t start, saltlen;
@@ -200,7 +237,7 @@ static long decode(const unsigned char *reply, size_t len, const unsigned char *
 		return -1;
 	for (size_t i = start + saltlen; i < len; i++)
 		plain[i - start - saltlen] = cipher_byte(&c, reply[i]);
-	count = parse_list(plain, len - start - saltlen, addresses);
+	count = parse_list(plain, len - start - saltlen, addresses, info);
 	free(plain);
 	return count;
 }
@@ -233,14 +270,14 @@ static int connect_to(const char *host, const char *port)
 int main(int argc, char **argv)
 {
 	unsigned char request[512], challenge[8], *reply;
-	const char *host, *port, *game, *key, *fields = "\\hostname";
+	const char *host, *port, *game, *key, *fields = "\\hostname\\maxplayers";
 	size_t gamelen, n = 0, len = 0;
 	long count = -1;
 	time_t deadline;
 	int fd;
 
 	if (argc < 5) {
-		fprintf(stderr, "usage: %s host port gamename key [address-file]\n", argv[0]);
+		fprintf(stderr, "usage: %s host port gamename key [address-file [info-file]]\n", argv[0]);
 		return 2;
 	}
 	host = argv[1];
@@ -270,8 +307,10 @@ int main(int argc, char **argv)
 	request[n++] = 0;
 	memcpy(request + n, fields, strlen(fields) + 1);
 	n += strlen(fields) + 1;
-	memset(request + n, 0, 4);
-	n += 4;
+	request[n++] = 0;
+	request[n++] = 0;
+	request[n++] = 0;
+	request[n++] = 1;
 	request[0] = (unsigned char)(n >> 8);
 	request[1] = (unsigned char)(n & 0xff);
 
@@ -293,7 +332,7 @@ int main(int argc, char **argv)
 		if (got <= 0)
 			break;
 		len += (size_t)got;
-		count = decode(reply, len, challenge, key, NULL);
+		count = decode(reply, len, challenge, key, NULL, NULL);
 		if (count >= 0)
 			break;
 	}
@@ -304,10 +343,13 @@ int main(int argc, char **argv)
 	}
 	if (argc > 5 && argv[5][0]) {
 		FILE *addresses = fopen(argv[5], "w");
+		FILE *info = argc > 6 && argv[6][0] ? fopen(argv[6], "w") : NULL;
 		if (addresses) {
-			decode(reply, len, challenge, key, addresses);
+			decode(reply, len, challenge, key, addresses, info);
 			fclose(addresses);
 		}
+		if (info)
+			fclose(info);
 	}
 	free(reply);
 	printf("%ld\n", count);
