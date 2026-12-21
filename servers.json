@@ -59,7 +59,7 @@
     },
     {
       "name": "Battlefield 1942",
-      "notes": "Needs the multiplayer patch from bf1942.org, which points the game at this master.",
+      "notes": "Needs the multiplayer patch from bf1942.org.",
       "masters": [
         {
           "host": "master.bf1942.org",
@@ -86,7 +86,8 @@
             "type": "http",
             "url": "https://echo-gaming.com/master-api/bf1942/servers",
             "jq": "length",
-            "label": "ECHO"
+            "label": "ECHO",
+            "details": ".[] | [\"\\(.ip):\\(.query_port)\", .status.hostname, .status.maxplayers, .status.hostport, .status.gamever]"
           },
           "official": false,
           "website": "https://echo-gaming.com/",
@@ -139,7 +140,8 @@
           "probe": {
             "type": "http",
             "url": "https://backend.beammp.com/servers-info",
-            "jq": "length"
+            "jq": "length",
+            "details": ".[] | [\"\\(.ip):\\(.port)\", (.sname | gsub(\"\\\\^[0-9a-z]\"; \"\")), .maxplayers, null, .version]"
           },
           "status": "online",
           "servers": 3767,
@@ -548,7 +550,8 @@
           "probe": {
             "type": "http",
             "url": "https://master1.ddnet.org/ddnet/15/servers.json",
-            "jq": ".servers | length"
+            "jq": ".servers | length",
+            "details": ".servers[] | .info as $i | .addresses[] | capture(\"://(?<a>[0-9.]+:[0-9]+)$\")? | [.a, $i.name, $i.max_players]"
           },
           "status": "online",
           "servers": 1418,
@@ -1027,7 +1030,6 @@
     },
     {
       "name": "Duke Nukem Forever (2001)",
-      "notes": "The leaked 2001 build, which still has a small multiplayer community.",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -1393,7 +1395,7 @@
     },
     {
       "name": "Halo: Combat Evolved",
-      "notes": "Bungie's patch 1.0.10 (May 2014) moved Halo PC and Custom Edition off GameSpy to this master. The Chimera client mod uses the same hosts by default.",
+      "notes": "Needs Bungie's patch 1.0.10.",
       "masters": [
         {
           "host": "s1.master.hosthpc.com",
@@ -3178,7 +3180,7 @@
           "source": "https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month"
         }
       ],
-      "notes": "The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to list from master.oldunreal.com and master.333networks.com."
+      "notes": "Needs the NerfArena.net Community Pack (http://www.nerfarena.net/)."
     },
     {
       "name": "Nexuiz",
@@ -3619,6 +3621,14 @@
           "official": false,
           "down_since": "2026-10-23",
           "reason": "Community master. The hostname resolves but has not answered a check."
+        },
+        {
+          "host": "master.telefragged.com",
+          "port": 27900,
+          "official": false,
+          "down_since": "2026-12-21",
+          "reason": "Community master. It collects Quake II heartbeats but does not answer list queries, so it cannot be checked. Its servers are listed on its website.",
+          "source": "https://servers.telefragged.com/"
         }
       ]
     },
@@ -3784,7 +3794,7 @@
           "last_checked": "2026-12-21"
         }
       ],
-      "notes": "Players set master.quakehub.net with seta net_master0, the only slot the client reads for its server list; server operators use net_master1 to net_master4."
+      "notes": "Players set net_master0 to master.quakehub.net. Server owners set it in net_master1 to net_master4."
     },
     {
       "name": "QuakeWorld",
@@ -4190,7 +4200,8 @@
           "probe": {
             "type": "http",
             "url": "https://api.open.mp/servers",
-            "jq": "length"
+            "jq": "length",
+            "details": ".[] | [.ip, .hn, .pm, null, .vn]"
           },
           "status": "online",
           "servers": 1419,
@@ -5105,7 +5116,7 @@
           "last_checked": "2026-12-21"
         }
       ],
-      "notes": "The game needs the community master server patch (or a hosts file entry for ef2master.activision.com) to use these masters.",
+      "notes": "Needs the community master server patch, or a hosts file entry for ef2master.activision.com.",
       "retired": [
         {
           "host": "ef2master.activision.com",
@@ -5341,7 +5352,7 @@
     },
     {
       "name": "Tribes 2",
-      "notes": "TribesNext runs the master and authentication for Tribes 2. Servers heartbeat it automatically once TribesNext is installed.",
+      "notes": "Needs TribesNext.",
       "masters": [
         {
           "host": "master.tribesnext.com",
@@ -7351,7 +7362,8 @@
             "type": "http",
             "url": "https://echo-gaming.com/master-api/bfvietnam/api/servers?full=1",
             "jq": "length",
-            "label": "ECHO"
+            "label": "ECHO",
+            "details": ".[] | [\"\\(.IP):\\(.queryPort)\", .query.hostname, .query.maxplayers, .query.hostport, .query.gamever]"
           },
           "official": false,
           "website": "https://echo-gaming.com/",
@@ -7681,7 +7693,7 @@
     },
     {
       "name": "F.E.A.R.",
-      "notes": "SEC2 2.0.6 or later lists the FEAR Combat community's servers in game. fearservmod (https://github.com/Vityacv/fearservmod) fixes client and server bugs.",
+      "notes": "Players need SEC2 2.0.6 or later to see the FEAR Combat community's servers in game.",
       "masters": [
         {
           "host": "fear-community.org",
@@ -7690,7 +7702,8 @@
             "type": "http",
             "url": "https://fear-community.org/api/serverlistmanager/serverlist.php",
             "pattern": "<tr class=",
-            "label": "SEC2"
+            "label": "SEC2",
+            "details": "split(\"<tr class=\")[1:][] | [scan(\"<td[^>]*>(.*?)</td>\"; \"s\")[0] | html | gsub(\"^\\\\s+|\\\\s+$\"; \"\")] as $c | (capture(\"serverinfo\\\\.php\\\\?ip=(?<ip>[0-9.]+)&port=(?<p>[0-9]+)\")?) | [\"\\(.ip):\\(.p)\", $c[2], null, null, $c[4]]"
           },
           "official": false,
           "website": "https://fear-community.org/",
@@ -7844,7 +7857,7 @@
     },
     {
       "name": "IGI 2: Covert Strike",
-      "notes": "The HcSpy network (https://igi2multiplayer.pages.dev) lists its servers through its HcLauncheR.",
+      "notes": "Players join through HcLauncheR (https://igi2multiplayer.pages.dev).",
       "masters": [
         {
           "host": "master.333networks.com",
@@ -8432,11 +8445,11 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "OpnHeat requires its patcher on both clients and servers: https://opnheat.net/games/swrc."
+      "notes": "Players and server owners need the OpnHeat patcher: https://opnheat.net/games/swrc."
     },
     {
       "name": "THUG Pro",
-      "notes": "A community mod built on Tony Hawk's Underground 2. OpnHeat requires its patcher or hosts-file instructions: https://opnheat.net/games/thugpro.",
+      "notes": "Needs the OpnHeat patcher or its hosts file entries: https://opnheat.net/games/thugpro.",
       "masters": [
         {
           "host": "thugpro.master.opnheat.net",
@@ -8489,7 +8502,7 @@
     },
     {
       "name": "Tony Hawk's American Wasteland",
-      "notes": "The OpnHeat entry is for the reTHAWed community mod. Setup needs the OpnHeat patcher or its hosts-file instructions: https://opnheat.net/games/rethawed.",
+      "notes": "Needs the reTHAWed mod, plus the OpnHeat patcher or its hosts file entries: https://opnheat.net/games/rethawed.",
       "masters": [
         {
           "host": "rethawed.master.opnheat.net",
@@ -8674,7 +8687,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. OpnHeat requires its own patcher: https://opnheat.net/games/ut3. The two services are separate networks."
+      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. OpnHeat requires its own patcher: https://opnheat.net/games/ut3."
     },
     {
       "name": "Vietcong 2",
@@ -8710,7 +8723,7 @@
     },
     {
       "name": "SWAT 4",
-      "notes": "Needs the swat4stats Engine.dll patch, which points the game at master.swat4stats.com.",
+      "notes": "Needs the swat4stats Engine.dll patch.",
       "masters": [
         {
           "host": "master.swat4stats.com",
@@ -8719,7 +8732,8 @@
             "type": "http",
             "url": "https://master.swat4stats.com/api/servers",
             "jq": "length",
-            "label": "GameSpy"
+            "label": "GameSpy",
+            "details": ".[] | [.address, .hostname_plain, .player_max, null, .gamever]"
           },
           "official": false,
           "website": "https://swat4stats.com/",
@@ -8760,7 +8774,7 @@
     },
     {
       "name": "Crysis",
-      "notes": "CryMP replaces the GameSpy master. Its client points the game at m.crymp.org.",
+      "notes": "Needs the CryMP client.",
       "masters": [
         {
           "host": "m.crymp.org",
@@ -8810,7 +8824,7 @@
     },
     {
       "name": "Crysis Wars",
-      "notes": "Get the game working with the installer from crysiswarsmp.com.",
+      "notes": "Needs the installer from crysiswarsmp.com.",
       "masters": [
         {
           "host": "master.g.jedi95.us",
@@ -8860,7 +8874,7 @@
     },
     {
       "name": "Vietcong",
-      "notes": "Players point master.gamespy.com at one of the two community masters in the Windows hosts file: vietcong1.de (https://www.vietcong1.de/en/alternative-server-list/) uses 46.28.109.117, and vietcong.tk runs 51.68.46.73.",
+      "notes": "Players point master.gamespy.com at one of the community masters in the Windows hosts file: 46.28.109.117 (https://www.vietcong1.de/en/alternative-server-list/) or 51.68.46.73 (vietcong.tk).",
       "masters": [
         {
           "host": "51.68.46.73",
@@ -9011,7 +9025,7 @@
     },
     {
       "name": "Starsiege: Tribes",
-      "notes": "Point the game at the community masters by pasting $Server::MasterAddressN0 into the console, as tribesmasterserver.com explains. Dynamix's own masters are gone.",
+      "notes": "Point the game at the community masters by pasting $Server::MasterAddressN0 into the console, as tribesmasterserver.com explains.",
       "masters": [
         {
           "host": "t1m1.pu.net",
@@ -9097,14 +9111,15 @@
     },
     {
       "name": "Unreal Tournament 4 (pre-alpha)",
-      "notes": "UT4MasterServer (https://github.com/timiimit/UT4MasterServer) needs an account at https://ut4.timiimit.com. The daily check here cannot reach it, so check that site for its live status.",
+      "notes": "Needs an account at https://ut4.timiimit.com.",
       "masters": [
         {
           "host": "master-ut4.timiimit.com",
           "probe": {
             "type": "http",
             "url": "https://master-ut4.timiimit.com/ut/api/matchmaking/session/matchMakingRequest",
-            "jq": "length"
+            "jq": "length",
+            "details": ".[] | [\"\\(.serverAddress):\\(.serverPort)\", (.attributes.UT_SERVERNAME_s // .ownerName), .attributes.UT_MAXPLAYERS_i]"
           },
           "official": false,
           "website": "https://ut4.timiimit.com/",
@@ -9117,7 +9132,7 @@
     },
     {
       "name": "Half-Life (WON)",
-      "notes": "Players install the WON2 patch, which sets these masters in woncomm.lst.",
+      "notes": "Players install the WON2 patch.",
       "masters": [
         {
           "host": "master.won2.steamlessproject.nl",
@@ -9198,7 +9213,8 @@
           "probe": {
             "type": "http",
             "url": "http://warbandmain.taleworlds.com/handlerservers.ashx?type=list",
-            "pattern": "[0-9]{1,3}(\\.[0-9]{1,3}){3}(:[0-9]{1,5})?"
+            "pattern": "[0-9]{1,3}(\\.[0-9]{1,3}){3}(:[0-9]{1,5})?",
+            "details": "split(\"|\")[] | gsub(\"\\\\s\"; \"\") | select(test(\"^[0-9]{1,3}(\\\\.[0-9]{1,3}){3}(:[0-9]+)?$\")) | [(if test(\":\") then . else . + \":7240\" end)]"
           },
           "official": true,
           "website": "https://www.taleworlds.com/",
@@ -9217,7 +9233,8 @@
           "probe": {
             "type": "http",
             "url": "https://hub.spacestation14.com/api/servers",
-            "jq": "length"
+            "jq": "length",
+            "details": ".[] | (.address | capture(\"^[a-z0-9]+://(?<a>[^/]+:[0-9]+)/?$\")?.a) as $a | select($a) | [$a, .statusData.name, .statusData.soft_max_players]"
           },
           "official": true,
           "website": "https://spacestation14.com/",
@@ -9278,6 +9295,7 @@
           },
           "official": true,
           "website": "https://brickadia.com/",
+          "server_list": "https://brickadia.com/servers",
           "status": "online",
           "servers": 68,
           "last_seen": "2026-12-21",
@@ -9335,7 +9353,8 @@
               "https://www.bf2hub.com/servers/coop/"
             ],
             "pattern": "[0-9]{1,3}(\\.[0-9]{1,3}){3}:[0-9]{1,5}",
-            "label": "Web list"
+            "label": "Web list",
+            "details": "scan(\"<a href=\\\"/server/([0-9.]+:[0-9]+)/\\\">([^<]*)</a></td>\\\\s*<td class=\\\"c\\\">[0-9]+/([0-9]+)</td>\") | [.[0], (.[1] | html), .[2]]"
           },
           "official": false,
           "website": "https://www.bf2hub.com/",
@@ -9440,7 +9459,8 @@
           "probe": {
             "type": "http",
             "url": "https://cdn.rage.mp/master/",
-            "jq": "length"
+            "jq": "length",
+            "details": "to_entries[] | [.key, .value.name, .value.maxplayers]"
           },
           "official": true,
           "website": "https://rage.mp/",
@@ -9462,7 +9482,8 @@
             "type": "http",
             "url": "https://openrvs.org/servers",
             "pattern": ",[0-9]{1,3}(\\.[0-9]{1,3}){3},[0-9]{1,5}",
-            "label": "OpenRVS"
+            "label": "OpenRVS",
+            "details": "lines | capture(\"^(?<n>.*),(?<ip>[0-9.]+),(?<p>[0-9]+),[^,]*$\")? | [\"\\(.ip):\\(.p)\", .n]"
           },
           "official": false,
           "website": "https://openrvs.org/",
@@ -9482,7 +9503,8 @@
           "probe": {
             "type": "http",
             "url": "https://api.nwn.beamdog.net/v1/servers",
-            "jq": "length"
+            "jq": "length",
+            "details": ".[] | [\"\\(.host):\\(.port)\", .session_name, .max_players, null, .build]"
           },
           "official": true,
           "website": "https://www.beamdog.com/",
@@ -9567,7 +9589,8 @@
           "probe": {
             "type": "http",
             "url": "https://meta.freeciv.org/",
-            "pattern": "server_port="
+            "pattern": "server_port=",
+            "details": "scan(\"server_port=([^\\\"]+:[0-9]+)\\\">.*?<td>([^<]*)</td><td>[^<]*</td><td>[^<]*</td><td>[^<]*</td><td style=\\\"width: 30%\\\">([^<]*)</td>\") | [.[0], (.[2] | html), null, null, .[1]]"
           },
           "official": true,
           "website": "https://www.freeciv.org/",
@@ -9631,7 +9654,8 @@
             "type": "http",
             "url": "https://online.supertuxkart.net/api/v2/server/get-all/",
             "pattern": "<server-info ",
-            "post": true
+            "post": true,
+            "details": "scan(\"<server-info [^>]*>\") | (attr(\"ip\") | tonumber? // 0) as $n | select($n > 0) | [\"\\(($n / 16777216 | floor) % 256).\\(($n / 65536 | floor) % 256).\\(($n / 256 | floor) % 256).\\($n % 256):\\(attr(\"port\"))\", attr(\"name\"), attr(\"max_players\")]"
           },
           "official": true,
           "website": "https://supertuxkart.net/",
@@ -9691,7 +9715,8 @@
           "probe": {
             "type": "http",
             "url": "https://ceservers.net/",
-            "pattern": "cneagle://"
+            "pattern": "cneagle://",
+            "details": "scan(\"<a href=\\\"cneagle://([0-9.]+:[0-9]+)\\\"[^>]*>([^<]*)</a></td><td class=\\\"ip\\\">[^<]*</td><td>[0-9]+ / ([0-9]+)</td>.*?<td class=\\\"version\\\">([^<]*)</td>\") | [.[0], (.[1] | html), .[2], null, .[3]]"
           },
           "official": false,
           "website": "https://codenameeagle.net/",
@@ -9756,7 +9781,8 @@
             "type": "http",
             "url": "https://plutonium.pw/api/servers",
             "jq": "[.[] | select(.game | startswith(\"t4\"))] | length",
-            "label": "Plutonium"
+            "label": "Plutonium",
+            "details": ".[] | select(.game | startswith(\"t4\")) | [\"\\(.ip):\\(.port)\", .hostname, .maxplayers]"
           },
           "official": false,
           "website": "https://plutonium.pw/",
@@ -9777,7 +9803,8 @@
             "type": "http",
             "url": "https://plutonium.pw/api/servers",
             "jq": "[.[] | select(.game | startswith(\"t5\"))] | length",
-            "label": "Plutonium"
+            "label": "Plutonium",
+            "details": ".[] | select(.game | startswith(\"t5\")) | [\"\\(.ip):\\(.port)\", .hostname, .maxplayers]"
           },
           "official": false,
           "website": "https://plutonium.pw/",
@@ -9798,7 +9825,8 @@
             "type": "http",
             "url": "https://plutonium.pw/api/servers",
             "jq": "[.[] | select(.game | startswith(\"t6\"))] | length",
-            "label": "Plutonium"
+            "label": "Plutonium",
+            "details": ".[] | select(.game | startswith(\"t6\")) | [\"\\(.ip):\\(.port)\", .hostname, .maxplayers]"
           },
           "official": false,
           "website": "https://plutonium.pw/",
@@ -9819,7 +9847,8 @@
             "type": "http",
             "url": "https://plutonium.pw/api/servers",
             "jq": "[.[] | select(.game | startswith(\"iw5\"))] | length",
-            "label": "Plutonium"
+            "label": "Plutonium",
+            "details": ".[] | select(.game | startswith(\"iw5\")) | [\"\\(.ip):\\(.port)\", .hostname, .maxplayers]"
           },
           "official": false,
           "website": "https://plutonium.pw/",
@@ -9839,7 +9868,8 @@
           "probe": {
             "type": "http",
             "url": "https://services.buildandshoot.com/serverlist.json",
-            "jq": "length"
+            "jq": "length",
+            "details": ".[] | (.identifier | capture(\"^aos://(?<n>[0-9]+):(?<p>[0-9]+)$\")?) as $c | select($c) | ($c.n | tonumber) as $n | [\"\\($n % 256).\\(($n / 256 | floor) % 256).\\(($n / 65536 | floor) % 256).\\(($n / 16777216 | floor) % 256):\\($c.p)\", .name, .players_max, null, .game_version]"
           },
           "official": false,
           "website": "https://buildandshoot.com/",
@@ -9880,7 +9910,8 @@
           "probe": {
             "type": "http",
             "url": "http://ed.thebeerkeg.net/server/list",
-            "jq": ".result.servers | length"
+            "jq": ".result.servers | length",
+            "details": ".result.servers[] | [., null, null]"
           },
           "official": false,
           "website": "https://eldewrito.org/",
@@ -9900,7 +9931,8 @@
           "probe": {
             "type": "http",
             "url": "https://risinghub.net/games",
-            "pattern": "href=\"/games/[0-9]+\""
+            "pattern": "href=\"/games/[0-9]+\"",
+            "addresses": false
           },
           "official": false,
           "website": "https://risinghub.net/",
@@ -9920,9 +9952,10 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2?statusLevel=2",
             "jq": "[.[] | select(.game == \"ren\")] | length",
-            "label": "W3D Hub"
+            "label": "W3D Hub",
+            "details": ".[] | select(.game == \"ren\") | [\"\\(.address):\\(.port)\", .status.name, .status.maxplayers]"
           },
           "official": false,
           "website": "https://w3dhub.com/",
@@ -9941,9 +9974,10 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2?statusLevel=2",
             "jq": "[.[] | select(.game == \"apb\")] | length",
-            "label": "W3D Hub"
+            "label": "W3D Hub",
+            "details": ".[] | select(.game == \"apb\") | [\"\\(.address):\\(.port)\", .status.name, .status.maxplayers]"
           },
           "official": false,
           "website": "https://w3dhub.com/",
@@ -9962,9 +9996,10 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://gsh.w3dhub.com/listings/getAll/v2",
+            "url": "https://gsh.w3dhub.com/listings/getAll/v2?statusLevel=2",
             "jq": "[.[] | select(.game == \"tsr\")] | length",
-            "label": "W3D Hub"
+            "label": "W3D Hub",
+            "details": ".[] | select(.game == \"tsr\") | [\"\\(.address):\\(.port)\", .status.name, .status.maxplayers]"
           },
           "official": false,
           "website": "https://w3dhub.com/",
@@ -10162,7 +10197,8 @@
             "type": "http",
             "url": "https://xmpcommunity.com/serverlist.do",
             "pattern": "server\\?ip=[0-9.]+&port=[0-9]+",
-            "label": "XMP Community"
+            "label": "XMP Community",
+            "details": "scan(\"server\\\\?ip=([0-9.]+)&port=([0-9]+)\\\"_x003e_(.*?)_x003c_/a\") | [\"\\(.[0]):\\(.[1])\", .[2]]"
           },
           "official": false,
           "website": "https://xmpcommunity.com/",
@@ -10293,7 +10329,8 @@
             "type": "http",
             "url": "http://master.tes3mp.com:8081/api/servers",
             "pattern": "\"[0-9]{1,3}(\\.[0-9]{1,3}){3}:[0-9]+\":",
-            "label": "TES3MP"
+            "label": "TES3MP",
+            "details": "scan(\"\\\"(?<a>[0-9.]+:[0-9]+)\\\":(?<b>\\\\{[^{}]*\\\\})\") | (.[1] | fromjson? // {}) as $o | [.[0], $o.hostname, $o.max_players, null, $o.version]"
           },
           "official": true,
           "website": "https://tes3mp.com/",
@@ -10314,7 +10351,8 @@
             "type": "http",
             "url": "https://my.bzflag.org/db/?action=LIST",
             "pattern": "^[^ ]+:[0-9]+ BZFS[0-9]+",
-            "label": "List server"
+            "label": "List server",
+            "details": "lines | capture(\"^(?<a>[^ ]+:[0-9]+) BZFS[0-9]+ [0-9a-f]+ [^ ]+ (?<n>.*)$\")? | [.a, .n]"
           },
           "official": true,
           "website": "https://www.bzflag.org/",
@@ -10335,7 +10373,8 @@
             "type": "http",
             "url": "https://servers.simutrans.org/list?format=csv",
             "pattern": ",1(,\\[[^]]*\\])?$",
-            "label": "List server"
+            "label": "List server",
+            "details": "lines | capture(\"^(?<n>.*),(?<a>[^,]+:[0-9]+),[0-9]+,(?<v>[^,]*),1(,\\\\[.*\\\\])?$\")? | [.a, .n, null, null, .v]"
           },
           "official": true,
           "website": "https://www.simutrans.com/",
@@ -10357,7 +10396,8 @@
             "type": "http",
             "url": "http://crossfire.real-time.com/metaserver2/meta_client.php",
             "pattern": "START_SERVER_DATA",
-            "label": "Metaserver"
+            "label": "Metaserver",
+            "details": "split(\"START_SERVER_DATA\")[1:][] | capture(\"hostname=(?<h>[^\\n]+)\\nport=(?<p>[0-9]+)\")? | [\"\\(.h):\\(.p)\", .h]"
           },
           "official": true,
           "website": "https://crossfire.real-time.com/",
@@ -10377,8 +10417,10 @@
           "probe": {
             "type": "http",
             "url": "https://servers.openrct2.io/",
-            "pattern": "<div class=\"description\"",
-            "label": "Master server"
+            "accept": "application/json",
+            "jq": ".servers | length",
+            "label": "Master server",
+            "details": ".servers[] | (.name | gsub(\"\\\\{[A-Z0-9_]+\\\\}\"; \"\")) as $n | [\"\\(.ip.v4[]):\\(.port)\", $n, .maxPlayers, null, .version]"
           },
           "official": true,
           "website": "https://openrct2.io/",
@@ -10404,6 +10446,7 @@
           },
           "official": true,
           "website": "https://www.classicube.net/",
+          "server_list": "https://www.classicube.net/server/list/",
           "status": "online",
           "servers": 79,
           "last_seen": "2026-12-21",
@@ -10446,6 +10489,7 @@
           },
           "official": true,
           "website": "https://www.spacestation13.com/",
+          "server_list": "https://www.byond.com/games/exadv1/spacestation13",
           "status": "online",
           "servers": 87,
           "last_seen": "2026-12-21",
@@ -10484,7 +10528,8 @@
             "type": "http",
             "url": "https://api.kag2d.com/v1/game/thd/kag/servers?filters=%5B%7B%22field%22%3A%22current%22%2C%22op%22%3A%22eq%22%2C%22value%22%3Atrue%7D%5D",
             "jq": ".serverList | length",
-            "label": "Server list"
+            "label": "Server list",
+            "details": ".serverList[] | [\"\\(.IPv4Address):\\(.port)\", .name, .maxPlayers, null, .build]"
           },
           "official": true,
           "website": "https://kag2d.com/",
@@ -10505,6 +10550,7 @@
             "type": "http",
             "url": "https://brokeprotocol.com/servers.json",
             "jq": "length",
+            "details": ".[] | [\"\\(.IP):\\(.Port)\", (.Name | gsub(\"&[0-9a-fk-or]\"; \"\")), .PlayerLimit, null, .Version]",
             "label": "Server list"
           },
           "official": true,
@@ -10548,7 +10594,8 @@
             "type": "http",
             "url": "http://master.megaglest.org/showServersForGlest.php",
             "pattern": "^v[0-9]",
-            "label": "Master server"
+            "label": "Master server",
+            "details": "lines | split(\"|\") | select(length > 12 and (.[4] | test(\"^[0-9.]+$\")) and (.[11] | test(\"^[0-9]+$\"))) | [\"\\(.[4]):\\(.[11])\", .[3], .[8], null, .[0]]"
           },
           "official": true,
           "website": "https://megaglest.org/",
@@ -10569,7 +10616,8 @@
             "type": "http",
             "url": "https://ds.ms.srb2.org/MS/0/servers",
             "pattern": "^[0-9]{1,3}(\\.[0-9]{1,3}){3} [0-9]+",
-            "label": "Master server"
+            "label": "Master server",
+            "details": "lines | capture(\"^(?<ip>[0-9.]+) (?<p>[0-9]+) (?<n>[^ ]*)( (?<v>[^ ]+))?\")? | [\"\\(.ip):\\(.p)\", (.n | urld), null, null, .v]"
           },
           "official": true,
           "website": "https://www.srb2.org/",
@@ -10585,7 +10633,8 @@
             "type": "http",
             "url": "https://ms.weissblatt.cc/api/srb2http/servers",
             "pattern": "^[0-9]{1,3}(\\.[0-9]{1,3}){3} [0-9]+",
-            "label": "Weissblatt"
+            "label": "Weissblatt",
+            "details": "lines | capture(\"^(?<ip>[0-9.]+) (?<p>[0-9]+) (?<n>[^ ]*)( (?<v>[^ ]+))?\")? | [\"\\(.ip):\\(.p)\", (.n | urld), null, null, .v]"
           },
           "official": false,
           "website": "https://www.srb2.org/",
@@ -10606,7 +10655,8 @@
             "type": "http",
             "url": "https://ms.kartkrew.org/ms/api/games/SRB2Kart/7/servers?v=2",
             "pattern": "^[0-9]{1,3}(\\.[0-9]{1,3}){3} [0-9]+",
-            "label": "Kart Krew"
+            "label": "Kart Krew",
+            "details": "lines | capture(\"^(?<ip>[0-9.]+) (?<p>[0-9]+) (?<n>[^ ]*)( (?<v>[^ ]+))?\")? | [\"\\(.ip):\\(.p)\", (.n | urld), null, null, .v]"
           },
           "official": true,
           "website": "https://www.kartkrew.org/",
@@ -10627,7 +10677,8 @@
             "type": "http",
             "url": "https://ms.kartkrew.org/ms/api/games/RingRacers/4/servers?v=2",
             "pattern": "^[0-9]{1,3}(\\.[0-9]{1,3}){3} [0-9]+",
-            "label": "Kart Krew"
+            "label": "Kart Krew",
+            "details": "lines | capture(\"^(?<ip>[0-9.]+) (?<p>[0-9]+) (?<n>[^ ]*)( (?<v>[^ ]+))?\")? | [\"\\(.ip):\\(.p)\", (.n | urld), null, null, .v]"
           },
           "official": true,
           "website": "https://www.kartkrew.org/",
@@ -10649,7 +10700,8 @@
             "url": "https://publist.mumble.info/v1/list",
             "pattern": "<server ",
             "post": true,
-            "label": "Public list"
+            "label": "Public list",
+            "details": "scan(\"<server [^>]*>\") | [((attr(\"ip\") // \"\") + \":\" + (attr(\"port\") // \"\")), attr(\"name\")]"
           },
           "official": true,
           "website": "https://www.mumble.info/",
@@ -10668,9 +10720,13 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://cdn2.arkdedicated.com/servers/asa/officialserverlist.json",
-            "jq": "length",
-            "label": "Official servers"
+            "url": [
+              "https://cdn2.arkdedicated.com/servers/asa/officialserverlist.json",
+              "https://cdn2.arkdedicated.com/servers/asa/unofficialserverlist.json"
+            ],
+            "pattern": "\"IP\": *\"[0-9]",
+            "label": "Server lists",
+            "details": ".[] | select((.IP // \"\") != \"\") | [\"\\(.IP):\\(.Port)\", .Name, .MaxPlayers]"
           },
           "official": true,
           "website": "https://survivetheark.com/",
@@ -10713,7 +10769,8 @@
             "type": "http",
             "url": "https://savagedrx.com/api/server/online",
             "jq": "length",
-            "label": "Savage DRX"
+            "label": "Savage DRX",
+            "details": ".[] | [\"\\(.host_name):\\(.port)\", (.display_name | gsub(\"\\\\^([0-9]{3}|[a-z])\"; \"\")), .max_player_count, null, .version]"
           },
           "official": false,
           "website": "https://savagedrx.com/",
@@ -10740,7 +10797,8 @@
               "https://lobby-v2-cdn.klei.com/ap-east-1-Steam.json.gz"
             ],
             "pattern": "\"__rowId\"",
-            "label": "Klei lobby"
+            "label": "Klei lobby",
+            "details": ".GET[]? | [\"\\(.__addr):\\(.port)\", .name, .maxconnections, null, (.v | tostring)]"
           },
           "official": true,
           "website": "https://www.klei.com/games/dont-starve-together",
@@ -10843,6 +10901,22 @@
       ]
     },
     {
+      "name": "Abiotic Factor",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 427410,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
       "name": "Action: Source",
       "masters": [
         {
@@ -10872,7 +10946,8 @@
             "type": "http",
             "url": "https://api.truckersmp.com/v2/servers",
             "jq": "[.response[] | select(.game == \"ATS\" and .online)] | length",
-            "label": "TruckersMP"
+            "label": "TruckersMP",
+            "details": ".response[] | select(.game == \"ATS\" and .online) | [\"\\(.ip):\\(.port)\", .name, .maxplayers]"
           },
           "official": false,
           "website": "https://truckersmp.com/",
@@ -11348,7 +11423,8 @@
             "type": "http",
             "url": "https://api.truckersmp.com/v2/servers",
             "jq": "[.response[] | select(.game == \"ETS2\" and .online)] | length",
-            "label": "TruckersMP"
+            "label": "TruckersMP",
+            "details": ".response[] | select(.game == \"ETS2\" and .online) | [\"\\(.ip):\\(.port)\", .name, .maxplayers]"
           },
           "official": false,
           "website": "https://truckersmp.com/",
@@ -11411,6 +11487,22 @@
           "servers": 5550,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "Ground Branch",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 16900,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
         }
       ]
     },
@@ -11495,6 +11587,22 @@
       ]
     },
     {
+      "name": "Hell Let Loose",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 686810,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
       "name": "HumanitZ",
       "masters": [
         {
@@ -11511,6 +11619,22 @@
           "servers": 1,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "Icarus",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 1149460,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
         }
       ]
     },
@@ -11635,6 +11759,38 @@
       ]
     },
     {
+      "name": "Mordhau",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 629760,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
+      "name": "Myth of Empires",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 1371580,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
       "name": "Natural Selection 2",
       "masters": [
         {
@@ -11711,6 +11867,45 @@
           "servers": 7,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "Operation: Harsh Doorstop",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 736590,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
+      "name": "Palworld",
+      "masters": [
+        {
+          "host": "api.palworldgame.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": [
+              "https://api.palworldgame.com/server/list?platform=steam&page={page}",
+              "https://api.palworldgame.com/server/list?platform=xbox&page={page}"
+            ],
+            "next": ".is_next_page",
+            "jq": "[., inputs | .server_list[] | \"\\(.address):\\(.port)\"] | unique | length",
+            "label": "Community servers",
+            "listing": false,
+            "details": ".server_list[] | [\"\\(.address):\\(.port)\", .name, .max_players, null, .version]"
+          },
+          "official": true,
+          "website": "https://www.pocketpair.jp/palworld"
         }
       ]
     },

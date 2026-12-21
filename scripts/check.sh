@@ -6,8 +6,12 @@ today="$(date -u +%F)"
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 min_interval="${MASTER_MIN_INTERVAL:-10}"
 retry_delay="${MASTER_RETRY_DELAY:-30}"
+silent_limit=3
+user_agent="Master-Server-List checker (+https://github.com/dgibbs64/Master-Server-List)"
 workers="${MASTER_WORKERS:-16}"
 recheck="${MASTER_RECHECK:-}"
+page_gap="${MASTER_PAGE_GAP:-1}"
+page_retry="${MASTER_PAGE_RETRY:-20}"
 relay_url="${RELAY_URL:-https://ismygameserver.online}"
 [[ "${workers}" =~ ^[1-9][0-9]{0,2}$ ]] || {
 	echo "MASTER_WORKERS must be a whole number from 1 to 999" >&2
@@ -75,11 +79,11 @@ addresses_getservers() {
 }
 
 addresses_packed() {
-	reply_bytes | awk -v hlen="$1" '{ b[NR] = $1 } END {
+	reply_bytes | awk -v hlen="$1" -v le="${2:-}" '{ b[NR] = $1 } END {
 		i = 1 + hlen
 		while (i + 5 <= NR) {
 			if (b[i] == 255 && b[i + 1] == 255 && b[i + 2] == 255 && b[i + 3] == 255) { i += hlen; continue }
-			printf "%d.%d.%d.%d:%d\n", b[i], b[i+1], b[i+2], b[i+3], b[i+4] * 256 + b[i+5]
+			printf "%d.%d.%d.%d:%d\n", b[i], b[i+1], b[i+2], b[i+3], le ? b[i+5] * 256 + b[i+4] : b[i+4] * 256 + b[i+5]
 			i += 6
 		}
 	}'
@@ -93,12 +97,53 @@ addresses_jj2() {
 	awk '/^[0-9.]+:[0-9]+ / { print $1 }' "${reply}"
 }
 
-addresses_http() {
+info_jj2() {
+	awk '/^[0-9.]+:[0-9]+ / {
+		sub(/\r$/, "")
+		max = ""
+		name = ""
+		if (match($0, /\[[0-9]+\/[0-9]+\] /)) {
+			max = substr($0, RSTART + 1, RLENGTH - 3)
+			sub(/^[0-9]+\//, "", max)
+			name = substr($0, RSTART + RLENGTH)
+		}
+		print $1 "\t" name "\t" max "\t\t" $5
+	}' "${reply}"
+}
+
+details_http() {
+	local program
+	program="$(cat "${here}/details.jq") (${details:-generic}) | row"
 	if jq -e . "${reply}" >/dev/null 2>&1; then
-		jq -r -f "${here}/addresses.jq" "${reply}"
+		jq -r "${program}" "${reply}"
+	elif [[ -n "${details}" ]]; then
+		jq -Rrs "${program}" "${reply}"
 	else
 		{ grep -aoE '[0-9]{1,3}(\.[0-9]{1,3}){3}(:|[[:blank:]]+)[0-9]{1,5}' "${reply}" || true; } | sed -E 's/[[:blank:]]+/:/'
 	fi
+}
+
+save_http() {
+	[[ -n "${addrfile:-}" ]] || return 0
+	{ details_http 2>/dev/null || true; } | awk -F '\t' '$1 ~ /^[a-z0-9.-]+:[0-9]+$/' | sort -t $'\t' -k1,1 -u >"${collected}"
+	cut -f1 "${collected}" >"${addrfile}"
+	awk -F '\t' '$2 != "" || $3 != "" || $4 != "" || $5 != ""' "${collected}" >"${addrfile%.txt}.info"
+	[[ -s "${addrfile%.txt}.info" ]] || rm -f "${addrfile%.txt}.info"
+}
+
+clean_info() {
+	jq -Rr 'split("\t") | select((.[0] // "") != "") | [.[0], ((.[1] // "") | gsub("[[:cntrl:]]"; " ") | gsub("^ +| +$"; "") | .[0:100]), ((.[2] // "") | if test("^[0-9]+$") then . else "" end), ((.[3] // "") | if test("^[0-9]+$") then . else "" end), ((.[4] // "") | gsub("[[:cntrl:]]"; "") | .[0:40])] | join("\t")' | sort -t $'\t' -k1,1 -u
+}
+
+save_info() {
+	[[ -n "${addrfile:-}" ]] || return 0
+	"$@" | clean_info >"${addrfile%.txt}.info" || true
+}
+
+tidy_info() {
+	local info="${addrfile%.txt}.info"
+	[[ -n "${addrfile:-}" && -s "${info}" ]] || return 0
+	clean_info <"${info}" >"${info}.tmp" && mv "${info}.tmp" "${info}"
 }
 
 save_addresses() {
@@ -120,6 +165,37 @@ count_zandronum() {
 	}'
 }
 
+addresses_zandronum() {
+	reply_bytes | awk '{ b[NR] = $1 } END {
+		i = 1
+		while (i <= NR) {
+			if (b[i] == 255 && b[i + 1] == 6 && b[i + 2] == 0 && b[i + 3] == 0 && b[i + 4] == 0 && b[i + 6] == 8) {
+				i += 7
+				while (i <= NR && b[i] != 0) {
+					n = b[i]
+					for (k = 0; k < n && i + 6 + k * 2 <= NR; k++) printf "%d.%d.%d.%d:%d\n", b[i + 1], b[i + 2], b[i + 3], b[i + 4], b[i + 5 + k * 2] + b[i + 6 + k * 2] * 256
+					i += 1 + 4 + n * 2
+				}
+			}
+			i++
+		}
+	}'
+}
+
+addresses_odamex() {
+	reply_bytes | awk '{ b[NR] = $1 } END {
+		n = b[5] + b[6] * 256
+		for (k = 0; k < n && 12 + k * 6 <= NR; k++) {
+			p = 7 + k * 6
+			printf "%d.%d.%d.%d:%d\n", b[p], b[p + 1], b[p + 2], b[p + 3], b[p + 4] + b[p + 5] * 256
+		}
+	}'
+}
+
+addresses_chocolatedoom() {
+	tail -c +3 "${reply}" | tr '\0' '\n' | grep -aE '^[0-9]{1,3}(\.[0-9]{1,3}){3}:[0-9]{1,5}$' || true
+}
+
 count_odamex() {
 	reply_bytes | awk 'NR == 5 { lo = $1 } NR == 6 { hi = $1 } END { print lo + hi * 256 }'
 }
@@ -138,6 +214,36 @@ addresses_mta() {
 			p += len
 		}
 	}'
+}
+
+info_mta() {
+	reply_bytes | LC_ALL=C awk '
+		function text(o, end, s, j) {
+			s = ""
+			for (j = 1; j <= b[o] && o + j < end; j++) s = s sprintf("%c", b[o + j])
+			return s
+		}
+		{ b[NR] = $1 }
+		END {
+			flags = b[5] * 16777216 + b[6] * 65536 + b[7] * 256 + b[8]
+			p = 17
+			while (p + 7 <= NR) {
+				len = b[p] * 256 + b[p + 1]
+				if (len < 8 || p + len - 1 > NR) exit
+				end = p + len
+				o = p + 8
+				max = name = version = ""
+				if (int(flags / 4) % 2) o += 2
+				if (int(flags / 8) % 2) { max = b[o] * 256 + b[o + 1]; o += 2 }
+				if (int(flags / 16) % 2) o += 1 + b[o]
+				if (int(flags / 32) % 2) { name = text(o, end); o += 1 + b[o] }
+				if (int(flags / 64) % 2) o += 1 + b[o]
+				if (int(flags / 128) % 2) o += 1 + b[o]
+				if (int(flags / 256) % 2 && o < end) version = text(o, end)
+				printf "%d.%d.%d.%d:%d\t%s\t%s\t\t%s\n", b[p + 5], b[p + 4], b[p + 3], b[p + 2], b[p + 6] * 256 + b[p + 7], name, max, version
+				p += len
+			}
+		}'
 }
 
 addresses_tribes1() {
@@ -170,11 +276,36 @@ addresses_tribes1() {
 	}'
 }
 
+fetch_pages() {
+	local template="$1" next="$2" number try body more
+	body="$(mktemp)"
+	for ((number = 1; number <= 500; number++)); do
+		for try in 1 2 3 4; do
+			if curl -fsSL --compressed --max-time 25 -A "${user_agent}" -o "${body}" "${template//\{page\}/${number}}" 2>/dev/null; then break; fi
+			if ((try == 4)); then
+				rm -f "${body}"
+				return 1
+			fi
+			sleep "${page_retry}"
+		done
+		cat "${body}" >>"${reply}"
+		more="$(jq -r "${next}" "${body}" 2>/dev/null)" || more=""
+		if [[ "${more}" != true ]]; then
+			rm -f "${body}"
+			[[ "${more}" == false ]]
+			return
+		fi
+		sleep "${page_gap}"
+	done
+	rm -f "${body}"
+	return 1
+}
+
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" token replied version
-	local -a versions
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" next="${19:-}" accept="${20:-}" token replied version try saved
+	local -a versions unanswered
 	if [[ "${relay}" == true ]]; then
-		if ! curl -fsS --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
+		if ! curl -fsS --max-time 25 -A "${user_agent}" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
 			! jq -e '(.status | IN("online", "no-response")) and (.servers | type == "array")' "${reply}" >/dev/null 2>&1; then
 			echo "skip||relay-unavailable"
 		elif [[ "$(jq -r '.status' "${reply}")" == online ]]; then
@@ -199,6 +330,7 @@ probe_once() {
 		timeout 8 bash -c 'exec 3<>"/dev/tcp/$1/$2" && cat <&3' _ "${host}" "${port}" >"${reply}" 2>/dev/null || true
 		if [[ -s "${reply}" ]]; then
 			save_addresses addresses_jj2
+			save_info info_jj2
 			echo "online|$(grep -cE '^[0-9.]+:[0-9]+ ' "${reply}" || true)"
 		fi
 		;;
@@ -214,7 +346,7 @@ probe_once() {
 		;;
 	http)
 		if [[ -n "${token_url}" ]]; then
-			if ! token="$(curl -fsSL --max-time 25 -A "Master-Server-List checker" "${token_url}" 2>/dev/null | jq -r '.token // empty | @uri' 2>/dev/null)" || [[ -z "${token}" ]]; then
+			if ! token="$(curl -fsSL --max-time 25 -A "${user_agent}" "${token_url}" 2>/dev/null | jq -r '.token // empty | @uri' 2>/dev/null)" || [[ -z "${token}" ]]; then
 				echo "no-response||token-failed"
 				return 0
 			fi
@@ -223,13 +355,25 @@ probe_once() {
 		read -ra pages <<<"${url}"
 		method=()
 		[[ "${post}" == true ]] && method=(--data "")
+		[[ -n "${accept}" ]] && method+=(-H "Accept: ${accept}")
 		fetched=true
 		: >"${reply}"
 		for page in "${pages[@]}"; do
-			if ! curl -fsSL --compressed --max-time 25 -A "Master-Server-List checker" "${method[@]}" "${page}" >>"${reply}" 2>/dev/null; then
+			if [[ "${page}" == *"{page}"* ]]; then
+				fetch_pages "${page}" "${next}" && continue
 				fetched=false
 				break
 			fi
+			saved="${work}/$(printf '%s' "${post}|${accept}|${page}" | sha1sum | cut -c1-16).body"
+			if [[ ! -e "${saved}" ]]; then
+				if ! curl -fsSL --compressed --max-time 25 -A "${user_agent}" "${method[@]}" "${page}" >"${saved}.part" 2>/dev/null; then
+					rm -f "${saved}.part"
+					fetched=false
+					break
+				fi
+				mv "${saved}.part" "${saved}"
+			fi
+			cat "${saved}" >>"${reply}"
 		done
 		if [[ "${fetched}" == true ]]; then
 			if [[ -n "${blocked}" ]] && grep -aqE "${blocked}" "${reply}"; then
@@ -243,20 +387,25 @@ probe_once() {
 				count="$({ grep -aoE "${pattern}" "${reply}" || true; } | wc -l)"
 			fi
 			[[ "${count}" =~ ^[0-9]+$ ]] || count=""
-			save_addresses addresses_http
+			save_http
 			echo "online|${count}"
 		fi
 		;;
 	fivem)
-		if curl -fsSL --max-time 120 -A "Master-Server-List checker" "${url}" -o "${reply}" 2>/dev/null &&
-			count="$("${here}/frame-count" <"${reply}")"; then
+		if curl -fsSL --max-time 120 -A "${user_agent}" "${url}" -o "${reply}" 2>/dev/null &&
+			count="$("${here}/frame-count" "${addrfile:-}" "${addrfile:+${collected}}" <"${reply}")"; then
+			if [[ -n "${addrfile:-}" ]]; then
+				sort -u -o "${addrfile}" "${addrfile}"
+				sort -t $'\t' -k1,1 -u "${collected}" >"${addrfile%.txt}.info"
+			fi
 			echo "online|${count}"
 		fi
 		;;
 	mta)
-		if curl -fsSL --max-time 25 -A "Master-Server-List checker" "${url}" -o "${reply}" 2>/dev/null &&
+		if curl -fsSL --max-time 25 -A "${user_agent}" "${url}" -o "${reply}" 2>/dev/null &&
 			[[ "$(od -An -N4 -tu1 "${reply}" | tr -s ' ')" == " 0 0 0 2" ]]; then
 			save_addresses addresses_mta
+			save_info info_mta
 			echo "online|$(addresses_mta | wc -l)"
 		fi
 		;;
@@ -276,7 +425,8 @@ probe_once() {
 		fi
 		;;
 	enctypex)
-		if count="$(timeout 30 "${ENCTYPEX:-${here}/enctypex}" "${host}" "${port}" "${gamename}" "${key}" "${addrfile:-}" 2>/dev/null)"; then
+		if count="$(timeout 30 "${ENCTYPEX:-${here}/enctypex}" "${host}" "${port}" "${gamename}" "${key}" "${addrfile:-}" "${addrfile:+${addrfile%.txt}.info}" 2>/dev/null)"; then
+			tidy_info
 			echo "online|${count}"
 		else
 			rc=$?
@@ -287,14 +437,23 @@ probe_once() {
 		replied=false
 		: >"${collected}"
 		read -ra versions <<<"${protocol}"
-		for version in "${versions[@]}"; do
-			udp_query "${host}" "${port}" "\xff\xff\xff\xffgetservers ${game:+${game} }${version} full empty" || continue
-			replied=true
-			addresses_getservers >>"${collected}"
+		for try in 1 2 3; do
+			unanswered=()
+			for version in "${versions[@]}"; do
+				if udp_query "${host}" "${port}" "\xff\xff\xff\xffgetservers ${game:+${game} }${version} full empty"; then
+					replied=true
+					addresses_getservers >>"${collected}"
+				else
+					unanswered+=("${version}")
+				fi
+			done
+			versions=("${unanswered[@]}")
+			if [[ "${replied}" == false ]] || ((${#versions[@]} == 0 || try == 3)); then break; fi
+			sleep "${min_interval}"
 		done
 		if [[ "${replied}" == true ]]; then
 			save_addresses cat "${collected}"
-			echo "online|$(sort -u "${collected}" | grep -c . || true)"
+			echo "online|$(sort -u "${collected}" | grep -c . || true)$( ((${#versions[@]})) && echo "|partial-count")"
 		fi
 		;;
 	q2query)
@@ -304,16 +463,16 @@ probe_once() {
 		udp_query "${host}" "${port}" "c\n" && save_addresses addresses_packed 6 && echo "online|$(count_packed 6)"
 		;;
 	idtech4)
-		udp_query "${host}" "${port}" "\xff\xffgetServers\x00$(int32le "${protocol}")\x00\x00\x00\x00" && save_addresses addresses_packed 10 && echo "online|$(count_packed 10)"
+		udp_query "${host}" "${port}" "\xff\xffgetServers\x00$(int32le "${protocol}")\x00\x00\x00\x00" && save_addresses addresses_packed 10 le && echo "online|$(count_packed 10)"
 		;;
 	zandronum)
-		udp_query "${host}" "${port}" "\xff\x7c\x5d\x56\x00\x02\x00" && echo "online|$(count_zandronum)"
+		udp_query "${host}" "${port}" "\xff\x7c\x5d\x56\x00\x02\x00" && save_addresses addresses_zandronum && echo "online|$(count_zandronum)"
 		;;
 	odamex)
-		udp_query "${host}" "${port}" "\xa3\xdb\x0b\x00" && echo "online|$(count_odamex)"
+		udp_query "${host}" "${port}" "\xa3\xdb\x0b\x00" && save_addresses addresses_odamex && echo "online|$(count_odamex)"
 		;;
 	chocolatedoom)
-		udp_query "${host}" "${port}" "\x00\x02" && echo "online|$(count_chocolatedoom)"
+		udp_query "${host}" "${port}" "\x00\x02" && save_addresses addresses_chocolatedoom && echo "online|$(count_chocolatedoom)"
 		;;
 	tribes1)
 		udp_query "${host}" "${port}" "\x10\x03\xff\x00\x01\x02" && save_addresses addresses_tribes1 && echo "online|$(addresses_tribes1 | sort -u | wc -l)"
@@ -321,10 +480,11 @@ probe_once() {
 	ut2004)
 		: >"${collected}"
 		rc=0
-		timeout 60 "${UT2004_LIST:-${here}/ut2004-list}" "${host}" "${port}" "${collected}" >/dev/null || rc=$?
+		timeout 60 "${UT2004_LIST:-${here}/ut2004-list}" "${host}" "${port}" "${collected}" "${addrfile:+${addrfile%.txt}.info}" >/dev/null || rc=$?
 		case "${rc}" in
 		0)
 			save_addresses cat "${collected}"
+			tidy_info
 			echo "online|$(sort -u "${collected}" | grep -c . || true)"
 			;;
 		2) echo "no-response||connection-failed" ;;
@@ -338,7 +498,7 @@ probe_once() {
 			echo "skip||no-api-key"
 		else
 			rc=0
-			count="$(timeout 600 "${here}/steam-list.sh" "${appid}" "${addrfile:-}")" || rc=$?
+			count="$(timeout 600 "${here}/steam-list.sh" "${appid}" "${addrfile:-}" "${addrfile:+${addrfile%.txt}.info}")" || rc=$?
 			case "${rc}" in
 			0) echo "online|${count}" ;;
 			3) echo "online|${count}|partial-count" ;;
@@ -365,9 +525,9 @@ probe() {
 }
 
 check_group() {
-	local queue_file="$1" result_file="$2" gap="$3" budget="$4" attempt entry host endpoint cached due addrfile status servers error pause earliest
-	local -a pending queue waiting fields
-	local -A retry_after=() transport_down=() address_indexed=() probed=()
+	local queue_file="$1" result_file="$2" gap="$3" budget="$4" attempt entry host endpoint cached cached_error streak due addrfile status servers error pause earliest
+	local -a pending queue waiting fields unprobed retried
+	local -A retry_after=() transport_down=() address_indexed=() probed=() answered=() silent_streak=()
 	local next_query=0
 	reply="$(mktemp)"
 	collected="$(mktemp)"
@@ -377,17 +537,19 @@ check_group() {
 		queue=("${pending[@]}")
 		pending=()
 		transport_down=()
+		silent_streak=()
 		while ((${#queue[@]})); do
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post, .details, .next, .accept) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false
-				if [[ ("${fields[1]}" == gamespy || "${fields[1]}" == tcp) && -n "${transport_down[${endpoint}]:-}" ]]; then
-					# A refused connection is shared by every game on this endpoint.
-					status=no-response servers="" error=connection-failed cached=true
+				cached_error="${transport_down[${endpoint}]:-}"
+				if [[ "${fields[1]}" =~ ^(gamespy|enctypex|tcp)$ && -n "${cached_error}" ]]; then
+					# A refused or silent connection is shared by every game on this endpoint.
+					status=no-response servers="" error="${cached_error}" cached=true
 				elif [[ "${budget}" == 0 ]]; then
 					status=skip servers="" error=budget-spent
 				else
@@ -401,7 +563,7 @@ check_group() {
 					addrfile=""
 					if [[ -n "${ADDRESS_DIR:-}" ]] && [[ "$(jq -r '.[1].addresses' <<<"${entry}")" != false ]]; then
 						addrfile="${ADDRESS_DIR}/$(printf '%s' "${entry}" | sha1sum | cut -c1-16).txt"
-						rm -f "${addrfile}"
+						rm -f "${addrfile}" "${addrfile%.txt}.info"
 						if [[ -z "${address_indexed[${entry}]:-}" ]]; then
 							printf '%s\t%s\n' "${entry}" "${addrfile}" >>"${ADDRESS_DIR}/index.tsv"
 							address_indexed["${entry}"]=1
@@ -411,7 +573,18 @@ check_group() {
 					[[ "${status}" == skip ]] || next_query=$((SECONDS + gap))
 					if [[ -n "${budget}" && "${status}" != skip ]]; then budget=$((budget - 1)); fi
 					probed["${entry}"]=1
-					if [[ "${error}" == connection-failed ]]; then transport_down["${endpoint}"]=1; fi
+					if [[ "${error}" == connection-failed ]]; then
+						transport_down["${endpoint}"]=connection-failed
+					elif [[ "${error}" == timeout || "${error}" == challenge-incomplete ]]; then
+						streak=$((${silent_streak[${endpoint}]:-0} + 1))
+						silent_streak["${endpoint}"]="${streak}"
+						if [[ -z "${answered[${endpoint}]:-}" ]] && ((streak >= silent_limit)); then
+							transport_down["${endpoint}"]="${error}"
+						fi
+					else
+						silent_streak["${endpoint}"]=0
+						if [[ "${status}" == online ]]; then answered["${endpoint}"]=1; fi
+					fi
 				fi
 				printf '%-12s %6s  %s %s %s attempt=%s/3%s%s\n' "${status}" "${servers}" "${host}" "${fields[1]}" "${fields[5]}" "${attempt}" "${error:+ reason=${error}}" "$(if [[ "${cached}" == true ]]; then printf ' cached-endpoint-failure'; fi)" >&2
 				[[ "${error}" == budget-spent && -n "${probed[${entry}]:-}" ]] || jq -nc --arg k "${entry}" --arg s "${status}" --arg n "${servers}" --arg e "${error}" '{($k): {status: $s, servers: (if $n == "" then null else ($n | tonumber) end), error: $e}}' >>"${result_file}"
@@ -428,6 +601,12 @@ check_group() {
 			fi
 		done
 		((${#pending[@]})) || break
+		unprobed=()
+		retried=()
+		for entry in "${pending[@]}"; do
+			if [[ -n "${probed[${entry}]:-}" ]]; then retried+=("${entry}"); else unprobed+=("${entry}"); fi
+		done
+		pending=("${unprobed[@]}" "${retried[@]}")
 	done
 	rm -f "${reply}" "${collected}"
 	: >"${queue_file%.queue}.done"
@@ -481,7 +660,7 @@ while IFS= read -r queue_file; do
 done <"${work}/order"
 find "${work}" -name '*.result' -exec cat {} + | jq -s 'add // {}' >"${work}/results.json"
 
-jq --slurpfile results "${work}/results.json" --arg today "${today}" '
+jq --slurpfile results "${work}/results.json" --arg today "${today}" --arg full_since "$(date -u -d "${today} -14 days" +%F)" '
 	.checked = $today
 	| .games[].masters[] |= (
 		$results[0][[.host, .probe] | tojson] as $r
@@ -489,7 +668,9 @@ jq --slurpfile results "${work}/results.json" --arg today "${today}" '
 		(.last_checked == $today) as $again
 		| (.status == "no-response" or .status == "no-dns") as $was_down
 		| .status = $r.status
-		| .servers = (if .probe.count == false then null else $r.servers end)
+		| ($r.error == "partial-count" and .last_full_count != null and .last_full_count > $full_since and (.servers // 0) > ($r.servers // 0)) as $keep_count
+		| .servers = (if .probe.count == false then null elif $keep_count then .servers else $r.servers end)
+		| if $r.status == "online" and $r.error == "" and .probe.count != false and ((.probe.protocol | type) == "array" or .probe.type == "steam") then .last_full_count = $today else . end
 		| if $r.error != "" then .check_error = $r.error else del(.check_error) end
 		| if .status == "no-response" or .status == "no-dns" then
 			.failed_checks = ([(if $again then (.failed_checks // 1) else (.failed_checks // (if $was_down then 1 else 0 end)) + 1 end), 3] | min)
