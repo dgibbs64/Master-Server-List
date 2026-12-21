@@ -7,11 +7,13 @@ out="${3:-browser}"
 state_in="${BROWSER_STATE_IN:-}"
 state_out="${BROWSER_STATE_OUT:-}"
 retain_days="${BROWSER_RETAIN_DAYS:-30}"
+show_days="${BROWSER_SHOW_DAYS:-3}"
 work="$(mktemp -d)"
 trap 'rm -rf "${work}"' EXIT
 checked="$(jq -r '.checked // empty' "${servers}")"
 today="${checked:-$(date -u +%F)}"
 cutoff="$(date -u -d "${today} -${retain_days} days" +%F)"
+showcut="$(date -u -d "${today} -${show_days} days" +%F)"
 : >"${work}/state.prev"
 if [[ -s "${state_in}" ]]; then
 	if gzip -t "${state_in}" 2>/dev/null; then
@@ -41,7 +43,19 @@ done < <(jq -r --argjson index "${index}" '
 rm -rf "${out}.tmp"
 mkdir -p "${out}.tmp" "${work}/games"
 touch "${work}/rows.tsv"
-awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v prev="${work}/state.prev" -v next_state="${work}/state.next" '
+awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v showcut="${showcut}" -v prev="${work}/state.prev" -v next_state="${work}/state.next" '
+	function midx(g, m, gm) {
+		gm = g SUBSEP m
+		if (!(gm in mi)) { mi[gm] = mcount[g]++; mlist[g] = mlist[g] m "\n" }
+		return mi[gm]
+	}
+	function addto(list, item) {
+		return index("," list ",", "," item ",") ? list : list (list == "" ? "" : ",") item
+	}
+	function emit(g, line) {
+		if (!(g in file)) { file[g] = d "/" (++files) ".tsv"; print g > (d "/" files ".name") }
+		print line > file[g]
+	}
 	BEGIN {
 		while ((getline line < prev) > 0) {
 			split(line, f, "\t")
@@ -49,6 +63,11 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v pr
 			pk = f[1] SUBSEP f[2]
 			first[pk] = f[3]
 			last[pk] = f[4]
+			pline[pk] = line
+			pname[pk] = f[5]
+			pmax[pk] = f[6]
+			pver[pk] = f[7]
+			psock[pk] = f[8]
 		}
 		printf "" > next_state
 	}
@@ -59,26 +78,33 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v pr
 		if (max[k] == "" && $4 ~ /^[0-9]+$/) max[k] = $4
 		if (port[k] == "" && $5 ~ /^[0-9]+$/) port[k] = $5
 		if (ver[k] == "" && $6 != "") ver[k] = $6
-		gm = $1 SUBSEP $7
-		if (!(gm in mi)) { mi[gm] = mcount[$1]++; mlist[$1] = mlist[$1] $7 "\n" }
-		if (index("," ml[k] ",", "," mi[gm] ",") == 0) ml[k] = ml[k] (ml[k] == "" ? "" : ",") mi[gm]
+		ml[k] = addto(ml[k], midx($1, $7))
+		sock[k] = addto(sock[k], $7)
 	}
 	END {
 		for (i = 1; i <= n; i++) {
 			k = order[i]
-			if (!(game[k] in file)) { file[game[k]] = d "/" (++files) ".tsv"; print game[k] > (d "/" files ".name"); printf "%s", mlist[game[k]] > (d "/" files ".masters") }
 			a = addr[k]
 			if (port[k] != "") sub(/:[0-9]+$/, ":" port[k], a)
 			sk = game[k] SUBSEP a
 			since = (sk in first && first[sk] != "") ? first[sk] : today
-			if (!(sk in listed)) { listed[sk] = 1; print game[k] "\t" a "\t" since "\t" today > next_state }
-			print a "\t" name[k] "\t" max[k] "\t" ml[k] "\t" ver[k] "\t" since > file[game[k]]
+			if (!(sk in listed)) { listed[sk] = 1; print game[k] "\t" a "\t" since "\t" today "\t" name[k] "\t" max[k] "\t" ver[k] "\t" sock[k] > next_state }
+			emit(game[k], a "\t" name[k] "\t" max[k] "\t" ml[k] "\t" ver[k] "\t" since "\t" today)
 		}
 		for (pk in first) {
-			if (!(pk in listed) && last[pk] >= cutoff) {
-				split(pk, parts, SUBSEP)
-				print parts[1] "\t" parts[2] "\t" first[pk] "\t" last[pk] > next_state
-			}
+			if ((pk in listed) || last[pk] < cutoff) continue
+			print pline[pk] > next_state
+			if (last[pk] < showcut || psock[pk] == "") continue
+			split(pk, parts, SUBSEP)
+			m = ""
+			c = split(psock[pk], socks, ",")
+			for (j = 1; j <= c; j++) m = addto(m, midx(parts[1], socks[j]))
+			emit(parts[1], parts[2] "\t" pname[pk] "\t" pmax[pk] "\t" m "\t" pver[pk] "\t" first[pk] "\t" last[pk])
+		}
+		for (g in file) {
+			mf = file[g]
+			sub(/\.tsv$/, ".masters", mf)
+			printf "%s", mlist[g] > mf
 		}
 	}
 ' "${work}/rows.tsv"
@@ -87,7 +113,7 @@ for list in "${work}"/games/*.tsv; do
 	[[ -e "${list}" ]] || continue
 	name="$(cat "${list%.tsv}.name")"
 	jq -Rnc --arg name "${name}" --arg checked "${checked}" --rawfile masters "${list%.tsv}.masters" '
-		[inputs | split("\t") | [.[0], (if .[1] == "" then null else .[1] end), (if .[2] == "" then null else (.[2] | tonumber) end), (.[3] | split(",") | map(tonumber)), (if (.[4] // "") == "" then null else .[4] end), .[5]]]
+		[inputs | split("\t") | [.[0], (if .[1] == "" then null else .[1] end), (if .[2] == "" then null else (.[2] | tonumber) end), (.[3] | split(",") | map(tonumber)), (if (.[4] // "") == "" then null else .[4] end), .[5], .[6]]]
 		| unique_by(.[0])
 		| sort_by((.[1] == null), (.[1] // "" | ascii_downcase))
 		| {name: $name, slug: ($name | ascii_downcase | gsub("[^a-z0-9 -]"; "") | gsub(" "; "-")), checked: $checked, masters: ($masters | split("\n") | map(select(length > 0))), servers: .}
@@ -97,7 +123,7 @@ for list in "${work}"/games/*.tsv; do
 done
 
 jq -sc --arg checked "${checked}" '
-	{checked: $checked, games: (map({name, slug, servers: (.servers | length), named: ([.servers[] | select(.[1] != null)] | length)}) | sort_by(.name | ascii_downcase))}
+	{checked: $checked, games: (map({name, slug, servers: (.servers | length), named: ([.servers[] | select(.[1] != null)] | length), missing: ([.servers[] | select(.[6] != $checked)] | length)}) | sort_by(.name | ascii_downcase))}
 ' "${out}.tmp"/*.json >"${work}/index.json" 2>/dev/null || jq -nc --arg checked "${checked}" '{checked: $checked, games: []}' >"${work}/index.json"
 mv "${work}/index.json" "${out}.tmp/index.json"
 rm -rf "${out}"
