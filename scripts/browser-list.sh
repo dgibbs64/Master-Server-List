@@ -77,7 +77,7 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 		if (!(k in seen)) { seen[k] = 1; order[++n] = k; game[k] = $1; addr[k] = $2 }
 		if (name[k] == "" && $3 != "") name[k] = $3
 		if (max[k] == "" && $4 ~ /^[0-9]+$/) max[k] = $4
-		if (port[k] == "" && $5 ~ /^[0-9]+$/) port[k] = $5
+		if (port[k] == "" && $5 ~ /^[1-9][0-9]*$/) port[k] = $5
 		if (ver[k] == "" && $6 != "") ver[k] = $6
 		if ($8 == "0") silent[k] = 1
 		ml[k] = addto(ml[k], midx($1, $7))
@@ -131,7 +131,11 @@ for list in "${work}"/games/*.tsv; do
 	[[ -e "${list}" ]] || continue
 	name="$(cat "${list%.tsv}.name")"
 	jq -Rnc --arg name "${name}" --arg checked "${checked}" --rawfile masters "${list%.tsv}.masters" '
-		[inputs | split("\t") | [.[0], (if .[1] == "" then null else .[1] end), (if .[2] == "" then null else (.[2] | tonumber) end), (.[3] | split(",") | map(tonumber)), (if (.[4] // "") == "" then null else .[4] end), .[5], .[6]] + (if .[7] == "0" then [0] else [] end)]
+		def plain:
+			gsub("</?colou?r[^>]*>|<#[0-9a-f]{3,8}>"; ""; "i")
+			| if $name | test("^(Call of Duty|Quake|Multi Theft Auto|SRB2|Sonic Robo Blast)") then gsub("\\^[0-9]"; "") else . end
+			| gsub("^ +| +$"; "");
+		[inputs | split("\t") | [.[0], ((.[1] | plain) as $plain | if $plain == "" then null else $plain end), (if .[2] == "" then null else (.[2] | tonumber) end), (.[3] | split(",") | map(tonumber)), (if (.[4] // "") == "" then null else .[4] end), .[5], .[6]] + (if .[7] == "0" then [0] else [] end)]
 		| unique_by(.[0])
 		| sort_by((.[1] == null), (.[1] // "" | ascii_downcase))
 		| {name: $name, slug: ($name | ascii_downcase | gsub("[^a-z0-9 -]"; "") | gsub(" "; "-")), checked: $checked, masters: ($masters | split("\n") | map(select(length > 0))), servers: .}

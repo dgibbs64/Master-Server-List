@@ -9070,7 +9070,8 @@
           "probe": {
             "type": "http",
             "url": "https://master-ut4.timiimit.com/ut/api/matchmaking/session/matchMakingRequest",
-            "jq": "length"
+            "jq": "length",
+            "details": ".[] | [\"\\(.serverAddress):\\(.serverPort)\", (.attributes.UT_SERVERNAME_s // .ownerName), .attributes.UT_MAXPLAYERS_i]"
           },
           "official": false,
           "website": "https://ut4.timiimit.com/",
@@ -10496,6 +10497,7 @@
             "type": "http",
             "url": "https://brokeprotocol.com/servers.json",
             "jq": "length",
+            "details": ".[] | [\"\\(.IP):\\(.Port)\", (.Name | gsub(\"&[0-9a-fk-or]\"; \"\")), .PlayerLimit, null, .Version]",
             "label": "Server list"
           },
           "official": true,
