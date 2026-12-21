@@ -55,7 +55,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "entries": {
     "7 Days to Die|api.steampowered.com": [
@@ -282,6 +283,10 @@
       [
         1,
         14968
+      ],
+      [
+        1,
+        15189
       ]
     ],
     "7 Days to Die|unique": [
@@ -508,6 +513,10 @@
       [
         null,
         14968
+      ],
+      [
+        null,
+        15189
       ]
     ],
     "ARK: Survival Ascended|cdn2.arkdedicated.com": [
@@ -569,6 +578,10 @@
       [
         1,
         3003
+      ],
+      [
+        1,
+        3005
       ]
     ],
     "ARK: Survival Ascended|unique": [
@@ -630,6 +643,10 @@
       [
         null,
         3003
+      ],
+      [
+        null,
+        3005
       ]
     ],
     "ARK: Survival Evolved|api.steampowered.com": [
@@ -856,6 +873,10 @@
       [
         1,
         25152
+      ],
+      [
+        1,
+        24971
       ]
     ],
     "ARK: Survival Evolved|unique": [
@@ -1082,6 +1103,10 @@
       [
         null,
         25152
+      ],
+      [
+        null,
+        24971
       ]
     ],
     "Ace of Spades (Build and Shoot)|services.buildandshoot.com": [
@@ -1140,6 +1165,10 @@
       null,
       null,
       null,
+      [
+        1,
+        42
+      ],
       [
         1,
         42
@@ -1303,6 +1332,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        2
       ]
     ],
     "Action: Source|unique": [
@@ -1403,6 +1436,10 @@
       [
         null,
         1
+      ],
+      [
+        null,
+        2
       ],
       [
         null,
@@ -1689,6 +1726,10 @@
       [
         1,
         18
+      ],
+      [
+        1,
+        21
       ]
     ],
     "Alien Arena|master2.alienarena.org:27900": [
@@ -1915,6 +1956,10 @@
       [
         1,
         19
+      ],
+      [
+        1,
+        20
       ]
     ],
     "Alien Arena|unique": [
@@ -2141,6 +2186,10 @@
       [
         null,
         19
+      ],
+      [
+        null,
+        22
       ]
     ],
     "Aliens versus Predator 2|serverlist.avpunknown.com": [
@@ -2199,6 +2248,10 @@
       null,
       null,
       null,
+      [
+        1,
+        87
+      ],
       [
         1,
         87
@@ -2362,6 +2415,10 @@
       [
         1,
         836
+      ],
+      [
+        1,
+        846
       ]
     ],
     "American Truck Simulator|api.truckersmp.com": [
@@ -2420,6 +2477,10 @@
       null,
       null,
       null,
+      [
+        1,
+        3
+      ],
       [
         1,
         3
@@ -2583,6 +2644,10 @@
       [
         null,
         846
+      ],
+      [
+        null,
+        857
       ]
     ],
     "Arma 3|api.steampowered.com": [
@@ -2809,6 +2874,10 @@
       [
         1,
         3807
+      ],
+      [
+        1,
+        3786
       ]
     ],
     "Arma 3|unique": [
@@ -3035,6 +3104,10 @@
       [
         null,
         3807
+      ],
+      [
+        null,
+        3786
       ]
     ],
     "AssaultCube|ms.cubers.net": [
@@ -3261,6 +3334,10 @@
       [
         1,
         56
+      ],
+      [
+        1,
+        56
       ]
     ],
     "AssaultCube|unique": [
@@ -3472,7 +3549,8 @@
       [
         null,
         56
-      ]
+      ],
+      null
     ],
     "BZFlag|my.bzflag.org": [
       null,
@@ -3533,6 +3611,10 @@
       [
         1,
         274
+      ],
+      [
+        1,
+        275
       ]
     ],
     "BZFlag|unique": [
@@ -3591,6 +3673,10 @@
       null,
       null,
       null,
+      [
+        null,
+        2
+      ],
       [
         null,
         2
@@ -3754,6 +3840,10 @@
       [
         1,
         492
+      ],
+      [
+        1,
+        498
       ]
     ],
     "Barotrauma|unique": [
@@ -3914,6 +4004,10 @@
       [
         null,
         492
+      ],
+      [
+        null,
+        498
       ]
     ],
     "Base Defense|api.steampowered.com": [
@@ -4074,6 +4168,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Base Defense|unique": [
@@ -4234,6 +4332,10 @@
       [
         null,
         3
+      ],
+      [
+        null,
+        4
       ]
     ],
     "Battlefield 1942|echo-gaming.com": [
@@ -4289,6 +4391,10 @@
       null,
       null,
       null,
+      [
+        1,
+        87
+      ],
       [
         1,
         87
@@ -4530,6 +4636,10 @@
       [
         1,
         86
+      ],
+      [
+        1,
+        87
       ]
     ],
     "Battlefield 1942|master.openspy.net:27900": [
@@ -4744,6 +4854,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Battlefield 1942|master.renwspy.com:28910": [
@@ -4801,6 +4912,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -5034,6 +5149,10 @@
       [
         null,
         86
+      ],
+      [
+        null,
+        87
       ]
     ],
     "Battlefield 2142|battlefield2142.co": [
@@ -5092,6 +5211,10 @@
       null,
       null,
       null,
+      [
+        1,
+        2
+      ],
       [
         1,
         2
@@ -5309,6 +5432,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Battlefield 2142|master.playbf2.ru:28910": [
@@ -5364,6 +5488,10 @@
       null,
       null,
       null,
+      [
+        1,
+        5
+      ],
       [
         1,
         5
@@ -5443,6 +5571,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Battlefield 2142|unique": [
@@ -5498,6 +5630,10 @@
       null,
       null,
       null,
+      [
+        null,
+        5
+      ],
       [
         null,
         5
@@ -5574,6 +5710,10 @@
       [
         1,
         119
+      ],
+      [
+        1,
+        118
       ]
     ],
     "Battlefield 2|gameppy.com": [
@@ -5641,6 +5781,7 @@
         1,
         28
       ],
+      null,
       null
     ],
     "Battlefield 2|master.openspy.net:27900": [
@@ -5855,6 +5996,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Battlefield 2|master.playbf2.ru:28910": [
@@ -5910,6 +6052,10 @@
       null,
       null,
       null,
+      [
+        1,
+        19
+      ],
       [
         1,
         19
@@ -5982,6 +6128,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -6197,6 +6347,10 @@
       [
         null,
         250
+      ],
+      [
+        null,
+        248
       ]
     ],
     "Battlefield 2|www.bf2hub.com": [
@@ -6267,6 +6421,10 @@
       [
         1,
         118
+      ],
+      [
+        1,
+        117
       ]
     ],
     "Battlefield Heroes (RisingHub)|risinghub.net": [
@@ -6325,6 +6483,10 @@
       null,
       null,
       null,
+      [
+        1,
+        17
+      ],
       [
         1,
         17
@@ -6389,6 +6551,10 @@
       [
         null,
         6
+      ],
+      [
+        null,
+        6
       ]
     ],
     "Battlefield Vietnam|echo-gaming.com": [
@@ -6444,6 +6610,10 @@
       null,
       null,
       null,
+      [
+        1,
+        10
+      ],
       [
         1,
         10
@@ -6673,6 +6843,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Battlefield Vietnam|master.renwspy.com:28910": [
@@ -6730,6 +6901,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -6924,6 +7099,7 @@
         null,
         14
       ],
+      null,
       null,
       null,
       null,
@@ -7159,6 +7335,10 @@
       [
         1,
         3742
+      ],
+      [
+        1,
+        3767
       ]
     ],
     "BeamMP|unique": [
@@ -7385,6 +7565,10 @@
       [
         null,
         3742
+      ],
+      [
+        null,
+        3767
       ]
     ],
     "Beyond All Reason|api.bar-rts.com": [
@@ -7446,6 +7630,10 @@
       [
         1,
         139
+      ],
+      [
+        1,
+        121
       ]
     ],
     "Beyond All Reason|unique": [
@@ -7507,6 +7695,10 @@
       [
         null,
         139
+      ],
+      [
+        null,
+        121
       ]
     ],
     "Black Mesa|api.steampowered.com": [
@@ -7667,6 +7859,10 @@
       [
         1,
         41
+      ],
+      [
+        1,
+        43
       ]
     ],
     "Black Mesa|unique": [
@@ -7827,6 +8023,10 @@
       [
         null,
         41
+      ],
+      [
+        null,
+        43
       ]
     ],
     "Blade Symphony|api.steampowered.com": [
@@ -7935,6 +8135,10 @@
       [
         1,
         5
+      ],
+      [
+        1,
+        3
       ],
       [
         1,
@@ -8147,6 +8351,10 @@
       [
         null,
         3
+      ],
+      [
+        null,
+        3
       ]
     ],
     "BrainBread 2|api.steampowered.com": [
@@ -8307,6 +8515,10 @@
       [
         1,
         14
+      ],
+      [
+        1,
+        13
       ]
     ],
     "BrainBread 2|unique": [
@@ -8467,6 +8679,10 @@
       [
         null,
         14
+      ],
+      [
+        null,
+        13
       ]
     ],
     "Brickadia|brickadia.com": [
@@ -8693,6 +8909,10 @@
       [
         1,
         61
+      ],
+      [
+        1,
+        68
       ]
     ],
     "Broke Protocol|brokeprotocol.com": [
@@ -8754,6 +8974,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        8
       ]
     ],
     "Broke Protocol|unique": [
@@ -8815,6 +9039,10 @@
       [
         null,
         7
+      ],
+      [
+        null,
+        8
       ]
     ],
     "Call of Duty 2|cod2master.activision.com:20710": [
@@ -9041,6 +9269,10 @@
       [
         1,
         494
+      ],
+      [
+        1,
+        507
       ]
     ],
     "Call of Duty 2|gsm.qtracker.com:27900": [
@@ -9208,6 +9440,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        561
       ],
       [
         1,
@@ -9478,6 +9714,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Call of Duty 2|master.renwspy.com:28910": [
@@ -9535,6 +9772,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -9768,6 +10009,10 @@
       [
         null,
         706
+      ],
+      [
+        null,
+        507
       ]
     ],
     "Call of Duty 4: Modern Warfare|cod4master.activision.com:20810": [
@@ -9994,6 +10239,10 @@
       [
         1,
         1270
+      ],
+      [
+        1,
+        1295
       ]
     ],
     "Call of Duty 4: Modern Warfare|master.cod.pm:20810": [
@@ -10220,6 +10469,10 @@
       [
         1,
         1026
+      ],
+      [
+        1,
+        1049
       ]
     ],
     "Call of Duty 4: Modern Warfare|unique": [
@@ -10446,6 +10699,10 @@
       [
         null,
         1400
+      ],
+      [
+        null,
+        1427
       ]
     ],
     "Call of Duty: Black Ops II|plutonium.pw": [
@@ -10507,6 +10764,10 @@
       [
         1,
         774
+      ],
+      [
+        1,
+        769
       ]
     ],
     "Call of Duty: Black Ops II|unique": [
@@ -10568,6 +10829,10 @@
       [
         null,
         1292
+      ],
+      [
+        null,
+        1286
       ]
     ],
     "Call of Duty: Black Ops|plutonium.pw": [
@@ -10629,6 +10894,10 @@
       [
         1,
         245
+      ],
+      [
+        1,
+        241
       ]
     ],
     "Call of Duty: Black Ops|unique": [
@@ -10690,6 +10959,10 @@
       [
         null,
         1292
+      ],
+      [
+        null,
+        1286
       ]
     ],
     "Call of Duty: Modern Warfare 2 (IW4x)|master.iw4x.io": [
@@ -10751,6 +11024,10 @@
       [
         1,
         205
+      ],
+      [
+        1,
+        196
       ]
     ],
     "Call of Duty: Modern Warfare 2 (IW4x)|unique": [
@@ -10812,6 +11089,10 @@
       [
         null,
         205
+      ],
+      [
+        null,
+        196
       ]
     ],
     "Call of Duty: Modern Warfare 3|plutonium.pw": [
@@ -10873,6 +11154,10 @@
       [
         1,
         112
+      ],
+      [
+        1,
+        113
       ]
     ],
     "Call of Duty: Modern Warfare 3|unique": [
@@ -10934,6 +11219,10 @@
       [
         null,
         1292
+      ],
+      [
+        null,
+        1287
       ]
     ],
     "Call of Duty: United Offensive|coduomaster.activision.com:20610": [
@@ -11160,6 +11449,10 @@
       [
         1,
         178
+      ],
+      [
+        1,
+        179
       ]
     ],
     "Call of Duty: United Offensive|unique": [
@@ -11386,6 +11679,10 @@
       [
         null,
         178
+      ],
+      [
+        null,
+        179
       ]
     ],
     "Call of Duty: World at War|plutonium.pw": [
@@ -11447,6 +11744,10 @@
       [
         1,
         161
+      ],
+      [
+        1,
+        163
       ]
     ],
     "Call of Duty: World at War|unique": [
@@ -11508,6 +11809,10 @@
       [
         null,
         1292
+      ],
+      [
+        null,
+        1287
       ]
     ],
     "Call of Duty|codmaster.activision.com:20510": [
@@ -11734,6 +12039,10 @@
       [
         1,
         143
+      ],
+      [
+        1,
+        141
       ]
     ],
     "Call of Duty|gsm.qtracker.com:27900": [
@@ -11901,6 +12210,10 @@
       [
         1,
         130
+      ],
+      [
+        1,
+        141
       ],
       [
         1,
@@ -12171,6 +12484,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Call of Duty|master.renwspy.com:28910": [
@@ -12228,6 +12542,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -12461,6 +12779,10 @@
       [
         null,
         184
+      ],
+      [
+        null,
+        141
       ]
     ],
     "Call of Juarez: Bound in Blood|master.openspy.net:27900": [
@@ -12675,6 +12997,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Call of Juarez: Bound in Blood|master.renwspy.com:28910": [
@@ -12732,6 +13055,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -12953,6 +13280,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Chaser|master.renwspy.com:28910": [
@@ -13010,6 +13338,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -13204,6 +13536,7 @@
         null,
         2
       ],
+      null,
       null,
       null,
       null,
@@ -13439,6 +13772,10 @@
       [
         1,
         31
+      ],
+      [
+        1,
+        30
       ]
     ],
     "ClassiCube|www.classicube.net": [
@@ -13497,6 +13834,10 @@
       null,
       null,
       null,
+      [
+        1,
+        79
+      ],
       [
         1,
         79
@@ -13714,6 +14055,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Clive Barker's Undying|master.333networks.com:27900": [
@@ -13900,6 +14242,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        2
       ],
       [
         1,
@@ -14154,6 +14500,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Clive Barker's Undying|master.errorist.eu:27900": [
@@ -14340,6 +14687,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        2
       ],
       [
         1,
@@ -14594,6 +14945,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Clive Barker's Undying|master.fragaholic.com:27900": [
@@ -14820,6 +15172,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        2
       ]
     ],
     "Clive Barker's Undying|master.gonespy.com:27900": [
@@ -14882,6 +15238,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        2
       ],
       [
         1,
@@ -15260,6 +15620,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Clive Barker's Undying|master.noccer.de:27900": [
@@ -15471,6 +15832,7 @@
         0,
         null
       ],
+      null,
       null,
       null,
       null,
@@ -15688,6 +16050,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Clive Barker's Undying|master.opnheat.net:27900": [
@@ -15743,6 +16106,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -15822,6 +16189,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Clive Barker's Undying|master2.opnheat.net:27900": [
@@ -15877,6 +16248,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -16118,6 +16493,10 @@
       [
         null,
         2
+      ],
+      [
+        null,
+        2
       ]
     ],
     "Codename Eagle|ceservers.net": [
@@ -16179,6 +16558,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        2
       ]
     ],
     "Codename Eagle|unique": [
@@ -16237,6 +16620,10 @@
       null,
       null,
       null,
+      [
+        null,
+        2
+      ],
       [
         null,
         2
@@ -16400,6 +16787,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        5
       ]
     ],
     "Colony Survival|unique": [
@@ -16560,6 +16951,10 @@
       [
         null,
         4
+      ],
+      [
+        null,
+        5
       ]
     ],
     "Comanche 4|nw.novahq.net": [
@@ -16618,6 +17013,10 @@
       null,
       null,
       null,
+      [
+        1,
+        2
+      ],
       [
         1,
         2
@@ -16682,6 +17081,10 @@
       [
         1,
         null
+      ],
+      [
+        1,
+        null
       ]
     ],
     "Command & Conquer: Renegade|gsh.w3dhub.com": [
@@ -16743,6 +17146,10 @@
       [
         1,
         24
+      ],
+      [
+        1,
+        21
       ]
     ],
     "Command & Conquer: Renegade|unique": [
@@ -16804,6 +17211,10 @@
       [
         null,
         34
+      ],
+      [
+        null,
+        32
       ]
     ],
     "Contract J.A.C.K.|gsm.qtracker.com:27900": [
@@ -16874,6 +17285,10 @@
       [
         1,
         10
+      ],
+      [
+        1,
+        9
       ]
     ],
     "Contract J.A.C.K.|master.openspy.net:27900": [
@@ -17088,6 +17503,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Contract J.A.C.K.|master.renwspy.com:28910": [
@@ -17145,6 +17561,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -17348,7 +17768,11 @@
       null,
       null,
       null,
-      null
+      null,
+      [
+        null,
+        9
+      ]
     ],
     "Core Keeper|api.steampowered.com": [
       null,
@@ -17508,6 +17932,10 @@
       [
         1,
         2853
+      ],
+      [
+        1,
+        2830
       ]
     ],
     "Core Keeper|unique": [
@@ -17668,6 +18096,10 @@
       [
         null,
         2853
+      ],
+      [
+        null,
+        2830
       ]
     ],
     "Counter-Strike 2|api.steampowered.com": [
@@ -17894,6 +18326,10 @@
       [
         1,
         40198
+      ],
+      [
+        1,
+        39332
       ]
     ],
     "Counter-Strike 2|unique": [
@@ -18120,6 +18556,10 @@
       [
         null,
         40198
+      ],
+      [
+        null,
+        39332
       ]
     ],
     "Counter-Strike: Condition Zero|api.steampowered.com": [
@@ -18280,6 +18720,10 @@
       [
         1,
         476
+      ],
+      [
+        1,
+        535
       ]
     ],
     "Counter-Strike: Condition Zero|unique": [
@@ -18440,6 +18884,10 @@
       [
         null,
         476
+      ],
+      [
+        null,
+        535
       ]
     ],
     "Counter-Strike: Source|api.steampowered.com": [
@@ -18666,6 +19114,10 @@
       [
         1,
         26419
+      ],
+      [
+        1,
+        31618
       ]
     ],
     "Counter-Strike: Source|unique": [
@@ -18892,6 +19344,10 @@
       [
         null,
         26419
+      ],
+      [
+        null,
+        31618
       ]
     ],
     "Counter-Strike|api.steampowered.com": [
@@ -19118,6 +19574,10 @@
       [
         1,
         80260
+      ],
+      [
+        1,
+        75755
       ]
     ],
     "Counter-Strike|unique": [
@@ -19344,6 +19804,10 @@
       [
         null,
         80260
+      ],
+      [
+        null,
+        75755
       ]
     ],
     "Crossfire|crossfire.real-time.com": [
@@ -19405,6 +19869,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Crysis 2|master.cryspy.net:28910": [
@@ -19460,6 +19928,10 @@
       null,
       null,
       null,
+      [
+        1,
+        6
+      ],
       [
         1,
         6
@@ -19689,6 +20161,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Crysis 2|master.renwspy.com:28910": [
@@ -19746,6 +20219,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -19946,6 +20423,10 @@
       null,
       null,
       null,
+      [
+        null,
+        6
+      ],
       [
         null,
         6
@@ -20187,6 +20668,10 @@
       [
         1,
         22
+      ],
+      [
+        1,
+        21
       ]
     ],
     "Crysis Wars|master.openspy.net:27900": [
@@ -20401,6 +20886,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Crysis Wars|master.renwspy.com:28910": [
@@ -20458,6 +20944,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -20691,6 +21181,10 @@
       [
         null,
         22
+      ],
+      [
+        null,
+        21
       ]
     ],
     "Crysis|m.crymp.org:27900": [
@@ -20917,6 +21411,10 @@
       [
         1,
         14
+      ],
+      [
+        1,
+        15
       ]
     ],
     "Crysis|master.openspy.net:27900": [
@@ -21131,6 +21629,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Crysis|master.renwspy.com:28910": [
@@ -21188,6 +21687,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -21421,6 +21924,10 @@
       [
         null,
         14
+      ],
+      [
+        null,
+        15
       ]
     ],
     "DDNet / Teeworlds|master1.ddnet.org": [
@@ -21647,6 +22154,10 @@
       [
         1,
         1420
+      ],
+      [
+        1,
+        1418
       ]
     ],
     "DDNet / Teeworlds|unique": [
@@ -21873,6 +22384,10 @@
       [
         null,
         1420
+      ],
+      [
+        null,
+        1417
       ]
     ],
     "Daikatana|gsm.qtracker.com:27900": [
@@ -21884,6 +22399,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -22322,6 +22841,10 @@
       [
         1,
         14
+      ],
+      [
+        1,
+        15
       ]
     ],
     "Daikatana|unique": [
@@ -22545,6 +23068,10 @@
       [
         null,
         14
+      ],
+      [
+        null,
+        15
       ]
     ],
     "Day of Defeat: Source|api.steampowered.com": [
@@ -22705,6 +23232,10 @@
       [
         1,
         143
+      ],
+      [
+        1,
+        146
       ]
     ],
     "Day of Defeat: Source|unique": [
@@ -22865,6 +23396,10 @@
       [
         null,
         143
+      ],
+      [
+        null,
+        146
       ]
     ],
     "Day of Defeat|api.steampowered.com": [
@@ -23025,6 +23560,10 @@
       [
         1,
         204
+      ],
+      [
+        1,
+        181
       ]
     ],
     "Day of Defeat|unique": [
@@ -23185,6 +23724,10 @@
       [
         null,
         204
+      ],
+      [
+        null,
+        181
       ]
     ],
     "Day of Dragons|api.steampowered.com": [
@@ -23345,6 +23888,10 @@
       [
         1,
         78
+      ],
+      [
+        1,
+        83
       ]
     ],
     "Day of Dragons|unique": [
@@ -23505,6 +24052,10 @@
       [
         null,
         78
+      ],
+      [
+        null,
+        83
       ]
     ],
     "Day of Infamy|api.steampowered.com": [
@@ -23665,6 +24216,10 @@
       [
         1,
         48
+      ],
+      [
+        1,
+        46
       ]
     ],
     "Day of Infamy|unique": [
@@ -23825,6 +24380,10 @@
       [
         null,
         48
+      ],
+      [
+        null,
+        46
       ]
     ],
     "DayZ|api.steampowered.com": [
@@ -24051,6 +24610,10 @@
       [
         1,
         45802
+      ],
+      [
+        1,
+        46315
       ]
     ],
     "DayZ|unique": [
@@ -24277,6 +24840,10 @@
       [
         null,
         45802
+      ],
+      [
+        null,
+        46315
       ]
     ],
     "Deathmatch Classic|api.steampowered.com": [
@@ -24437,6 +25004,10 @@
       [
         1,
         34
+      ],
+      [
+        1,
+        40
       ]
     ],
     "Deathmatch Classic|unique": [
@@ -24597,6 +25168,10 @@
       [
         null,
         34
+      ],
+      [
+        null,
+        40
       ]
     ],
     "Deer Hunter 2004|master.openspy.net:27900": [
@@ -24811,6 +25386,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Deer Hunter 2004|master.renwspy.com:28910": [
@@ -24868,6 +25444,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -25062,6 +25642,7 @@
         null,
         2
       ],
+      null,
       null,
       null,
       null,
@@ -25285,6 +25866,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Deer Hunter 2005|master.renwspy.com:28910": [
@@ -25342,6 +25924,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -25545,6 +26131,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Delta Force 2|nw.novahq.net": [
@@ -25606,6 +26193,10 @@
       [
         1,
         14
+      ],
+      [
+        1,
+        17
       ]
     ],
     "Delta Force: Black Hawk Down|nw.novahq.net": [
@@ -25667,6 +26258,10 @@
       [
         1,
         36
+      ],
+      [
+        1,
+        37
       ]
     ],
     "Delta Force: Land Warrior|nw.novahq.net": [
@@ -25728,6 +26323,10 @@
       [
         1,
         13
+      ],
+      [
+        1,
+        11
       ]
     ],
     "Delta Force: Task Force Dagger|nw.novahq.net": [
@@ -25786,6 +26385,10 @@
       null,
       null,
       null,
+      [
+        1,
+        2
+      ],
       [
         1,
         2
@@ -25850,6 +26453,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        2
       ]
     ],
     "Descent 3|pxo.nottheeye.com": [
@@ -25908,6 +26515,10 @@
       null,
       null,
       null,
+      [
+        1,
+        5
+      ],
       [
         1,
         5
@@ -26082,6 +26693,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        1
       ],
       [
         1,
@@ -26360,6 +26975,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        7
       ]
     ],
     "Deus Ex|master.333networks.com:27900": [
@@ -26582,6 +27201,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        7
       ],
       [
         1,
@@ -26812,6 +27435,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        7
       ]
     ],
     "Deus Ex|master.eatsleeput.com:27900": [
@@ -27034,6 +27661,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        7
       ],
       [
         1,
@@ -27264,6 +27895,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        7
       ]
     ],
     "Deus Ex|master.frag-net.com:27900": [
@@ -27490,6 +28125,10 @@
       [
         1,
         7
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Deus Ex|master.fragaholic.com:27900": [
@@ -27712,6 +28351,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        7
       ],
       [
         1,
@@ -27942,6 +28585,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        7
       ]
     ],
     "Deus Ex|master.newbiesplayground.net:27900": [
@@ -28164,6 +28811,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        7
       ],
       [
         1,
@@ -28394,6 +29045,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        7
       ]
     ],
     "Deus Ex|master.openspy.net:27900": [
@@ -28608,6 +29263,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Deus Ex|master.opnheat.net:27900": [
@@ -28678,6 +29334,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Deus Ex|master2.opnheat.net:27900": [
@@ -28733,6 +29393,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -28974,6 +29638,10 @@
       [
         null,
         7
+      ],
+      [
+        null,
+        7
       ]
     ],
     "Dirt Track Racing 2|master.openspy.net:27900": [
@@ -29188,6 +29856,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Dirt Track Racing 2|master.renwspy.com:28910": [
@@ -29245,6 +29914,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -29415,6 +30088,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Don't Starve Together|lobby-v2-cdn.klei.com": [
@@ -29476,6 +30150,10 @@
       [
         1,
         22055
+      ],
+      [
+        1,
+        24802
       ]
     ],
     "Doom 3|idnet.ua-corp.com:27650": [
@@ -29702,6 +30380,10 @@
       [
         1,
         27
+      ],
+      [
+        1,
+        24
       ]
     ],
     "Doom 3|unique": [
@@ -29928,6 +30610,10 @@
       [
         null,
         27
+      ],
+      [
+        null,
+        24
       ]
     ],
     "Double Action: Boogaloo|api.steampowered.com": [
@@ -30076,6 +30762,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        7
       ],
       [
         1,
@@ -30248,6 +30938,10 @@
       [
         null,
         7
+      ],
+      [
+        null,
+        7
       ]
     ],
     "Dr. Robotnik's Ring Racers|ms.kartkrew.org": [
@@ -30309,6 +31003,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        2
       ]
     ],
     "Dr. Robotnik's Ring Racers|unique": [
@@ -30370,6 +31068,10 @@
       [
         null,
         4
+      ],
+      [
+        null,
+        2
       ]
     ],
     "Drakan: Order of the Flame|gsm.qtracker.com:27900": [
@@ -30593,9 +31295,17 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Drakan: Order of the Flame|master-au.unrealarchive.org:27900": [
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -31045,9 +31755,17 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Drakan: Order of the Flame|master.eatsleeput.com:27900": [
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -31497,6 +32215,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Drakan: Order of the Flame|master.frag-net.com:27900": [
@@ -31723,9 +32445,17 @@
       [
         1,
         1
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Drakan: Order of the Flame|master.fragaholic.com:27900": [
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -32175,9 +32905,17 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Drakan: Order of the Flame|master.newbiesplayground.net:27900": [
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -32627,9 +33365,17 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Drakan: Order of the Flame|unique": [
+      [
+        null,
+        1
+      ],
       [
         null,
         1
@@ -33079,6 +33825,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Duke Nukem Forever (2001)|master.333networks.com:27900": [
@@ -33249,6 +33999,10 @@
       [
         1,
         5
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -33531,6 +34285,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Duke Nukem Forever (2001)|master.errorist.eu:27900": [
@@ -33713,6 +34471,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -33983,6 +34745,10 @@
       [
         1,
         4
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Duke Nukem Forever (2001)|master.fragaholic.com:27900": [
@@ -34153,6 +34919,10 @@
       [
         1,
         5
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -34435,6 +35205,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Duke Nukem Forever (2001)|master.newbiesplayground.net:27900": [
@@ -34661,6 +35435,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Duke Nukem Forever (2001)|master.noccer.de:27900": [
@@ -34831,6 +35609,10 @@
       [
         1,
         5
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -35113,6 +35895,10 @@
       [
         null,
         4
+      ],
+      [
+        null,
+        4
       ]
     ],
     "Dystopia|api.steampowered.com": [
@@ -35273,6 +36059,10 @@
       [
         1,
         12
+      ],
+      [
+        1,
+        13
       ]
     ],
     "Dystopia|unique": [
@@ -35433,6 +36223,10 @@
       [
         null,
         12
+      ],
+      [
+        null,
+        13
       ]
     ],
     "Empires|api.steampowered.com": [
@@ -35593,6 +36387,10 @@
       [
         1,
         16
+      ],
+      [
+        1,
+        15
       ]
     ],
     "Empires|unique": [
@@ -35753,6 +36551,10 @@
       [
         null,
         16
+      ],
+      [
+        null,
+        15
       ]
     ],
     "Euro Truck Simulator 2|api.steampowered.com": [
@@ -35913,6 +36715,10 @@
       [
         1,
         1684
+      ],
+      [
+        1,
+        1679
       ]
     ],
     "Euro Truck Simulator 2|api.truckersmp.com": [
@@ -35974,6 +36780,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        8
       ]
     ],
     "Euro Truck Simulator 2|unique": [
@@ -36134,6 +36944,10 @@
       [
         null,
         1694
+      ],
+      [
+        null,
+        1690
       ]
     ],
     "F.E.A.R. Perseus Mandate|master.openspy.net:27900": [
@@ -36348,6 +37162,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "F.E.A.R. Perseus Mandate|master.renwspy.com:28910": [
@@ -36405,6 +37220,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -36608,6 +37427,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "F.E.A.R.|fear-community.org": [
@@ -36674,6 +37494,10 @@
       [
         1,
         37
+      ],
+      [
+        1,
+        35
       ],
       [
         1,
@@ -36892,6 +37716,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "F.E.A.R.|master.renwspy.com:28910": [
@@ -36949,6 +37774,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -37143,6 +37972,7 @@
         null,
         2
       ],
+      null,
       null,
       null,
       null,
@@ -37366,6 +38196,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "F1 1999-2000 Compilation|master.renwspy.com:28910": [
@@ -37423,6 +38254,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -37557,6 +38392,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Fate of the Galaxy|pxo.nottheeye.com": [
@@ -37618,6 +38454,10 @@
       [
         1,
         5
+      ],
+      [
+        1,
+        5
       ]
     ],
     "Firestorm|tacc.totemarts.games": [
@@ -37676,6 +38516,10 @@
       null,
       null,
       null,
+      [
+        0,
+        null
+      ],
       [
         0,
         null
@@ -37839,6 +38683,10 @@
       [
         1,
         100
+      ],
+      [
+        1,
+        107
       ]
     ],
     "Fistful of Frags|unique": [
@@ -37999,6 +38847,10 @@
       [
         null,
         100
+      ],
+      [
+        null,
+        107
       ]
     ],
     "FiveM and RedM (Cfx.re)|frontend.cfx-services.net": [
@@ -38060,6 +38912,10 @@
       [
         1,
         30601
+      ],
+      [
+        1,
+        31167
       ]
     ],
     "FlatOut 2|master.openspy.net:27900": [
@@ -38274,6 +39130,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "FlatOut 2|master.renwspy.com:28910": [
@@ -38331,6 +39188,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -38399,6 +39260,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "FreeSpace|pxo.nottheeye.com": [
@@ -38457,6 +39322,10 @@
       null,
       null,
       null,
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -38521,6 +39390,10 @@
       [
         1,
         9
+      ],
+      [
+        1,
+        10
       ]
     ],
     "Freeciv|unique": [
@@ -38579,6 +39452,10 @@
       null,
       null,
       null,
+      [
+        null,
+        5
+      ],
       [
         null,
         5
@@ -38808,6 +39685,10 @@
       [
         1,
         5620
+      ],
+      [
+        1,
+        5550
       ]
     ],
     "Garry's Mod|unique": [
@@ -39034,6 +39915,10 @@
       [
         null,
         5620
+      ],
+      [
+        null,
+        5550
       ]
     ],
     "Global Operations|gsm.qtracker.com:27900": [
@@ -39113,6 +39998,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        1
       ],
       [
         1,
@@ -39483,6 +40372,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Global Operations|master.333networks.com:27900": [
@@ -39677,6 +40570,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -39935,6 +40832,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Global Operations|master.errorist.eu:27900": [
@@ -40129,6 +41030,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -40387,6 +41292,10 @@
       [
         1,
         4
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Global Operations|master.fragaholic.com:27900": [
@@ -40581,6 +41490,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -40839,6 +41752,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Global Operations|master.newbiesplayground.net:27900": [
@@ -41033,6 +41950,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -41291,6 +42212,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Global Operations|master.openspy.net:27900": [
@@ -41505,6 +42430,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Global Operations|master.renwspy.com:28900": [
@@ -41562,6 +42488,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -41763,6 +42693,10 @@
       [
         null,
         3
+      ],
+      [
+        null,
+        4
       ],
       [
         null,
@@ -42009,6 +42943,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Gore: Ultimate Soldier|master.renwspy.com:28910": [
@@ -42066,6 +43001,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -42134,6 +43073,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        2
       ]
     ],
     "Gore: Ultimate Soldier|unique": [
@@ -42192,6 +43135,10 @@
       null,
       null,
       null,
+      [
+        null,
+        2
+      ],
       [
         null,
         2
@@ -42421,6 +43368,10 @@
       [
         1,
         98
+      ],
+      [
+        1,
+        88
       ]
     ],
     "Half-Life (WON)|master2.won2.steamlessproject.nl:27010": [
@@ -42647,6 +43598,10 @@
       [
         1,
         98
+      ],
+      [
+        1,
+        88
       ]
     ],
     "Half-Life (WON)|master3.won2.steamlessproject.nl:27010": [
@@ -42873,6 +43828,10 @@
       [
         1,
         97
+      ],
+      [
+        1,
+        88
       ]
     ],
     "Half-Life (WON)|master4.won2.steamlessproject.nl:27010": [
@@ -43099,6 +44058,10 @@
       [
         1,
         98
+      ],
+      [
+        1,
+        88
       ]
     ],
     "Half-Life (WON)|unique": [
@@ -43325,6 +44288,10 @@
       [
         null,
         102
+      ],
+      [
+        null,
+        91
       ]
     ],
     "Half-Life 2: Deathmatch|api.steampowered.com": [
@@ -43485,6 +44452,10 @@
       [
         1,
         252
+      ],
+      [
+        1,
+        226
       ]
     ],
     "Half-Life 2: Deathmatch|unique": [
@@ -43645,6 +44616,10 @@
       [
         null,
         252
+      ],
+      [
+        null,
+        226
       ]
     ],
     "Half-Life Deathmatch: Source|api.steampowered.com": [
@@ -43805,6 +44780,10 @@
       [
         1,
         23
+      ],
+      [
+        1,
+        24
       ]
     ],
     "Half-Life Deathmatch: Source|unique": [
@@ -43965,6 +44944,10 @@
       [
         null,
         23
+      ],
+      [
+        null,
+        24
       ]
     ],
     "Half-Life: Deathmatch|api.steampowered.com": [
@@ -44125,6 +45108,10 @@
       [
         1,
         1515
+      ],
+      [
+        1,
+        1535
       ]
     ],
     "Half-Life: Deathmatch|unique": [
@@ -44285,6 +45272,10 @@
       [
         null,
         1515
+      ],
+      [
+        null,
+        1535
       ]
     ],
     "Half-Life: Opposing Force|api.steampowered.com": [
@@ -44441,6 +45432,10 @@
       [
         1,
         54
+      ],
+      [
+        1,
+        52
       ],
       [
         1,
@@ -44605,6 +45600,10 @@
       [
         null,
         52
+      ],
+      [
+        null,
+        52
       ]
     ],
     "Halo 2 (Project Cartographer)|cartographer.online": [
@@ -44666,6 +45665,10 @@
       [
         0,
         null
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Halo Online (ElDewrito)|ed.thebeerkeg.net": [
@@ -44724,6 +45727,10 @@
       null,
       null,
       null,
+      [
+        1,
+        13
+      ],
       [
         1,
         13
@@ -44941,6 +45948,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Halo: Combat Evolved|master.renwspy.com:28910": [
@@ -44998,6 +46006,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -45223,6 +46235,10 @@
       [
         1,
         85
+      ],
+      [
+        1,
+        84
       ],
       [
         1,
@@ -45457,6 +46473,10 @@
       [
         null,
         84
+      ],
+      [
+        null,
+        84
       ]
     ],
     "Halo: Custom Edition|s1.master.hosthpc.com": [
@@ -45683,6 +46703,10 @@
       [
         1,
         228
+      ],
+      [
+        1,
+        226
       ]
     ],
     "Halo: Custom Edition|unique": [
@@ -45909,6 +46933,10 @@
       [
         null,
         228
+      ],
+      [
+        null,
+        226
       ]
     ],
     "HeXen II|master.maraakate.org:27900": [
@@ -46135,6 +47163,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "HeXen II|unique": [
@@ -46339,6 +47371,10 @@
         1
       ],
       null,
+      [
+        null,
+        1
+      ],
       [
         null,
         1
@@ -46584,6 +47620,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "HeXenWorld|unique": [
@@ -46788,6 +47828,10 @@
         3
       ],
       null,
+      [
+        null,
+        3
+      ],
       [
         null,
         3
@@ -47033,6 +48077,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Heretic II|master.333networks.com:27900": [
@@ -47239,6 +48287,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        3
       ],
       [
         1,
@@ -47485,6 +48537,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Heretic II|master.errorist.eu:27900": [
@@ -47707,6 +48763,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        3
       ],
       [
         1,
@@ -47937,6 +48997,10 @@
       [
         1,
         3
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Heretic II|master.fragaholic.com:27900": [
@@ -48143,6 +49207,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        3
       ],
       [
         1,
@@ -48389,6 +49457,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Heretic II|master.maraakate.org:27900": [
@@ -48595,6 +49667,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        3
       ],
       [
         1,
@@ -48841,6 +49917,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Heretic II|master.noccer.de:27900": [
@@ -49067,6 +50147,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Heretic II|master.openspy.net:27900": [
@@ -49281,6 +50365,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Heretic II|master.renwspy.com:28900": [
@@ -49338,6 +50423,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -49571,6 +50660,10 @@
       [
         null,
         3
+      ],
+      [
+        null,
+        3
       ]
     ],
     "HumanitZ|api.steampowered.com": [
@@ -49711,6 +50804,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        1
       ],
       [
         1,
@@ -49891,6 +50988,10 @@
       [
         null,
         1
+      ],
+      [
+        null,
+        1
       ]
     ],
     "IGI 2: Covert Strike|igi2.alwaysdata.net": [
@@ -49961,6 +51062,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        2
       ]
     ],
     "IGI 2: Covert Strike|master-au.unrealarchive.org:27900": [
@@ -50031,6 +51136,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        1
       ]
     ],
     "IGI 2: Covert Strike|master.333networks.com:27900": [
@@ -50101,6 +51210,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        1
       ]
     ],
     "IGI 2: Covert Strike|master.eatsleeput.com:27900": [
@@ -50171,6 +51284,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        1
       ]
     ],
     "IGI 2: Covert Strike|master.errorist.eu:27900": [
@@ -50241,6 +51358,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        1
       ]
     ],
     "IGI 2: Covert Strike|master.frag-net.com:27900": [
@@ -50311,6 +51432,10 @@
       [
         1,
         4
+      ],
+      [
+        0,
+        null
       ]
     ],
     "IGI 2: Covert Strike|master.fragaholic.com:27900": [
@@ -50381,6 +51506,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        1
       ]
     ],
     "IGI 2: Covert Strike|master.gonespy.com:27900": [
@@ -50451,6 +51580,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        1
       ]
     ],
     "IGI 2: Covert Strike|master.newbiesplayground.net:27900": [
@@ -50521,6 +51654,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        1
       ]
     ],
     "IGI 2: Covert Strike|master.noccer.de:27900": [
@@ -50591,6 +51728,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        1
       ]
     ],
     "IGI 2: Covert Strike|master.openspy.net:27900": [
@@ -50805,6 +51946,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "IGI 2: Covert Strike|master.renwspy.com:28910": [
@@ -50862,6 +52004,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -51077,6 +52223,10 @@
       [
         null,
         5
+      ],
+      [
+        null,
+        1
       ]
     ],
     "Insurgency: Sandstorm|api.steampowered.com": [
@@ -51237,6 +52387,10 @@
       [
         1,
         535
+      ],
+      [
+        1,
+        536
       ]
     ],
     "Insurgency: Sandstorm|unique": [
@@ -51397,6 +52551,10 @@
       [
         null,
         535
+      ],
+      [
+        null,
+        536
       ]
     ],
     "Iron Storm|gsm.qtracker.com:27900": [
@@ -51623,9 +52781,17 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Iron Storm|master.333networks.com:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -52075,6 +53241,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Iron Storm|master.gonespy.com:27900": [
@@ -52137,6 +53307,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -52461,6 +53635,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        6
       ]
     ],
     "Jabroni Brawl: Episode 3|unique": [
@@ -52621,6 +53799,10 @@
       [
         null,
         7
+      ],
+      [
+        null,
+        6
       ]
     ],
     "James Bond 007: Nightfire|master.openspy.net:27900": [
@@ -52835,6 +54017,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "James Bond 007: Nightfire|master.renwspy.com:28910": [
@@ -52892,6 +54075,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -53095,6 +54282,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Jazz Jackrabbit 2|list.digiex.net:10057": [
@@ -53153,6 +54341,10 @@
       null,
       null,
       null,
+      [
+        1,
+        14
+      ],
       [
         1,
         14
@@ -53217,6 +54409,10 @@
       [
         1,
         14
+      ],
+      [
+        1,
+        14
       ]
     ],
     "Jazz Jackrabbit 2|list.jazzjackrabbit.net:10057": [
@@ -53275,6 +54471,10 @@
       null,
       null,
       null,
+      [
+        1,
+        14
+      ],
       [
         1,
         14
@@ -53339,6 +54539,10 @@
       [
         null,
         14
+      ],
+      [
+        null,
+        14
       ]
     ],
     "Just Cause 2: Multiplayer Mod|api.steampowered.com": [
@@ -53391,6 +54595,10 @@
       [
         1,
         8
+      ],
+      [
+        1,
+        7
       ],
       [
         1,
@@ -53659,6 +54867,10 @@
       [
         null,
         7
+      ],
+      [
+        null,
+        7
       ]
     ],
     "Killing Floor 2|api.steampowered.com": [
@@ -53819,6 +55031,10 @@
       [
         1,
         1299
+      ],
+      [
+        1,
+        1256
       ]
     ],
     "Killing Floor 2|unique": [
@@ -53979,6 +55195,10 @@
       [
         null,
         1299
+      ],
+      [
+        null,
+        1256
       ]
     ],
     "Killing Floor|api.steampowered.com": [
@@ -54139,6 +55359,10 @@
       [
         1,
         480
+      ],
+      [
+        1,
+        409
       ]
     ],
     "Killing Floor|unique": [
@@ -54299,6 +55523,10 @@
       [
         null,
         480
+      ],
+      [
+        null,
+        409
       ]
     ],
     "King Arthur's Gold|api.kag2d.com": [
@@ -54360,6 +55588,10 @@
       [
         1,
         40
+      ],
+      [
+        1,
+        43
       ]
     ],
     "Kingpin|gsm.qtracker.com:27900": [
@@ -54542,6 +55774,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        2
       ],
       [
         1,
@@ -54812,6 +56048,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        33
       ]
     ],
     "Kingpin|master.333networks.com:27900": [
@@ -55034,6 +56274,10 @@
       [
         1,
         31
+      ],
+      [
+        1,
+        33
       ],
       [
         1,
@@ -55264,6 +56508,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        33
       ]
     ],
     "Kingpin|master.errorist.eu:27900": [
@@ -55486,6 +56734,10 @@
       [
         1,
         31
+      ],
+      [
+        1,
+        33
       ],
       [
         1,
@@ -55716,6 +56968,10 @@
       [
         1,
         33
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Kingpin|master.fragaholic.com:27900": [
@@ -55938,6 +57194,10 @@
       [
         1,
         31
+      ],
+      [
+        1,
+        33
       ],
       [
         1,
@@ -56168,6 +57428,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        33
       ]
     ],
     "Kingpin|master.kingpin.info:27900": [
@@ -56394,6 +57658,10 @@
       [
         1,
         41
+      ],
+      [
+        1,
+        40
       ]
     ],
     "Kingpin|master.maraakate.org:27900": [
@@ -56616,6 +57884,10 @@
       [
         1,
         36
+      ],
+      [
+        1,
+        38
       ],
       [
         1,
@@ -56846,6 +58118,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        33
       ]
     ],
     "Kingpin|master.noccer.de:27900": [
@@ -57068,6 +58344,10 @@
       [
         1,
         31
+      ],
+      [
+        1,
+        33
       ],
       [
         1,
@@ -57298,6 +58578,10 @@
       [
         null,
         39
+      ],
+      [
+        null,
+        39
       ]
     ],
     "Left 4 Dead 2|api.steampowered.com": [
@@ -57524,6 +58808,10 @@
       [
         1,
         17857
+      ],
+      [
+        1,
+        18530
       ]
     ],
     "Left 4 Dead 2|unique": [
@@ -57750,6 +59038,10 @@
       [
         null,
         17857
+      ],
+      [
+        null,
+        18530
       ]
     ],
     "Legends of Might and Magic|master.openspy.net:27900": [
@@ -57964,6 +59256,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Legends of Might and Magic|master.renwspy.com:28910": [
@@ -58021,6 +59314,10 @@
       null,
       null,
       null,
+      [
+        1,
+        2
+      ],
       [
         1,
         2
@@ -58223,6 +59520,10 @@
       null,
       null,
       null,
+      [
+        null,
+        2
+      ],
       [
         null,
         2
@@ -58444,6 +59745,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Line of Sight: Vietnam|master.renwspy.com:28910": [
@@ -58501,6 +59803,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -58680,6 +59986,7 @@
         null,
         1
       ],
+      null,
       null,
       null,
       null,
@@ -58915,6 +60222,10 @@
       [
         1,
         461
+      ],
+      [
+        1,
+        458
       ]
     ],
     "Luanti (Minetest)|unique": [
@@ -59141,6 +60452,10 @@
       [
         null,
         455
+      ],
+      [
+        null,
+        454
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master-au.unrealarchive.org:27900": [
@@ -59367,6 +60682,10 @@
       [
         1,
         39
+      ],
+      [
+        1,
+        47
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.333networks.com:27900": [
@@ -59593,6 +60912,10 @@
       [
         1,
         41
+      ],
+      [
+        1,
+        49
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.eatsleeput.com:27900": [
@@ -59819,6 +61142,10 @@
       [
         1,
         40
+      ],
+      [
+        1,
+        43
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.errorist.eu:27900": [
@@ -60045,6 +61372,10 @@
       [
         1,
         38
+      ],
+      [
+        1,
+        46
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.frag-net.com:27900": [
@@ -60271,6 +61602,10 @@
       [
         1,
         42
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.fragaholic.com:27900": [
@@ -60497,6 +61832,10 @@
       [
         1,
         41
+      ],
+      [
+        1,
+        49
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.gametir.com:27900": [
@@ -60657,6 +61996,10 @@
       [
         1,
         41
+      ],
+      [
+        1,
+        51
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.gonespy.com:27900": [
@@ -60883,6 +62226,10 @@
       [
         1,
         39
+      ],
+      [
+        1,
+        42
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.newbiesplayground.net:27900": [
@@ -61109,6 +62456,10 @@
       [
         1,
         34
+      ],
+      [
+        1,
+        40
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.noccer.de:27900": [
@@ -61335,6 +62686,10 @@
       [
         1,
         42
+      ],
+      [
+        1,
+        49
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.openspy.net:27900": [
@@ -61483,6 +62838,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Medal of Honor: Allied Assault Breakthrough|master.renwspy.com:28900": [
@@ -61540,6 +62896,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -61707,6 +63067,10 @@
       [
         1,
         40
+      ],
+      [
+        1,
+        50
       ]
     ],
     "Medal of Honor: Allied Assault Breakthrough|unique": [
@@ -61933,6 +63297,10 @@
       [
         null,
         48
+      ],
+      [
+        null,
+        56
       ]
     ],
     "Medal of Honor: Allied Assault Spearhead|master-au.unrealarchive.org:27900": [
@@ -62155,6 +63523,10 @@
       [
         1,
         71
+      ],
+      [
+        1,
+        70
       ],
       [
         1,
@@ -62385,6 +63757,10 @@
       [
         1,
         63
+      ],
+      [
+        1,
+        63
       ]
     ],
     "Medal of Honor: Allied Assault Spearhead|master.eatsleeput.com:27900": [
@@ -62611,6 +63987,10 @@
       [
         1,
         63
+      ],
+      [
+        1,
+        66
       ]
     ],
     "Medal of Honor: Allied Assault Spearhead|master.errorist.eu:27900": [
@@ -62833,6 +64213,10 @@
       [
         1,
         64
+      ],
+      [
+        1,
+        59
       ],
       [
         1,
@@ -63063,6 +64447,10 @@
       [
         1,
         61
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Medal of Honor: Allied Assault Spearhead|master.fragaholic.com:27900": [
@@ -63289,6 +64677,10 @@
       [
         1,
         63
+      ],
+      [
+        1,
+        63
       ]
     ],
     "Medal of Honor: Allied Assault Spearhead|master.gametir.com:27900": [
@@ -63445,6 +64837,10 @@
       [
         1,
         64
+      ],
+      [
+        1,
+        63
       ],
       [
         1,
@@ -63675,6 +65071,10 @@
       [
         1,
         64
+      ],
+      [
+        1,
+        63
       ]
     ],
     "Medal of Honor: Allied Assault Spearhead|master.newbiesplayground.net:27900": [
@@ -63897,6 +65297,10 @@
       [
         1,
         59
+      ],
+      [
+        1,
+        60
       ],
       [
         1,
@@ -64127,6 +65531,10 @@
       [
         1,
         63
+      ],
+      [
+        1,
+        63
       ]
     ],
     "Medal of Honor: Allied Assault Spearhead|master.openspy.net:27900": [
@@ -64275,6 +65683,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Medal of Honor: Allied Assault Spearhead|master.renwspy.com:28900": [
@@ -64332,6 +65741,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -64495,6 +65908,10 @@
       [
         1,
         64
+      ],
+      [
+        1,
+        63
       ],
       [
         1,
@@ -64725,6 +66142,10 @@
       [
         null,
         75
+      ],
+      [
+        null,
+        78
       ]
     ],
     "Medal of Honor: Allied Assault|gsm.qtracker.com:27900": [
@@ -64876,6 +66297,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        4
       ],
       [
         1,
@@ -65174,6 +66599,10 @@
       [
         1,
         300
+      ],
+      [
+        1,
+        234
       ]
     ],
     "Medal of Honor: Allied Assault|master.333networks.com:27900": [
@@ -65400,6 +66829,10 @@
       [
         1,
         307
+      ],
+      [
+        1,
+        245
       ]
     ],
     "Medal of Honor: Allied Assault|master.eatsleeput.com:27900": [
@@ -65626,6 +67059,10 @@
       [
         1,
         280
+      ],
+      [
+        1,
+        241
       ]
     ],
     "Medal of Honor: Allied Assault|master.errorist.eu:27900": [
@@ -65852,6 +67289,10 @@
       [
         1,
         300
+      ],
+      [
+        1,
+        192
       ]
     ],
     "Medal of Honor: Allied Assault|master.frag-net.com:27900": [
@@ -66078,6 +67519,10 @@
       [
         1,
         320
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Medal of Honor: Allied Assault|master.fragaholic.com:27900": [
@@ -66304,6 +67749,10 @@
       [
         1,
         311
+      ],
+      [
+        1,
+        245
       ]
     ],
     "Medal of Honor: Allied Assault|master.gametir.com:27900": [
@@ -66464,6 +67913,10 @@
       [
         1,
         322
+      ],
+      [
+        1,
+        249
       ]
     ],
     "Medal of Honor: Allied Assault|master.gonespy.com:27900": [
@@ -66690,6 +68143,10 @@
       [
         1,
         281
+      ],
+      [
+        1,
+        231
       ]
     ],
     "Medal of Honor: Allied Assault|master.newbiesplayground.net:27900": [
@@ -66916,6 +68373,10 @@
       [
         1,
         250
+      ],
+      [
+        1,
+        195
       ]
     ],
     "Medal of Honor: Allied Assault|master.noccer.de:27900": [
@@ -67142,6 +68603,10 @@
       [
         1,
         295
+      ],
+      [
+        1,
+        240
       ]
     ],
     "Medal of Honor: Allied Assault|master.openspy.net:27900": [
@@ -67356,6 +68821,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Medal of Honor: Allied Assault|master.renwspy.com:28900": [
@@ -67413,6 +68879,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -67580,6 +69050,10 @@
       [
         1,
         324
+      ],
+      [
+        1,
+        250
       ]
     ],
     "Medal of Honor: Allied Assault|unique": [
@@ -67806,6 +69280,10 @@
       [
         null,
         371
+      ],
+      [
+        null,
+        279
       ]
     ],
     "MegaGlest|master.megaglest.org": [
@@ -67867,9 +69345,17 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        2
       ]
     ],
     "Mobile Forces|master-au.unrealarchive.org:27900": [
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -68319,6 +69805,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Mobile Forces|master.eatsleeput.com:27900": [
@@ -68441,6 +69931,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        1
       ],
       [
         1,
@@ -68771,6 +70265,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Mobile Forces|master.frag-net.com:27900": [
@@ -68997,9 +70495,17 @@
       [
         1,
         1
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Mobile Forces|master.fragaholic.com:27900": [
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -69449,6 +70955,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Mobile Forces|master.newbiesplayground.net:27900": [
@@ -69571,6 +71081,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        1
       ],
       [
         1,
@@ -69901,6 +71415,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Mobile Forces|master.opnheat.net:27900": [
@@ -69971,6 +71489,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Mobile Forces|master2.opnheat.net:27900": [
@@ -70026,6 +71548,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -70163,6 +71689,10 @@
       [
         null,
         2
+      ],
+      [
+        null,
+        1
       ],
       [
         null,
@@ -70493,6 +72023,10 @@
       [
         null,
         210
+      ],
+      [
+        null,
+        213
       ]
     ],
     "Mount & Blade: Warband|warbandmain.taleworlds.com": [
@@ -70719,6 +72253,10 @@
       [
         1,
         262
+      ],
+      [
+        1,
+        265
       ]
     ],
     "Multi Theft Auto: San Andreas|master.multitheftauto.com": [
@@ -70780,6 +72318,10 @@
       [
         1,
         3306
+      ],
+      [
+        1,
+        3179
       ]
     ],
     "Multi Theft Auto: San Andreas|unique": [
@@ -70841,6 +72383,10 @@
       [
         null,
         3306
+      ],
+      [
+        null,
+        3179
       ]
     ],
     "Mumble|publist.mumble.info": [
@@ -70902,6 +72448,10 @@
       [
         1,
         313
+      ],
+      [
+        1,
+        307
       ]
     ],
     "NS2: Combat|api.steampowered.com": [
@@ -71062,6 +72612,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        2
       ]
     ],
     "NS2: Combat|unique": [
@@ -71199,6 +72753,10 @@
       [
         null,
         3
+      ],
+      [
+        null,
+        2
       ],
       [
         null,
@@ -71379,6 +72937,10 @@
       [
         1,
         79
+      ],
+      [
+        1,
+        81
       ]
     ],
     "Natural Selection 2|unique": [
@@ -71539,6 +73101,10 @@
       [
         null,
         79
+      ],
+      [
+        null,
+        81
       ]
     ],
     "Need for Speed: Hot Pursuit 2|master.openspy.net:27900": [
@@ -71753,6 +73319,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Need for Speed: Hot Pursuit 2|master.renwspy.com:28910": [
@@ -71810,6 +73377,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -71971,6 +73542,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Need for Speed: World (Soapbox Race World)|api.worldunited.gg": [
@@ -72029,6 +73601,10 @@
       null,
       null,
       null,
+      [
+        1,
+        6
+      ],
       [
         1,
         6
@@ -72206,6 +73782,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -72484,6 +74064,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Nerf Arena Blast|master.eatsleeput.com:27900": [
@@ -72658,6 +74242,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -72936,6 +74524,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Nerf Arena Blast|master.frag-net.com:27900": [
@@ -73162,6 +74754,10 @@
       [
         1,
         0
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Nerf Arena Blast|master.fragaholic.com:27900": [
@@ -73336,6 +74932,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -73614,6 +75214,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Nerf Arena Blast|master.newbiesplayground.net:27900": [
@@ -73788,6 +75392,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -74066,6 +75674,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Nerf Arena Blast|master.oldunreal.com:27900": [
@@ -74292,6 +75904,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Nerf Arena Blast|master.opnheat.net:27900": [
@@ -74362,6 +75978,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Nerf Arena Blast|master2.opnheat.net:27900": [
@@ -74417,6 +76037,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -74562,6 +76186,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Neverwinter Nights: Enhanced Edition|api.nwn.beamdog.net": [
@@ -74623,6 +76248,10 @@
       [
         1,
         323
+      ],
+      [
+        1,
+        322
       ]
     ],
     "Neverwinter Nights: Enhanced Edition|unique": [
@@ -74684,9 +76313,17 @@
       [
         null,
         323
+      ],
+      [
+        null,
+        322
       ]
     ],
     "Nexuiz|dpm.dpmaster.org:27777": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -75136,6 +76773,10 @@
       [
         1,
         21
+      ],
+      [
+        1,
+        21
       ]
     ],
     "Nexuiz|dpmaster.tchr.no:27950": [
@@ -75347,6 +76988,7 @@
         0,
         null
       ],
+      null,
       null,
       null,
       null,
@@ -75576,6 +77218,10 @@
       [
         null,
         21
+      ],
+      [
+        null,
+        21
       ]
     ],
     "No More Room in Hell|api.steampowered.com": [
@@ -75736,6 +77382,10 @@
       [
         1,
         350
+      ],
+      [
+        1,
+        363
       ]
     ],
     "No More Room in Hell|unique": [
@@ -75896,6 +77546,10 @@
       [
         null,
         350
+      ],
+      [
+        null,
+        363
       ]
     ],
     "No One Lives Forever 2|gsm.qtracker.com:27900": [
@@ -76079,6 +77733,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        1
       ],
       [
         1,
@@ -76333,6 +77991,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "No One Lives Forever 2|master.renwspy.com:28910": [
@@ -76390,6 +78049,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -76597,6 +78260,7 @@
         null,
         1
       ],
+      null,
       null,
       null,
       null
@@ -76813,6 +78477,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "No One Lives Forever|master.renwspy.com:28910": [
@@ -76870,6 +78535,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -77073,6 +78742,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Nuclear Dawn|api.steampowered.com": [
@@ -77233,6 +78903,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        7
       ]
     ],
     "Nuclear Dawn|unique": [
@@ -77385,6 +79059,10 @@
       [
         null,
         6
+      ],
+      [
+        null,
+        7
       ],
       [
         null,
@@ -77619,6 +79297,10 @@
       [
         1,
         155
+      ],
+      [
+        1,
+        156
       ]
     ],
     "Odamex|master2.odamex.net:15000": [
@@ -77845,6 +79527,10 @@
       [
         1,
         155
+      ],
+      [
+        1,
+        156
       ]
     ],
     "Odamex|voxelsoft.com:15000": [
@@ -77915,6 +79601,10 @@
       [
         1,
         123
+      ],
+      [
+        1,
+        125
       ]
     ],
     "OpenArena|dpmaster.deathmask.net:27950": [
@@ -78133,6 +79823,10 @@
       [
         1,
         110
+      ],
+      [
+        1,
+        109
       ],
       [
         1,
@@ -78367,6 +80061,10 @@
       [
         1,
         68
+      ],
+      [
+        1,
+        69
       ]
     ],
     "OpenArena|unique": [
@@ -78593,6 +80291,10 @@
       [
         null,
         120
+      ],
+      [
+        null,
+        120
       ]
     ],
     "OpenRA|master.openra.net": [
@@ -78651,6 +80353,10 @@
       null,
       null,
       null,
+      [
+        1,
+        356
+      ],
       [
         1,
         356
@@ -78715,6 +80421,10 @@
       [
         null,
         356
+      ],
+      [
+        null,
+        356
       ]
     ],
     "OpenRCT2|servers.openrct2.io": [
@@ -78776,6 +80486,10 @@
       [
         1,
         97
+      ],
+      [
+        1,
+        98
       ]
     ],
     "OpenTTD|servers.openttd.org": [
@@ -78837,6 +80551,10 @@
       [
         1,
         348
+      ],
+      [
+        1,
+        357
       ]
     ],
     "Operation Flashpoint / Arma: Cold War Assault|master.ofpisnotdead.com": [
@@ -78898,6 +80616,10 @@
       [
         1,
         23
+      ],
+      [
+        1,
+        23
       ]
     ],
     "Operation Flashpoint / Arma: Cold War Assault|unique": [
@@ -78956,6 +80678,10 @@
       null,
       null,
       null,
+      [
+        null,
+        23
+      ],
       [
         null,
         23
@@ -79173,6 +80899,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Painkiller|master.renwspy.com:28910": [
@@ -79230,6 +80957,10 @@
       null,
       null,
       null,
+      [
+        1,
+        2
+      ],
       [
         1,
         2
@@ -79439,6 +81170,10 @@
       [
         null,
         2
+      ],
+      [
+        null,
+        2
       ]
     ],
     "Pirates, Vikings, and Knights II|api.steampowered.com": [
@@ -79599,6 +81334,10 @@
       [
         1,
         36
+      ],
+      [
+        1,
+        32
       ]
     ],
     "Pirates, Vikings, and Knights II|unique": [
@@ -79759,6 +81498,10 @@
       [
         null,
         36
+      ],
+      [
+        null,
+        32
       ]
     ],
     "Post Scriptum|api.steampowered.com": [
@@ -79919,6 +81662,10 @@
       [
         1,
         38
+      ],
+      [
+        1,
+        35
       ]
     ],
     "Post Scriptum|unique": [
@@ -80079,6 +81826,10 @@
       [
         null,
         38
+      ],
+      [
+        null,
+        35
       ]
     ],
     "Postal 2|master-au.unrealarchive.org:27900": [
@@ -80305,6 +82056,10 @@
       [
         1,
         34
+      ],
+      [
+        1,
+        22
       ]
     ],
     "Postal 2|master.333networks.com:27900": [
@@ -80531,6 +82286,10 @@
       [
         1,
         40
+      ],
+      [
+        1,
+        29
       ]
     ],
     "Postal 2|master.eatsleeput.com:27900": [
@@ -80757,6 +82516,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        25
       ]
     ],
     "Postal 2|master.errorist.eu:27900": [
@@ -80983,6 +82746,10 @@
       [
         1,
         27
+      ],
+      [
+        1,
+        10
       ]
     ],
     "Postal 2|master.frag-net.com:27900": [
@@ -81209,6 +82976,10 @@
       [
         1,
         32
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Postal 2|master.fragaholic.com:27900": [
@@ -81435,6 +83206,10 @@
       [
         1,
         43
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Postal 2|master.gonespy.com:27900": [
@@ -81661,6 +83436,10 @@
       [
         1,
         36
+      ],
+      [
+        1,
+        18
       ]
     ],
     "Postal 2|master.newbiesplayground.net:27900": [
@@ -81887,6 +83666,10 @@
       [
         1,
         18
+      ],
+      [
+        1,
+        10
       ]
     ],
     "Postal 2|master.noccer.de:27900": [
@@ -82113,6 +83896,10 @@
       [
         1,
         36
+      ],
+      [
+        1,
+        24
       ]
     ],
     "Postal 2|unique": [
@@ -82339,6 +84126,10 @@
       [
         null,
         52
+      ],
+      [
+        null,
+        35
       ]
     ],
     "Project Reality: BF2|servers.realitymod.com": [
@@ -82397,6 +84188,10 @@
       null,
       null,
       null,
+      [
+        1,
+        22
+      ],
       [
         1,
         22
@@ -82626,6 +84421,10 @@
       [
         1,
         20551
+      ],
+      [
+        1,
+        21010
       ]
     ],
     "Project Zomboid|unique": [
@@ -82852,6 +84651,10 @@
       [
         null,
         20551
+      ],
+      [
+        null,
+        21010
       ]
     ],
     "Q3Rally|dpmaster.deathmask.net:27950": [
@@ -83062,6 +84865,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        5
       ],
       [
         1,
@@ -83304,6 +85111,10 @@
       [
         null,
         5
+      ],
+      [
+        null,
+        5
       ]
     ],
     "Quake (DarkPlaces)|dpm.dpmaster.org:27777": [
@@ -83530,6 +85341,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        9
       ]
     ],
     "Quake (DarkPlaces)|dpmaster.deathmask.net:27950": [
@@ -83756,6 +85571,10 @@
       [
         1,
         27
+      ],
+      [
+        1,
+        32
       ]
     ],
     "Quake (DarkPlaces)|dpmaster.tchr.no:27950": [
@@ -83967,6 +85786,7 @@
         0,
         null
       ],
+      null,
       null,
       null,
       null,
@@ -84196,6 +86016,10 @@
       [
         null,
         27
+      ],
+      [
+        null,
+        40
       ]
     ],
     "Quake 2|master.itbacon.com:27900": [
@@ -84386,6 +86210,10 @@
       [
         1,
         27
+      ],
+      [
+        1,
+        28
       ],
       [
         1,
@@ -84648,6 +86476,10 @@
       [
         1,
         412
+      ],
+      [
+        1,
+        413
       ]
     ],
     "Quake 2|master.quakeservers.net:27900": [
@@ -84874,6 +86706,10 @@
       [
         1,
         109
+      ],
+      [
+        1,
+        106
       ]
     ],
     "Quake 2|unique": [
@@ -85100,6 +86936,10 @@
       [
         null,
         431
+      ],
+      [
+        null,
+        430
       ]
     ],
     "Quake 3|dpmaster.deathmask.net:27950": [
@@ -85326,6 +87166,10 @@
       [
         1,
         206
+      ],
+      [
+        1,
+        212
       ]
     ],
     "Quake 3|master.huxxer.de:27950": [
@@ -85548,6 +87392,10 @@
       [
         1,
         86
+      ],
+      [
+        1,
+        88
       ],
       [
         1,
@@ -85778,6 +87626,10 @@
       [
         1,
         956
+      ],
+      [
+        1,
+        953
       ]
     ],
     "Quake 3|master.maverickservers.com:27950": [
@@ -86004,6 +87856,10 @@
       [
         1,
         488
+      ],
+      [
+        1,
+        486
       ]
     ],
     "Quake 3|master.quake3arena.com:27950": [
@@ -86230,6 +88086,10 @@
       [
         1,
         1072
+      ],
+      [
+        1,
+        1075
       ]
     ],
     "Quake 3|master0.excessiveplus.net:27950": [
@@ -86456,6 +88316,10 @@
       [
         1,
         236
+      ],
+      [
+        1,
+        243
       ]
     ],
     "Quake 3|unique": [
@@ -86682,6 +88546,10 @@
       [
         null,
         1605
+      ],
+      [
+        null,
+        1601
       ]
     ],
     "Quake 4|master.quakehub.net:27650": [
@@ -86904,6 +88772,10 @@
       [
         1,
         16
+      ],
+      [
+        1,
+        17
       ],
       [
         1,
@@ -87134,6 +89006,10 @@
       [
         1,
         23
+      ],
+      [
+        1,
+        24
       ]
     ],
     "Quake 4|unique": [
@@ -87360,6 +89236,10 @@
       [
         null,
         23
+      ],
+      [
+        null,
+        24
       ]
     ],
     "Quake Live|api.steampowered.com": [
@@ -87520,6 +89400,10 @@
       [
         1,
         959
+      ],
+      [
+        1,
+        954
       ]
     ],
     "Quake Live|unique": [
@@ -87680,6 +89564,10 @@
       [
         null,
         959
+      ],
+      [
+        null,
+        954
       ]
     ],
     "QuakeWorld|master.maraakate.org:27900": [
@@ -87906,6 +89794,10 @@
       [
         1,
         655
+      ],
+      [
+        1,
+        858
       ]
     ],
     "QuakeWorld|master.quakeservers.net:27000": [
@@ -88132,6 +90024,10 @@
       [
         1,
         631
+      ],
+      [
+        1,
+        659
       ]
     ],
     "QuakeWorld|master.quakeworld.nu:27000": [
@@ -88202,6 +90098,10 @@
       [
         1,
         293
+      ],
+      [
+        1,
+        294
       ]
     ],
     "QuakeWorld|qwmaster.fodquake.net:27000": [
@@ -88428,6 +90328,10 @@
       [
         1,
         597
+      ],
+      [
+        1,
+        595
       ]
     ],
     "QuakeWorld|unique": [
@@ -88654,6 +90558,10 @@
       [
         null,
         954
+      ],
+      [
+        null,
+        1181
       ]
     ],
     "RAGE Multiplayer (GTA V)|cdn.rage.mp": [
@@ -88715,6 +90623,10 @@
       [
         1,
         47
+      ],
+      [
+        1,
+        44
       ]
     ],
     "Red Alert: A Path Beyond|gsh.w3dhub.com": [
@@ -88773,6 +90685,10 @@
       null,
       null,
       null,
+      [
+        1,
+        3
+      ],
       [
         1,
         3
@@ -88837,6 +90753,10 @@
       [
         null,
         34
+      ],
+      [
+        null,
+        32
       ]
     ],
     "Red Eclipse|play.redeclipse.net:28800": [
@@ -89063,6 +90983,10 @@
       [
         1,
         17
+      ],
+      [
+        1,
+        16
       ]
     ],
     "Red Eclipse|unique": [
@@ -89289,6 +91213,10 @@
       [
         null,
         17
+      ],
+      [
+        null,
+        16
       ]
     ],
     "Renegade X|serverlist-rx.totemarts.services": [
@@ -89515,6 +91443,10 @@
       [
         1,
         9
+      ],
+      [
+        1,
+        8
       ]
     ],
     "Renegade X|unique": [
@@ -89741,6 +91673,10 @@
       [
         null,
         9
+      ],
+      [
+        null,
+        8
       ]
     ],
     "Return to Castle Wolfenstein|dpmaster.deathmask.net:27950": [
@@ -89967,6 +91903,10 @@
       [
         1,
         54
+      ],
+      [
+        1,
+        65
       ]
     ],
     "Return to Castle Wolfenstein|unique": [
@@ -90189,6 +92129,10 @@
       [
         null,
         126
+      ],
+      [
+        null,
+        170
       ],
       [
         null,
@@ -90419,6 +92363,10 @@
       [
         1,
         98
+      ],
+      [
+        1,
+        110
       ]
     ],
     "Return to Castle Wolfenstein|wolfmaster.s4ndmod.com:27950": [
@@ -90645,6 +92593,10 @@
       [
         1,
         169
+      ],
+      [
+        1,
+        159
       ]
     ],
     "Ricochet|api.steampowered.com": [
@@ -90805,6 +92757,10 @@
       [
         1,
         21
+      ],
+      [
+        1,
+        22
       ]
     ],
     "Ricochet|unique": [
@@ -90965,6 +92921,10 @@
       [
         null,
         21
+      ],
+      [
+        null,
+        22
       ]
     ],
     "Rigs of Rods|api.rigsofrods.org": [
@@ -91026,6 +92986,10 @@
       [
         1,
         16
+      ],
+      [
+        1,
+        16
       ]
     ],
     "Rigs of Rods|unique": [
@@ -91084,6 +93048,10 @@
       null,
       null,
       null,
+      [
+        null,
+        16
+      ],
       [
         null,
         16
@@ -91309,6 +93277,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        33
       ],
       [
         1,
@@ -91539,6 +93511,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        33
       ]
     ],
     "Rune|master.eatsleeput.com:27900": [
@@ -91761,6 +93737,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        33
       ],
       [
         1,
@@ -91991,6 +93971,10 @@
       [
         1,
         28
+      ],
+      [
+        1,
+        27
       ]
     ],
     "Rune|master.frag-net.com:27900": [
@@ -92217,6 +94201,10 @@
       [
         1,
         33
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Rune|master.fragaholic.com:27900": [
@@ -92439,6 +94427,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        33
       ],
       [
         1,
@@ -92669,6 +94661,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        33
       ]
     ],
     "Rune|master.newbiesplayground.net:27900": [
@@ -92895,6 +94891,10 @@
       [
         1,
         28
+      ],
+      [
+        1,
+        27
       ]
     ],
     "Rune|master.noccer.de:27900": [
@@ -93121,6 +95121,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        33
       ]
     ],
     "Rune|master.openspy.net:27900": [
@@ -93335,6 +95339,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Rune|master.opnheat.net:27900": [
@@ -93390,6 +95395,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -93469,6 +95478,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Rune|master2.opnheat.net:27900": [
@@ -93524,6 +95537,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -93765,6 +95782,10 @@
       [
         null,
         33
+      ],
+      [
+        null,
+        33
       ]
     ],
     "Rust|api.steampowered.com": [
@@ -93991,6 +96012,10 @@
       [
         1,
         11499
+      ],
+      [
+        1,
+        11508
       ]
     ],
     "Rust|unique": [
@@ -94217,6 +96242,10 @@
       [
         null,
         11499
+      ],
+      [
+        null,
+        11508
       ]
     ],
     "SRB2Kart|ms.kartkrew.org": [
@@ -94278,6 +96307,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "SRB2Kart|unique": [
@@ -94336,6 +96369,10 @@
       null,
       null,
       null,
+      [
+        null,
+        1
+      ],
       [
         null,
         1
@@ -94553,6 +96590,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "SWAT 4|master.renwspy.com:28910": [
@@ -94610,6 +96648,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -94843,6 +96885,10 @@
       [
         1,
         61
+      ],
+      [
+        1,
+        64
       ]
     ],
     "SWAT 4|unique": [
@@ -95069,6 +97115,10 @@
       [
         null,
         61
+      ],
+      [
+        null,
+        64
       ]
     ],
     "Saints Row 2|master.openspy.net:27900": [
@@ -95283,6 +97333,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Saints Row 2|master.renwspy.com:28910": [
@@ -95340,6 +97391,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -95531,6 +97586,7 @@
         null,
         7
       ],
+      null,
       null,
       null,
       null,
@@ -95766,6 +97822,10 @@
       [
         1,
         1380
+      ],
+      [
+        1,
+        1419
       ]
     ],
     "San Andreas Multiplayer (SA:MP / open.mp)|unique": [
@@ -95992,6 +98052,10 @@
       [
         null,
         1380
+      ],
+      [
+        null,
+        1419
       ]
     ],
     "Sauerbraten|master.sauerbraten.org:28787": [
@@ -96218,6 +98282,10 @@
       [
         1,
         62
+      ],
+      [
+        1,
+        64
       ]
     ],
     "Sauerbraten|unique": [
@@ -96444,6 +98512,10 @@
       [
         null,
         62
+      ],
+      [
+        null,
+        64
       ]
     ],
     "Savage: The Battle for Newerth|savagedrx.com": [
@@ -96502,6 +98574,10 @@
       null,
       null,
       null,
+      [
+        1,
+        8
+      ],
       [
         1,
         8
@@ -96566,6 +98642,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        7
       ]
     ],
     "Serious Sam 2|unique": [
@@ -96624,6 +98704,10 @@
       null,
       null,
       null,
+      [
+        null,
+        7
+      ],
       [
         null,
         7
@@ -96750,6 +98834,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        3
       ],
       [
         1,
@@ -97076,6 +99164,10 @@
       [
         1,
         71
+      ],
+      [
+        1,
+        69
       ]
     ],
     "Serious Sam: Second Encounter|master.333networks.com:27900": [
@@ -97298,6 +99390,10 @@
       [
         1,
         75
+      ],
+      [
+        1,
+        71
       ],
       [
         1,
@@ -97528,6 +99624,10 @@
       [
         1,
         72
+      ],
+      [
+        1,
+        71
       ]
     ],
     "Serious Sam: Second Encounter|master.errorist.eu:27900": [
@@ -97754,6 +99854,10 @@
       [
         1,
         68
+      ],
+      [
+        1,
+        71
       ]
     ],
     "Serious Sam: Second Encounter|master.frag-net.com:27900": [
@@ -97980,6 +100084,10 @@
       [
         1,
         71
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Serious Sam: Second Encounter|master.fragaholic.com:27900": [
@@ -98206,6 +100314,10 @@
       [
         1,
         70
+      ],
+      [
+        1,
+        73
       ]
     ],
     "Serious Sam: Second Encounter|master.gonespy.com:27900": [
@@ -98432,6 +100544,10 @@
       [
         1,
         71
+      ],
+      [
+        1,
+        69
       ]
     ],
     "Serious Sam: Second Encounter|master.newbiesplayground.net:27900": [
@@ -98658,6 +100774,10 @@
       [
         1,
         68
+      ],
+      [
+        1,
+        69
       ]
     ],
     "Serious Sam: Second Encounter|master.noccer.de:27900": [
@@ -98884,6 +101004,10 @@
       [
         1,
         71
+      ],
+      [
+        1,
+        69
       ]
     ],
     "Serious Sam: Second Encounter|master.openspy.net:27900": [
@@ -99098,6 +101222,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Serious Sam: Second Encounter|master.renwspy.com:28900": [
@@ -99155,6 +101280,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -99388,6 +101517,10 @@
       [
         null,
         72
+      ],
+      [
+        null,
+        73
       ]
     ],
     "Serious Sam|master-au.unrealarchive.org:27900": [
@@ -99614,6 +101747,10 @@
       [
         1,
         43
+      ],
+      [
+        1,
+        41
       ]
     ],
     "Serious Sam|master.333networks.com:27900": [
@@ -99840,6 +101977,10 @@
       [
         1,
         43
+      ],
+      [
+        1,
+        42
       ]
     ],
     "Serious Sam|master.eatsleeput.com:27900": [
@@ -100066,6 +102207,10 @@
       [
         1,
         42
+      ],
+      [
+        1,
+        41
       ]
     ],
     "Serious Sam|master.errorist.eu:27900": [
@@ -100292,6 +102437,10 @@
       [
         1,
         42
+      ],
+      [
+        1,
+        41
       ]
     ],
     "Serious Sam|master.frag-net.com:27900": [
@@ -100518,6 +102667,10 @@
       [
         1,
         43
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Serious Sam|master.fragaholic.com:27900": [
@@ -100744,6 +102897,10 @@
       [
         1,
         43
+      ],
+      [
+        1,
+        42
       ]
     ],
     "Serious Sam|master.gonespy.com:27900": [
@@ -100970,6 +103127,10 @@
       [
         1,
         43
+      ],
+      [
+        1,
+        41
       ]
     ],
     "Serious Sam|master.newbiesplayground.net:27900": [
@@ -101196,6 +103357,10 @@
       [
         1,
         42
+      ],
+      [
+        1,
+        41
       ]
     ],
     "Serious Sam|master.noccer.de:27900": [
@@ -101422,6 +103587,10 @@
       [
         1,
         43
+      ],
+      [
+        1,
+        41
       ]
     ],
     "Serious Sam|unique": [
@@ -101648,6 +103817,10 @@
       [
         null,
         43
+      ],
+      [
+        null,
+        42
       ]
     ],
     "SiN|master.maraakate.org:27900": [
@@ -101854,6 +104027,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        3
       ],
       [
         1,
@@ -102097,6 +104274,10 @@
       [
         null,
         3
+      ],
+      [
+        null,
+        3
       ]
     ],
     "Simutrans|servers.simutrans.org": [
@@ -102158,6 +104339,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        4
       ]
     ],
     "Simutrans|unique": [
@@ -102219,6 +104404,10 @@
       [
         null,
         4
+      ],
+      [
+        null,
+        8
       ]
     ],
     "Skyrim Together Reborn|skyrim-reborn-list.skyrim-together.com": [
@@ -102445,6 +104634,10 @@
       [
         1,
         92
+      ],
+      [
+        1,
+        94
       ]
     ],
     "Skyrim Together Reborn|unique": [
@@ -102671,6 +104864,10 @@
       [
         null,
         90
+      ],
+      [
+        null,
+        91
       ]
     ],
     "Smokin' Guns|master.smokin-guns.org:27950": [
@@ -102897,6 +105094,10 @@
       [
         1,
         10
+      ],
+      [
+        1,
+        9
       ]
     ],
     "Smokin' Guns|unique": [
@@ -103123,6 +105324,10 @@
       [
         null,
         10
+      ],
+      [
+        null,
+        9
       ]
     ],
     "Sniper Elite|master.openspy.net:27900": [
@@ -103337,6 +105542,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Sniper Elite|master.renwspy.com:28910": [
@@ -103401,6 +105607,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Sniper Elite|unique": [
@@ -103427,6 +105637,7 @@
         null,
         1
       ],
+      null,
       null,
       null,
       null,
@@ -103688,6 +105899,10 @@
       [
         1,
         69
+      ],
+      [
+        1,
+        71
       ]
     ],
     "Soldat|unique": [
@@ -103914,9 +106129,17 @@
       [
         null,
         69
+      ],
+      [
+        null,
+        71
       ]
     ],
     "Soldier of Fortune II|master-au.unrealarchive.org:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -104366,9 +106589,17 @@
       [
         1,
         58
+      ],
+      [
+        1,
+        57
       ]
     ],
     "Soldier of Fortune II|master.333networks.com:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -104818,9 +107049,17 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Soldier of Fortune II|master.errorist.eu:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -105270,9 +107509,17 @@
       [
         1,
         0
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Soldier of Fortune II|master.fragaholic.com:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -105722,9 +107969,17 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Soldier of Fortune II|master.newbiesplayground.net:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -106174,6 +108429,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Soldier of Fortune II|unique": [
@@ -106400,6 +108659,10 @@
       [
         null,
         58
+      ],
+      [
+        null,
+        57
       ]
     ],
     "Soldier of Fortune|gsm.qtracker.com:27900": [
@@ -106555,6 +108818,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        30
       ],
       [
         1,
@@ -106849,6 +109116,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|master.333networks.com:27900": [
@@ -107075,6 +109346,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|master.eatsleeput.com:27900": [
@@ -107301,6 +109576,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|master.errorist.eu:27900": [
@@ -107527,6 +109806,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|master.frag-net.com:27900": [
@@ -107753,6 +110036,10 @@
       [
         1,
         32
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Soldier of Fortune|master.fragaholic.com:27900": [
@@ -107979,6 +110266,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|master.gonespy.com:27900": [
@@ -108205,6 +110496,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|master.newbiesplayground.net:27900": [
@@ -108431,6 +110726,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|master.noccer.de:27900": [
@@ -108657,6 +110956,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|sof1master.megalag.org:28900": [
@@ -108718,6 +111021,10 @@
       [
         1,
         32
+      ],
+      [
+        1,
+        31
       ]
     ],
     "Soldier of Fortune|unique": [
@@ -108944,6 +111251,10 @@
       [
         null,
         32
+      ],
+      [
+        null,
+        31
       ]
     ],
     "Sonic Robo Blast 2|ds.ms.srb2.org": [
@@ -109005,6 +111316,10 @@
       [
         1,
         41
+      ],
+      [
+        1,
+        44
       ]
     ],
     "Sonic Robo Blast 2|ms.weissblatt.cc": [
@@ -109066,6 +111381,10 @@
       [
         1,
         44
+      ],
+      [
+        1,
+        45
       ]
     ],
     "Sonic Robo Blast 2|unique": [
@@ -109124,6 +111443,10 @@
       null,
       null,
       null,
+      [
+        null,
+        47
+      ],
       [
         null,
         47
@@ -109287,6 +111610,10 @@
       [
         1,
         1975
+      ],
+      [
+        1,
+        1963
       ]
     ],
     "Soulmask|unique": [
@@ -109447,6 +111774,10 @@
       [
         null,
         1975
+      ],
+      [
+        null,
+        1963
       ]
     ],
     "Space Station 13|unique": [
@@ -109505,6 +111836,10 @@
       null,
       null,
       null,
+      [
+        null,
+        1
+      ],
       [
         null,
         1
@@ -109569,6 +111904,10 @@
       [
         1,
         85
+      ],
+      [
+        1,
+        87
       ]
     ],
     "Space Station 14|hub.spacestation14.com": [
@@ -109795,6 +112134,10 @@
       [
         1,
         196
+      ],
+      [
+        1,
+        200
       ]
     ],
     "Space Station 14|unique": [
@@ -110021,6 +112364,10 @@
       [
         null,
         100
+      ],
+      [
+        null,
+        106
       ]
     ],
     "Star Trek: Bridge Commander|master.openspy.net:27900": [
@@ -110235,6 +112582,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Star Trek: Bridge Commander|master.renwspy.com:28910": [
@@ -110292,6 +112640,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -110456,9 +112808,14 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Star Trek: Elite Force II|ef2master.sfu-server.de:29250": [
+      [
+        1,
+        6
+      ],
       [
         1,
         6
@@ -110908,9 +113265,17 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        6
       ]
     ],
     "Star Trek: Elite Force II|master.stef2.daggolin.de:29250": [
+      [
+        1,
+        6
+      ],
       [
         1,
         6
@@ -111360,6 +113725,10 @@
       [
         null,
         6
+      ],
+      [
+        null,
+        6
       ]
     ],
     "Star Trek: Voyager Elite Force|efmaster.tjps.eu:27953": [
@@ -111586,6 +113955,10 @@
       [
         1,
         38
+      ],
+      [
+        1,
+        42
       ]
     ],
     "Star Trek: Voyager Elite Force|master.stef1.daggolin.de:27953": [
@@ -111812,6 +114185,10 @@
       [
         1,
         40
+      ],
+      [
+        1,
+        43
       ]
     ],
     "Star Trek: Voyager Elite Force|master.stvef.org:27953": [
@@ -112038,6 +114415,10 @@
       [
         1,
         39
+      ],
+      [
+        1,
+        42
       ]
     ],
     "Star Trek: Voyager Elite Force|unique": [
@@ -112264,6 +114645,10 @@
       [
         null,
         41
+      ],
+      [
+        null,
+        45
       ]
     ],
     "Star Wars Jedi Knight II: Jedi Outcast|master.jk2mv.org:28060": [
@@ -112490,6 +114875,10 @@
       [
         1,
         61
+      ],
+      [
+        1,
+        60
       ]
     ],
     "Star Wars Jedi Knight II: Jedi Outcast|master.jkhub.org:28060": [
@@ -112716,6 +115105,10 @@
       [
         1,
         72
+      ],
+      [
+        1,
+        71
       ]
     ],
     "Star Wars Jedi Knight II: Jedi Outcast|master.ouned.de:28060": [
@@ -112942,6 +115335,10 @@
       [
         1,
         61
+      ],
+      [
+        1,
+        60
       ]
     ],
     "Star Wars Jedi Knight II: Jedi Outcast|unique": [
@@ -113168,6 +115565,10 @@
       [
         null,
         75
+      ],
+      [
+        null,
+        74
       ]
     ],
     "Star Wars Jedi Knight: Jedi Academy|master.jk2mv.org:29060": [
@@ -113386,6 +115787,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        5
       ],
       [
         1,
@@ -113620,6 +116025,10 @@
       [
         1,
         269
+      ],
+      [
+        1,
+        261
       ]
     ],
     "Star Wars Jedi Knight: Jedi Academy|unique": [
@@ -113846,6 +116255,10 @@
       [
         null,
         269
+      ],
+      [
+        null,
+        261
       ]
     ],
     "Star Wars: Republic Commando|master.openspy.net:27900": [
@@ -114060,6 +116473,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Star Wars: Republic Commando|master.renwspy.com:28910": [
@@ -114124,6 +116538,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Star Wars: Republic Commando|swrcommando.master.opnheat.net:27900": [
@@ -114179,6 +116597,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -114381,6 +116803,7 @@
         null,
         11
       ],
+      null,
       null,
       null,
       null,
@@ -114601,6 +117024,7 @@
         0,
         null
       ],
+      null,
       null,
       null,
       null,
@@ -114830,6 +117254,10 @@
       [
         1,
         50
+      ],
+      [
+        1,
+        51
       ]
     ],
     "Starsiege: Tribes|t1m1.tribes0.com:28000": [
@@ -115044,6 +117472,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Starsiege: Tribes|unique": [
@@ -115165,6 +117594,10 @@
       [
         null,
         50
+      ],
+      [
+        null,
+        51
       ]
     ],
     "SuperTuxKart|online.supertuxkart.net": [
@@ -115226,6 +117659,10 @@
       [
         1,
         44
+      ],
+      [
+        1,
+        43
       ]
     ],
     "Survive the Nights|api.steampowered.com": [
@@ -115386,6 +117823,10 @@
       [
         1,
         66
+      ],
+      [
+        1,
+        54
       ]
     ],
     "Survive the Nights|unique": [
@@ -115546,6 +117987,10 @@
       [
         null,
         66
+      ],
+      [
+        null,
+        54
       ]
     ],
     "Sven Co-op|api.steampowered.com": [
@@ -115706,6 +118151,10 @@
       [
         1,
         345
+      ],
+      [
+        1,
+        335
       ]
     ],
     "Sven Co-op|unique": [
@@ -115866,6 +118315,10 @@
       [
         null,
         345
+      ],
+      [
+        null,
+        335
       ]
     ],
     "THUG Pro|master.openspy.net:27900": [
@@ -116080,6 +118533,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "THUG Pro|master.renwspy.com:28910": [
@@ -116144,6 +118598,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "THUG Pro|thugpro.master.opnheat.net:28910": [
@@ -116199,6 +118657,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -116374,6 +118836,10 @@
       [
         1,
         135
+      ],
+      [
+        1,
+        75
       ]
     ],
     "Team Fortress 2 Classified|unique": [
@@ -116534,6 +119000,10 @@
       [
         null,
         135
+      ],
+      [
+        null,
+        75
       ]
     ],
     "Team Fortress 2|api.steampowered.com": [
@@ -116760,6 +119230,10 @@
       [
         1,
         2067
+      ],
+      [
+        1,
+        2124
       ]
     ],
     "Team Fortress 2|unique": [
@@ -116986,6 +119460,10 @@
       [
         null,
         2067
+      ],
+      [
+        null,
+        2124
       ]
     ],
     "Team Fortress Classic|api.steampowered.com": [
@@ -117146,6 +119624,10 @@
       [
         1,
         160
+      ],
+      [
+        1,
+        165
       ]
     ],
     "Team Fortress Classic|unique": [
@@ -117306,6 +119788,10 @@
       [
         null,
         160
+      ],
+      [
+        null,
+        165
       ]
     ],
     "Terasology|meta.terasology.org": [
@@ -117364,6 +119850,10 @@
       null,
       null,
       null,
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -117428,9 +119918,17 @@
       [
         null,
         1
+      ],
+      [
+        null,
+        1
       ]
     ],
     "Tesseract|master.tesseract.gg:41999": [
+      [
+        1,
+        4
+      ],
       [
         1,
         4
@@ -117880,6 +120378,10 @@
       [
         null,
         4
+      ],
+      [
+        null,
+        4
       ]
     ],
     "The Elder Scrolls III: Morrowind (TES3MP)|master.tes3mp.com": [
@@ -117941,6 +120443,10 @@
       [
         1,
         111
+      ],
+      [
+        1,
+        106
       ]
     ],
     "The Elder Scrolls III: Morrowind (TES3MP)|unique": [
@@ -118002,6 +120508,10 @@
       [
         null,
         111
+      ],
+      [
+        null,
+        106
       ]
     ],
     "The Front|api.steampowered.com": [
@@ -118162,6 +120672,10 @@
       [
         1,
         58
+      ],
+      [
+        1,
+        60
       ]
     ],
     "The Front|unique": [
@@ -118322,6 +120836,10 @@
       [
         null,
         58
+      ],
+      [
+        null,
+        60
       ]
     ],
     "Tiberian Sun: Reborn|gsh.w3dhub.com": [
@@ -118383,6 +120901,10 @@
       [
         1,
         2
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Tiberian Sun: Reborn|unique": [
@@ -118444,6 +120966,10 @@
       [
         null,
         34
+      ],
+      [
+        null,
+        32
       ]
     ],
     "Tom Clancy's Rainbow Six 3: Raven Shield|openrvs.org": [
@@ -118502,6 +121028,10 @@
       null,
       null,
       null,
+      [
+        1,
+        24
+      ],
       [
         1,
         24
@@ -118719,6 +121249,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Tony Hawk's American Wasteland|master.renwspy.com:28910": [
@@ -118783,6 +121314,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Tony Hawk's American Wasteland|rethawed.master.opnheat.net:28910": [
@@ -118838,6 +121373,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -119067,6 +121606,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Tony Hawk's Pro Skater 4|master.renwspy.com:28910": [
@@ -119124,6 +121664,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -119285,6 +121829,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Transfusion|dpmaster.deathmask.net:27950": [
@@ -119343,6 +121888,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -119568,6 +122117,10 @@
       [
         1,
         9
+      ],
+      [
+        1,
+        6
       ],
       [
         1,
@@ -119798,6 +122351,10 @@
       [
         null,
         6
+      ],
+      [
+        null,
+        6
       ]
     ],
     "Tribes 2|master.tribesnext.com": [
@@ -120020,6 +122577,10 @@
       [
         1,
         34
+      ],
+      [
+        1,
+        35
       ],
       [
         1,
@@ -120250,6 +122811,10 @@
       [
         null,
         35
+      ],
+      [
+        null,
+        35
       ]
     ],
     "Tribes: Vengeance|master.openspy.net:27900": [
@@ -120464,6 +123029,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Tribes: Vengeance|master.renwspy.com:28910": [
@@ -120521,6 +123087,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -120724,6 +123294,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Turok 2|gsm.qtracker.com:27900": [
@@ -120883,6 +123454,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        1
       ],
       [
         1,
@@ -121173,6 +123748,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Turok 2|master.333networks.com:27900": [
@@ -121367,6 +123946,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -121625,6 +124208,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Turok 2|master.errorist.eu:27900": [
@@ -121819,6 +124406,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -122077,6 +124668,10 @@
       [
         1,
         0
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Turok 2|master.fragaholic.com:27900": [
@@ -122271,6 +124866,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -122529,6 +125128,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Turok 2|master.newbiesplayground.net:27900": [
@@ -122715,6 +125318,10 @@
       [
         1,
         4
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -122981,6 +125588,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Turok 2|unique": [
@@ -123171,6 +125782,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Unreal 2: XMP|xmpcommunity.com": [
@@ -123229,6 +125841,10 @@
       null,
       null,
       null,
+      [
+        1,
+        4
+      ],
       [
         1,
         4
@@ -123455,9 +126071,17 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Unreal Tournament 2003|master-au.unrealarchive.org:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -123907,9 +126531,17 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Unreal Tournament 2003|master.eatsleeput.com:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -124359,6 +126991,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Unreal Tournament 2003|master.frag-net.com:27900": [
@@ -124585,9 +127221,17 @@
       [
         1,
         0
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Unreal Tournament 2003|master.fragaholic.com:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -125037,9 +127681,17 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Unreal Tournament 2003|master.newbiesplayground.net:27900": [
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -125489,6 +128141,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Unreal Tournament 2003|master.renwspy.com:28910": [
@@ -125546,6 +128202,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -125620,6 +128280,7 @@
         null,
         1
       ],
+      null,
       null
     ],
     "Unreal Tournament 2003|utmaster.openspy.net:28902": [
@@ -125834,9 +128495,14 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Unreal Tournament 2004|master-au.unrealarchive.org:27900": [
+      [
+        1,
+        3
+      ],
       [
         1,
         3
@@ -126286,9 +128952,17 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Unreal Tournament 2004|master.eatsleeput.com:27900": [
+      [
+        1,
+        3
+      ],
       [
         1,
         3
@@ -126738,9 +129412,17 @@
       [
         1,
         3
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Unreal Tournament 2004|master.fragaholic.com:27900": [
+      [
+        1,
+        3
+      ],
       [
         1,
         3
@@ -127190,9 +129872,17 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Unreal Tournament 2004|master.newbiesplayground.net:27900": [
+      [
+        1,
+        3
+      ],
       [
         1,
         3
@@ -127642,6 +130332,10 @@
       [
         1,
         3
+      ],
+      [
+        1,
+        3
       ]
     ],
     "Unreal Tournament 2004|master.renwspy.com:28902": [
@@ -127699,6 +130393,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -127932,6 +130630,10 @@
       [
         null,
         606
+      ],
+      [
+        null,
+        606
       ]
     ],
     "Unreal Tournament 2004|ut2004master.333networks.com:28902": [
@@ -128158,6 +130860,10 @@
       [
         1,
         597
+      ],
+      [
+        1,
+        596
       ]
     ],
     "Unreal Tournament 2004|ut2004master.errorist.eu:28902": [
@@ -128384,6 +131090,10 @@
       [
         1,
         558
+      ],
+      [
+        1,
+        555
       ]
     ],
     "Unreal Tournament 2004|ut2004master.gonespy.com:28902": [
@@ -128610,6 +131320,10 @@
       [
         1,
         551
+      ],
+      [
+        1,
+        548
       ]
     ],
     "Unreal Tournament 2004|utmaster.openspy.net:28902": [
@@ -128824,6 +131538,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Unreal Tournament 2004|utmaster.opnheat.net:28902": [
@@ -128894,6 +131609,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Unreal Tournament 2004|utmaster2.opnheat.net:28902": [
@@ -128949,6 +131668,10 @@
       null,
       null,
       null,
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -129178,6 +131901,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Unreal Tournament 3|master.renwspy.com:28910": [
@@ -129235,6 +131959,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -129312,6 +132040,10 @@
       [
         1,
         1
+      ],
+      [
+        1,
+        1
       ]
     ],
     "Unreal Tournament 3|unique": [
@@ -129382,6 +132114,10 @@
       [
         null,
         14
+      ],
+      [
+        null,
+        14
       ]
     ],
     "Unreal Tournament 3|ut3.sk:28910": [
@@ -129448,6 +132184,10 @@
       [
         1,
         16
+      ],
+      [
+        1,
+        14
       ],
       [
         1,
@@ -129678,6 +132418,10 @@
       [
         1,
         33
+      ],
+      [
+        1,
+        33
       ]
     ],
     "Unreal Tournament 4 (pre-alpha)|unique": [
@@ -129865,6 +132609,10 @@
       [
         null,
         33
+      ],
+      [
+        null,
+        33
       ]
     ],
     "Unreal Tournament 99|gsm.qtracker.com:27900": [
@@ -130031,6 +132779,10 @@
       [
         1,
         330
+      ],
+      [
+        1,
+        316
       ],
       [
         1,
@@ -130317,6 +133069,10 @@
       [
         1,
         789
+      ],
+      [
+        1,
+        792
       ]
     ],
     "Unreal Tournament 99|master-au.unrealarchive.org:27900": [
@@ -130543,6 +133299,10 @@
       [
         1,
         929
+      ],
+      [
+        1,
+        938
       ]
     ],
     "Unreal Tournament 99|master.333networks.com:27900": [
@@ -130769,6 +133529,10 @@
       [
         1,
         930
+      ],
+      [
+        1,
+        946
       ]
     ],
     "Unreal Tournament 99|master.eatsleeput.com:27900": [
@@ -130995,6 +133759,10 @@
       [
         1,
         931
+      ],
+      [
+        1,
+        942
       ]
     ],
     "Unreal Tournament 99|master.errorist.eu:27900": [
@@ -131221,6 +133989,10 @@
       [
         1,
         930
+      ],
+      [
+        1,
+        942
       ]
     ],
     "Unreal Tournament 99|master.exsurge.net:27900": [
@@ -131279,6 +134051,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -131673,6 +134449,10 @@
       [
         1,
         932
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Unreal Tournament 99|master.fragaholic.com:27900": [
@@ -131899,6 +134679,10 @@
       [
         1,
         931
+      ],
+      [
+        1,
+        946
       ]
     ],
     "Unreal Tournament 99|master.gonespy.com:27900": [
@@ -132125,6 +134909,10 @@
       [
         1,
         932
+      ],
+      [
+        1,
+        945
       ]
     ],
     "Unreal Tournament 99|master.newbiesplayground.net:27900": [
@@ -132351,6 +135139,10 @@
       [
         1,
         922
+      ],
+      [
+        1,
+        941
       ]
     ],
     "Unreal Tournament 99|master.noccer.de:27900": [
@@ -132577,6 +135369,10 @@
       [
         1,
         928
+      ],
+      [
+        1,
+        938
       ]
     ],
     "Unreal Tournament 99|master.oldunreal.com:27900": [
@@ -132803,6 +135599,10 @@
       [
         1,
         922
+      ],
+      [
+        1,
+        941
       ]
     ],
     "Unreal Tournament 99|master.openspy.net:27900": [
@@ -133017,6 +135817,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Unreal Tournament 99|master.opnheat.net:27900": [
@@ -133072,6 +135873,10 @@
       null,
       null,
       null,
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -133151,6 +135956,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Unreal Tournament 99|master2.opnheat.net:27900": [
@@ -133206,6 +136015,10 @@
       null,
       null,
       null,
+      [
+        1,
+        1
+      ],
       [
         1,
         1
@@ -133447,6 +136260,10 @@
       [
         null,
         935
+      ],
+      [
+        null,
+        949
       ]
     ],
     "Unreal|gsm.qtracker.com:27900": [
@@ -133606,6 +136423,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        5
       ],
       [
         1,
@@ -133896,6 +136717,10 @@
       [
         1,
         87
+      ],
+      [
+        1,
+        83
       ]
     ],
     "Unreal|master.333networks.com:27900": [
@@ -134122,6 +136947,10 @@
       [
         1,
         85
+      ],
+      [
+        1,
+        80
       ]
     ],
     "Unreal|master.eatsleeput.com:27900": [
@@ -134348,6 +137177,10 @@
       [
         1,
         86
+      ],
+      [
+        1,
+        81
       ]
     ],
     "Unreal|master.errorist.eu:27900": [
@@ -134574,6 +137407,10 @@
       [
         1,
         86
+      ],
+      [
+        1,
+        82
       ]
     ],
     "Unreal|master.exsurge.net:27900": [
@@ -134632,6 +137469,10 @@
       [
         0,
         null
+      ],
+      [
+        1,
+        0
       ],
       [
         1,
@@ -135026,6 +137867,10 @@
       [
         1,
         84
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Unreal|master.fragaholic.com:27900": [
@@ -135252,6 +138097,10 @@
       [
         1,
         85
+      ],
+      [
+        1,
+        80
       ]
     ],
     "Unreal|master.gonespy.com:27900": [
@@ -135478,6 +138327,10 @@
       [
         1,
         86
+      ],
+      [
+        1,
+        82
       ]
     ],
     "Unreal|master.hypercoop.tk:27900": [
@@ -135704,6 +138557,10 @@
       [
         1,
         74
+      ],
+      [
+        1,
+        71
       ]
     ],
     "Unreal|master.newbiesplayground.net:27900": [
@@ -135930,6 +138787,10 @@
       [
         1,
         86
+      ],
+      [
+        1,
+        82
       ]
     ],
     "Unreal|master.noccer.de:27900": [
@@ -136156,6 +139017,10 @@
       [
         1,
         86
+      ],
+      [
+        1,
+        82
       ]
     ],
     "Unreal|master.oldunreal.com:27900": [
@@ -136382,6 +139247,10 @@
       [
         1,
         86
+      ],
+      [
+        1,
+        82
       ]
     ],
     "Unreal|master.openspy.net:27900": [
@@ -136596,6 +139465,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Unreal|master.opnheat.net:27900": [
@@ -136651,6 +139521,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -136730,6 +139604,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Unreal|master2.opnheat.net:27900": [
@@ -136785,6 +139663,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -137026,6 +139908,10 @@
       [
         null,
         87
+      ],
+      [
+        null,
+        83
       ]
     ],
     "Unturned|api.steampowered.com": [
@@ -137252,6 +140138,10 @@
       [
         1,
         1758
+      ],
+      [
+        1,
+        1779
       ]
     ],
     "Unturned|unique": [
@@ -137478,6 +140368,10 @@
       [
         null,
         1758
+      ],
+      [
+        null,
+        1779
       ]
     ],
     "Unvanquished|master.unvanquished.net:27950": [
@@ -137539,6 +140433,10 @@
       [
         1,
         17
+      ],
+      [
+        1,
+        16
       ]
     ],
     "Unvanquished|unique": [
@@ -137600,6 +140498,10 @@
       [
         null,
         17
+      ],
+      [
+        null,
+        16
       ]
     ],
     "Urban Terror|master.urbanterror.info:27900": [
@@ -137826,6 +140728,10 @@
       [
         1,
         284
+      ],
+      [
+        1,
+        300
       ]
     ],
     "Urban Terror|master2.urbanterror.info:27900": [
@@ -138052,6 +140958,10 @@
       [
         1,
         285
+      ],
+      [
+        1,
+        300
       ]
     ],
     "Urban Terror|unique": [
@@ -138278,6 +141188,10 @@
       [
         null,
         299
+      ],
+      [
+        null,
+        314
       ]
     ],
     "Valheim|api.steampowered.com": [
@@ -138504,6 +141418,10 @@
       [
         1,
         17570
+      ],
+      [
+        1,
+        17540
       ]
     ],
     "Valheim|unique": [
@@ -138730,6 +141648,10 @@
       [
         null,
         17570
+      ],
+      [
+        null,
+        17540
       ]
     ],
     "Vice City Multiplayer (VC:MP)|master.vc-mp.org": [
@@ -138791,6 +141713,10 @@
       [
         1,
         62
+      ],
+      [
+        1,
+        65
       ]
     ],
     "Vice City Multiplayer (VC:MP)|unique": [
@@ -138852,6 +141778,10 @@
       [
         null,
         62
+      ],
+      [
+        null,
+        65
       ]
     ],
     "Vietcong 2|master.openspy.net:27900": [
@@ -139066,6 +141996,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Vietcong 2|master.renwspy.com:28910": [
@@ -139123,6 +142054,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -139317,6 +142252,7 @@
         null,
         2
       ],
+      null,
       null,
       null,
       null,
@@ -139552,6 +142488,10 @@
       [
         1,
         53
+      ],
+      [
+        1,
+        57
       ]
     ],
     "Vietcong|51.68.46.73:28900": [
@@ -139778,6 +142718,10 @@
       [
         1,
         54
+      ],
+      [
+        1,
+        59
       ]
     ],
     "Vietcong|master.openspy.net:27900": [
@@ -139992,6 +142936,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Vietcong|master.renwspy.com:28910": [
@@ -140049,6 +142994,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -140282,6 +143231,10 @@
       [
         null,
         54
+      ],
+      [
+        null,
+        59
       ]
     ],
     "Vintage Story|masterserver.vintagestory.at": [
@@ -140508,6 +143461,10 @@
       [
         1,
         2504
+      ],
+      [
+        1,
+        2551
       ]
     ],
     "Vintage Story|unique": [
@@ -140734,6 +143691,10 @@
       [
         null,
         2503
+      ],
+      [
+        null,
+        2550
       ]
     ],
     "Warfork|dpmaster.deathmask.net:27950": [
@@ -140952,6 +143913,10 @@
       [
         1,
         93
+      ],
+      [
+        1,
+        92
       ],
       [
         1,
@@ -141186,6 +144151,10 @@
       [
         1,
         92
+      ],
+      [
+        1,
+        92
       ]
     ],
     "Warfork|unique": [
@@ -141404,6 +144373,10 @@
       [
         null,
         93
+      ],
+      [
+        null,
+        92
       ],
       [
         null,
@@ -141638,6 +144611,10 @@
       [
         1,
         22
+      ],
+      [
+        1,
+        22
       ]
     ],
     "Warsow|dpmaster.tchr.no:27950": [
@@ -141849,6 +144826,7 @@
         0,
         null
       ],
+      null,
       null,
       null,
       null,
@@ -142078,6 +145056,10 @@
       [
         null,
         22
+      ],
+      [
+        null,
+        22
       ]
     ],
     "Wheel of Time|master-au.unrealarchive.org:27900": [
@@ -142296,6 +145278,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        8
       ],
       [
         1,
@@ -142530,6 +145516,10 @@
       [
         1,
         8
+      ],
+      [
+        1,
+        8
       ]
     ],
     "Wheel of Time|master.eatsleeput.com:27900": [
@@ -142748,6 +145738,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        8
       ],
       [
         1,
@@ -142982,6 +145976,10 @@
       [
         1,
         8
+      ],
+      [
+        1,
+        8
       ]
     ],
     "Wheel of Time|master.frag-net.com:27900": [
@@ -143208,6 +146206,10 @@
       [
         1,
         8
+      ],
+      [
+        0,
+        null
       ]
     ],
     "Wheel of Time|master.fragaholic.com:27900": [
@@ -143426,6 +146428,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        8
       ],
       [
         1,
@@ -143660,6 +146666,10 @@
       [
         1,
         8
+      ],
+      [
+        1,
+        8
       ]
     ],
     "Wheel of Time|master.newbiesplayground.net:27900": [
@@ -143878,6 +146888,10 @@
       [
         1,
         6
+      ],
+      [
+        1,
+        8
       ],
       [
         1,
@@ -144112,6 +147126,10 @@
       [
         1,
         8
+      ],
+      [
+        1,
+        8
       ]
     ],
     "Wheel of Time|master.opnheat.net:27900": [
@@ -144182,6 +147200,10 @@
       [
         1,
         0
+      ],
+      [
+        1,
+        0
       ]
     ],
     "Wheel of Time|master2.opnheat.net:27900": [
@@ -144237,6 +147259,10 @@
       null,
       null,
       null,
+      [
+        1,
+        0
+      ],
       [
         1,
         0
@@ -144478,6 +147504,10 @@
       [
         null,
         8
+      ],
+      [
+        null,
+        8
       ]
     ],
     "Wolfenstein: Enemy Territory|etmaster.idsoftware.com:27950": [
@@ -144704,6 +147734,10 @@
       [
         1,
         550
+      ],
+      [
+        1,
+        546
       ]
     ],
     "Wolfenstein: Enemy Territory|master.etlegacy.com:27950": [
@@ -144930,6 +147964,10 @@
       [
         1,
         445
+      ],
+      [
+        1,
+        442
       ]
     ],
     "Wolfenstein: Enemy Territory|unique": [
@@ -145156,6 +148194,10 @@
       [
         null,
         631
+      ],
+      [
+        null,
+        623
       ]
     ],
     "Wolfenstein: Enemy Territory|wolfmaster.idsoftware.com:27950": [
@@ -145382,6 +148424,10 @@
       [
         1,
         71
+      ],
+      [
+        1,
+        71
       ]
     ],
     "World of Padman|master.worldofpadman.com:27955": [
@@ -145600,6 +148646,10 @@
       [
         1,
         8
+      ],
+      [
+        1,
+        7
       ],
       [
         1,
@@ -145834,6 +148884,10 @@
       [
         1,
         7
+      ],
+      [
+        1,
+        7
       ]
     ],
     "World of Padman|unique": [
@@ -146060,6 +149114,10 @@
       [
         null,
         7
+      ],
+      [
+        null,
+        7
       ]
     ],
     "Xash3D FWGS (Half-Life)|unique": [
@@ -146121,6 +149179,10 @@
       [
         null,
         8
+      ],
+      [
+        null,
+        7
       ]
     ],
     "Xash3D FWGS (Half-Life)|xash.su": [
@@ -146182,6 +149244,10 @@
       [
         1,
         8
+      ],
+      [
+        1,
+        7
       ]
     ],
     "Xonotic|dpm.dpmaster.org:27777": [
@@ -146408,6 +149474,10 @@
       [
         1,
         266
+      ],
+      [
+        1,
+        268
       ]
     ],
     "Xonotic|dpmaster.deathmask.net:27950": [
@@ -146634,6 +149704,10 @@
       [
         1,
         293
+      ],
+      [
+        1,
+        300
       ]
     ],
     "Xonotic|dpmaster.tchr.no:27950": [
@@ -146845,6 +149919,7 @@
         0,
         null
       ],
+      null,
       null,
       null,
       null,
@@ -147074,6 +150149,10 @@
       [
         null,
         373
+      ],
+      [
+        null,
+        378
       ]
     ],
     "Zandronum|master.zandronum.com:15300": [
@@ -147300,6 +150379,10 @@
       [
         1,
         753
+      ],
+      [
+        1,
+        739
       ]
     ],
     "Zombie Panic! Source|api.steampowered.com": [
@@ -147460,6 +150543,10 @@
       [
         1,
         29
+      ],
+      [
+        1,
+        29
       ]
     ],
     "Zombie Panic! Source|unique": [
@@ -147616,6 +150703,10 @@
       [
         null,
         30
+      ],
+      [
+        null,
+        29
       ],
       [
         null,
