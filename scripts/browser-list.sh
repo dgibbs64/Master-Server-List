@@ -60,7 +60,7 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 	BEGIN {
 		while ((getline line < prev) > 0) {
 			split(line, f, "\t")
-			if (f[1] == "" || f[2] == "") continue
+			if (f[1] == "" || f[2] == "" || f[2] ~ /:0+$/) continue
 			pk = f[1] SUBSEP f[2]
 			first[pk] = f[3]
 			last[pk] = f[4]
@@ -87,6 +87,7 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 		for (i = 1; i <= n; i++) {
 			k = order[i]
 			if (port[k] != "") sub(/:[0-9]+$/, ":" port[k], addr[k])
+			if (addr[k] ~ /:0+$/) { order[i] = ""; continue }
 			sk = game[k] SUBSEP addr[k]
 			if (!(sk in head)) { head[sk] = k; continue }
 			h = head[sk]

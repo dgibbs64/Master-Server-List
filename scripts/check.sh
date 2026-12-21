@@ -6,6 +6,7 @@ today="$(date -u +%F)"
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 min_interval="${MASTER_MIN_INTERVAL:-10}"
 retry_delay="${MASTER_RETRY_DELAY:-30}"
+silent_limit=3
 workers="${MASTER_WORKERS:-16}"
 recheck="${MASTER_RECHECK:-}"
 page_gap="${MASTER_PAGE_GAP:-1}"
@@ -516,9 +517,9 @@ probe() {
 }
 
 check_group() {
-	local queue_file="$1" result_file="$2" gap="$3" budget="$4" attempt entry host endpoint cached due addrfile status servers error pause earliest
-	local -a pending queue waiting fields
-	local -A retry_after=() transport_down=() address_indexed=() probed=()
+	local queue_file="$1" result_file="$2" gap="$3" budget="$4" attempt entry host endpoint cached cached_error streak due addrfile status servers error pause earliest
+	local -a pending queue waiting fields unprobed retried
+	local -A retry_after=() transport_down=() address_indexed=() probed=() answered=() silent_streak=()
 	local next_query=0
 	reply="$(mktemp)"
 	collected="$(mktemp)"
@@ -528,6 +529,7 @@ check_group() {
 		queue=("${pending[@]}")
 		pending=()
 		transport_down=()
+		silent_streak=()
 		while ((${#queue[@]})); do
 			waiting=()
 			earliest=0
@@ -536,9 +538,10 @@ check_group() {
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false
-				if [[ ("${fields[1]}" == gamespy || "${fields[1]}" == tcp) && -n "${transport_down[${endpoint}]:-}" ]]; then
-					# A refused connection is shared by every game on this endpoint.
-					status=no-response servers="" error=connection-failed cached=true
+				cached_error="${transport_down[${endpoint}]:-}"
+				if [[ "${fields[1]}" =~ ^(gamespy|enctypex|tcp)$ && -n "${cached_error}" ]]; then
+					# A refused or silent connection is shared by every game on this endpoint.
+					status=no-response servers="" error="${cached_error}" cached=true
 				elif [[ "${budget}" == 0 ]]; then
 					status=skip servers="" error=budget-spent
 				else
@@ -562,7 +565,18 @@ check_group() {
 					[[ "${status}" == skip ]] || next_query=$((SECONDS + gap))
 					if [[ -n "${budget}" && "${status}" != skip ]]; then budget=$((budget - 1)); fi
 					probed["${entry}"]=1
-					if [[ "${error}" == connection-failed ]]; then transport_down["${endpoint}"]=1; fi
+					if [[ "${error}" == connection-failed ]]; then
+						transport_down["${endpoint}"]=connection-failed
+					elif [[ "${error}" == timeout || "${error}" == challenge-incomplete ]]; then
+						streak=$((${silent_streak[${endpoint}]:-0} + 1))
+						silent_streak["${endpoint}"]="${streak}"
+						if [[ -z "${answered[${endpoint}]:-}" ]] && ((streak >= silent_limit)); then
+							transport_down["${endpoint}"]="${error}"
+						fi
+					else
+						silent_streak["${endpoint}"]=0
+						if [[ "${status}" == online ]]; then answered["${endpoint}"]=1; fi
+					fi
 				fi
 				printf '%-12s %6s  %s %s %s attempt=%s/3%s%s\n' "${status}" "${servers}" "${host}" "${fields[1]}" "${fields[5]}" "${attempt}" "${error:+ reason=${error}}" "$(if [[ "${cached}" == true ]]; then printf ' cached-endpoint-failure'; fi)" >&2
 				[[ "${error}" == budget-spent && -n "${probed[${entry}]:-}" ]] || jq -nc --arg k "${entry}" --arg s "${status}" --arg n "${servers}" --arg e "${error}" '{($k): {status: $s, servers: (if $n == "" then null else ($n | tonumber) end), error: $e}}' >>"${result_file}"
@@ -579,6 +593,12 @@ check_group() {
 			fi
 		done
 		((${#pending[@]})) || break
+		unprobed=()
+		retried=()
+		for entry in "${pending[@]}"; do
+			if [[ -n "${probed[${entry}]:-}" ]]; then retried+=("${entry}"); else unprobed+=("${entry}"); fi
+		done
+		pending=("${unprobed[@]}" "${retried[@]}")
 	done
 	rm -f "${reply}" "${collected}"
 	: >"${queue_file%.queue}.done"
