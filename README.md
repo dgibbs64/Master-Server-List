@@ -805,6 +805,7 @@ The NerfArena.net Community Pack (http://www.nerfarena.net/) sets the game to li
 |---|---|---|---|
 | `master.q2servers.com:27900` | Community | Not answering since 2026-10-23 | Community master. The hostname resolves but has not answered a check. |
 | `netdome.biz:27900` | Community | Not answering since 2026-10-23 | Community master. The hostname resolves but has not answered a check. |
+| `master.telefragged.com:27900` | Community | Not answering since 2026-12-21 | Community master. It collects Quake II heartbeats but does not answer list queries, so it cannot be checked. Its servers are listed on its website. [Source](https://servers.telefragged.com/) |
 
 ## Quake 3
 

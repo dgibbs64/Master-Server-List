@@ -3595,6 +3595,14 @@
           "official": false,
           "down_since": "2026-10-23",
           "reason": "Community master. The hostname resolves but has not answered a check."
+        },
+        {
+          "host": "master.telefragged.com",
+          "port": 27900,
+          "official": false,
+          "down_since": "2026-12-21",
+          "reason": "Community master. It collects Quake II heartbeats but does not answer list queries, so it cannot be checked. Its servers are listed on its website.",
+          "source": "https://servers.telefragged.com/"
         }
       ]
     },
