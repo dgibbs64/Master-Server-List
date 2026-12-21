@@ -8,6 +8,8 @@ min_interval="${MASTER_MIN_INTERVAL:-10}"
 retry_delay="${MASTER_RETRY_DELAY:-30}"
 workers="${MASTER_WORKERS:-16}"
 recheck="${MASTER_RECHECK:-}"
+page_gap="${MASTER_PAGE_GAP:-1}"
+page_retry="${MASTER_PAGE_RETRY:-20}"
 relay_url="${RELAY_URL:-https://ismygameserver.online}"
 [[ "${workers}" =~ ^[1-9][0-9]{0,2}$ ]] || {
 	echo "MASTER_WORKERS must be a whole number from 1 to 999" >&2
@@ -272,8 +274,33 @@ addresses_tribes1() {
 	}'
 }
 
+fetch_pages() {
+	local template="$1" next="$2" number try body more
+	body="$(mktemp)"
+	for ((number = 1; number <= 500; number++)); do
+		for try in 1 2 3 4; do
+			if curl -fsSL --compressed --max-time 25 -A "Master-Server-List checker" -o "${body}" "${template//\{page\}/${number}}" 2>/dev/null; then break; fi
+			if ((try == 4)); then
+				rm -f "${body}"
+				return 1
+			fi
+			sleep "${page_retry}"
+		done
+		cat "${body}" >>"${reply}"
+		more="$(jq -r "${next}" "${body}" 2>/dev/null)" || more=""
+		if [[ "${more}" != true ]]; then
+			rm -f "${body}"
+			[[ "${more}" == false ]]
+			return
+		fi
+		sleep "${page_gap}"
+	done
+	rm -f "${body}"
+	return 1
+}
+
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" token replied version try
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" next="${19:-}" token replied version try
 	local -a versions unanswered
 	if [[ "${relay}" == true ]]; then
 		if ! curl -fsS --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
@@ -329,6 +356,11 @@ probe_once() {
 		fetched=true
 		: >"${reply}"
 		for page in "${pages[@]}"; do
+			if [[ "${page}" == *"{page}"* ]]; then
+				fetch_pages "${page}" "${next}" && continue
+				fetched=false
+				break
+			fi
 			if ! curl -fsSL --compressed --max-time 25 -A "Master-Server-List checker" "${method[@]}" "${page}" >>"${reply}" 2>/dev/null; then
 				fetched=false
 				break
@@ -500,7 +532,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post, .details) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post, .details, .next) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false
