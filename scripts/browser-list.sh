@@ -86,8 +86,24 @@ awk -F '\t' -v d="${work}/games" -v today="${today}" -v cutoff="${cutoff}" -v sh
 	END {
 		for (i = 1; i <= n; i++) {
 			k = order[i]
+			if (port[k] != "") sub(/:[0-9]+$/, ":" port[k], addr[k])
+			sk = game[k] SUBSEP addr[k]
+			if (!(sk in head)) { head[sk] = k; continue }
+			h = head[sk]
+			if (name[h] == "") name[h] = name[k]
+			if (max[h] == "") max[h] = max[k]
+			if (ver[h] == "") ver[h] = ver[k]
+			c = split(ml[k], parts, ",")
+			for (j = 1; j <= c; j++) ml[h] = addto(ml[h], parts[j])
+			c = split(sock[k], parts, ",")
+			for (j = 1; j <= c; j++) sock[h] = addto(sock[h], parts[j])
+			if (!(k in silent)) delete silent[h]
+			order[i] = ""
+		}
+		for (i = 1; i <= n; i++) {
+			k = order[i]
+			if (k == "") continue
 			a = addr[k]
-			if (port[k] != "") sub(/:[0-9]+$/, ":" port[k], a)
 			sk = game[k] SUBSEP a
 			since = (sk in first && first[sk] != "") ? first[sk] : today
 			if (!(sk in listed)) { listed[sk] = 1; print game[k] "\t" a "\t" since "\t" today "\t" name[k] "\t" max[k] "\t" ver[k] "\t" sock[k] > next_state }

@@ -170,7 +170,7 @@ def parse_doom3(data, protocol):
 def parse_pairs(data, protocol):
     body = data[5:]
     fields = {}
-    for key in ("hostname", "gamever", "maxplayers"):
+    for key in ("hostname", "gamever", "maxplayers", "hostport"):
         found = re.search(rb"(?:^|\x00)" + key.encode() + rb"\x00([^\x00]*)\x00", body)
         if found:
             fields[key] = decode(found.group(1), protocol)
@@ -348,7 +348,7 @@ def parse(data, protocol):
     name = next((clean(fields[k], protocol not in PARSERS) for k in NAME_KEYS if fields.get(k)), "")
     maximum = next((number(fields[k]) for k in MAX_KEYS if number(fields.get(k))), "")
     version = next((clean(fields[k])[:40] for k in VERSION_KEYS if fields.get(k)), "")
-    gameport = number(fields.get("hostport")) if protocol == "gamespy" else ""
+    gameport = number(fields.get("hostport")) if protocol in ("gamespy", "gamespy3") else ""
     if not name and not maximum:
         return None
     return name, maximum, gameport, version
@@ -545,13 +545,18 @@ def main():
     deadline = started + budget
     results = asyncio.run(scan_all(wanted, rate, wait, deadline))
     replied = {game for protocol, addresses, game in files.values() if addresses & results.get(protocol, ({}, set()))[0].keys()}
+    joinable = {}
+    for protocol, addresses, game in files.values():
+        found = results.get(protocol, ({}, set()))[0]
+        ports = joinable.setdefault(game, set())
+        ports.update(f"{a.rpartition(':')[0]}:{found[a][2]}" for a in addresses if a in found and found[a][2])
     for path, (protocol, addresses, game) in files.items():
         found, silent = results.get(protocol, ({}, set()))
         rows = ["\t".join((a,) + found[a]) for a in sorted(addresses) if a in found and any(found[a])]
         if rows:
             with open(path[:-4] + ".info", "a", encoding="utf-8") as out:
                 out.write("\n".join(rows) + "\n")
-        quiet = sorted(addresses & silent) if game in replied else []
+        quiet = sorted((addresses & silent) - joinable[game]) if game in replied else []
         if quiet:
             with open(path[:-4] + ".silent", "w", encoding="utf-8") as out:
                 out.write("\n".join(quiet) + "\n")
