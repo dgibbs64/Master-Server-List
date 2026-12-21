@@ -18,6 +18,7 @@ QUERIES = {
     "doom3": b"\xff\xffgetInfo\x00\x00\x00\x00\x00",
     "goldsrc": b"\xff\xff\xff\xffdetails\x00",
     "source": b"\xff\xff\xff\xffTSource Engine Query\x00",
+    "thefront": b"\xff\xff\xff\xffV",
     "gamespy2": b"\xfe\xfd\x00scan\xff\x00\x00",
     "gamespy3": b"\xfe\xfd\x00scan\xff\xff\xff\x01",
     "flashpoint": b"\\info\\",
@@ -33,6 +34,7 @@ QUERIES = {
     "vcmp": lambda host, port: b"VCMP" + ipaddress.IPv4Address(host).packed + struct.pack("<H", port) + b"i",
 }
 QUERY_OFFSETS = {"flashpoint": 1, "sauerbraten": 1, "assaultcube": 1}
+CHALLENGES = {"source": b"", "thefront": b"\xff\xff\xff\xff"}
 WEB_PROTOCOLS = ("warband", "eldewrito")
 PROBE_PROTOCOLS = {
     "gamespy": "gamespy",
@@ -63,6 +65,7 @@ GAME_PROTOCOLS = {
     "SiN": "gamespy",
     "Starsiege: Tribes": "tribes",
     "Tesseract": "tesseract",
+    "The Front": "thefront",
     "Tribes 2": "tribes2",
     "Vice City Multiplayer (VC:MP)": "vcmp",
     "Xash3D FWGS (Half-Life)": "source",
@@ -71,7 +74,7 @@ GAME_PROTOCOLS = {
 NAME_KEYS = ("hostname", "sv_hostname", "si_name", "name")
 MAX_KEYS = ("maxplayers", "sv_maxclients", "maxclients", "si_maxplayers")
 VERSION_KEYS = ("gamever", "version", "shortversion", "si_version")
-COLOUR = re.compile(r"\^(c[0-9a-fA-F]{6}|a[0-9a-fA-F]{2}|x[0-9a-fA-F]{3}|.)")
+COLOUR = re.compile(r"\^(c[0-9a-fA-F]{6}|f[0-9]|a[0-9a-fA-F]{2}|x[0-9a-fA-F]{3}|.)")
 CUBE_CHARS = (
     "\0ÀÁÂÃÄÅÆÇ\t\n\v\f\rÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛ !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_"
     "`abcdefghijklmnopqrstuvwxyz{|}~ÜÝßàáâãäåæçèéêëìíîïñòóôõöøùúûüýÿĄąĆćČčĎďĘęĚěĞğİıŁłŃńŇňŐőŒœŘřŚśŞşŠšŤťŮůŰűŸŹźŻżŽž"
@@ -175,6 +178,11 @@ def parse_pairs(data, protocol):
         if found:
             fields[key] = decode(found.group(1), protocol)
     return fields
+
+
+def parse_thefront(data, protocol):
+    found = re.search(rb"\x00ServerName_s\x00([^\x00]*)\x00", data)
+    return {"hostname": decode(found.group(1), protocol)} if found else {}
 
 
 def cube_int(data, pos):
@@ -317,6 +325,7 @@ def parse_eldewrito(data, protocol):
 
 
 PARSERS = {
+    "thefront": parse_thefront,
     "assaultcube": parse_cube,
     "chocolatedoom": parse_chocolatedoom,
     "eldewrito": parse_eldewrito,
@@ -407,7 +416,7 @@ async def scan(protocol, addresses, limiter, wait, deadline):
                     break
                 host, _, port = address.rpartition(":")
                 port = int(port) + offset
-                payload = query(host, port) if callable(query) else query + challenges.get(address, b"")
+                payload = query(host, port) if callable(query) else query + challenges.get(address, CHALLENGES.get(protocol, b""))
                 try:
                     transport.sendto(payload, (host, port))
                     sent += 1
@@ -420,7 +429,7 @@ async def scan(protocol, addresses, limiter, wait, deadline):
                 packets = collector.replies.pop(f"{host}:{int(port) + offset}", None)
                 if not packets:
                     continue
-                if protocol == "source" and packets[-1][4:5] == b"A":
+                if protocol in CHALLENGES and packets[-1][4:5] == b"A":
                     challenges[address] = packets[-1][5:9]
                     continue
                 parsed = parse(b"".join(packets), protocol)
@@ -554,9 +563,14 @@ def main():
         found, silent = results.get(protocol, ({}, set()))
         rows = ["\t".join((a,) + found[a]) for a in sorted(addresses) if a in found and any(found[a])]
         if rows:
-            with open(path[:-4] + ".info", "a", encoding="utf-8") as out:
-                out.write("\n".join(rows) + "\n")
-        quiet = sorted((addresses & silent) - joinable[game]) if game in replied else []
+            info = path[:-4] + ".info"
+            known = ""
+            if protocol == "thefront" and os.path.exists(info):
+                with open(info, encoding="utf-8", errors="replace") as current:
+                    known = current.read()
+            with open(info, "w" if known else "a", encoding="utf-8") as out:
+                out.write("\n".join(rows) + "\n" + known)
+        quiet = sorted((addresses & silent) - joinable[game]) if game in replied and protocol != "thefront" else []
         if quiet:
             with open(path[:-4] + ".silent", "w", encoding="utf-8") as out:
                 out.write("\n".join(quiet) + "\n")
