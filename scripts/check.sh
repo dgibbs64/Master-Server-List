@@ -93,12 +93,41 @@ addresses_jj2() {
 	awk '/^[0-9.]+:[0-9]+ / { print $1 }' "${reply}"
 }
 
+info_jj2() {
+	awk '/^[0-9.]+:[0-9]+ / {
+		sub(/\r$/, "")
+		max = ""
+		name = ""
+		if (match($0, /\[[0-9]+\/[0-9]+\] /)) {
+			max = substr($0, RSTART + 1, RLENGTH - 3)
+			sub(/^[0-9]+\//, "", max)
+			name = substr($0, RSTART + RLENGTH)
+		}
+		print $1 "\t" name "\t" max "\t\t" $5
+	}' "${reply}"
+}
+
 addresses_http() {
 	if jq -e . "${reply}" >/dev/null 2>&1; then
 		jq -r -f "${here}/addresses.jq" "${reply}"
 	else
 		{ grep -aoE '[0-9]{1,3}(\.[0-9]{1,3}){3}(:|[[:blank:]]+)[0-9]{1,5}' "${reply}" || true; } | sed -E 's/[[:blank:]]+/:/'
 	fi
+}
+
+clean_info() {
+	jq -Rr 'split("\t") | select((.[0] // "") != "") | [.[0], ((.[1] // "") | gsub("[[:cntrl:]]"; " ") | gsub("^ +| +$"; "") | .[0:100]), ((.[2] // "") | if test("^[0-9]+$") then . else "" end), ((.[3] // "") | if test("^[0-9]+$") then . else "" end), ((.[4] // "") | gsub("[[:cntrl:]]"; "") | .[0:40])] | join("\t")' | sort -t $'\t' -k1,1 -u
+}
+
+save_info() {
+	[[ -n "${addrfile:-}" ]] || return 0
+	"$@" | clean_info >"${addrfile%.txt}.info" || true
+}
+
+tidy_info() {
+	local info="${addrfile%.txt}.info"
+	[[ -n "${addrfile:-}" && -s "${info}" ]] || return 0
+	clean_info <"${info}" >"${info}.tmp" && mv "${info}.tmp" "${info}"
 }
 
 save_addresses() {
@@ -138,6 +167,36 @@ addresses_mta() {
 			p += len
 		}
 	}'
+}
+
+info_mta() {
+	reply_bytes | LC_ALL=C awk '
+		function text(o, end, s, j) {
+			s = ""
+			for (j = 1; j <= b[o] && o + j < end; j++) s = s sprintf("%c", b[o + j])
+			return s
+		}
+		{ b[NR] = $1 }
+		END {
+			flags = b[5] * 16777216 + b[6] * 65536 + b[7] * 256 + b[8]
+			p = 17
+			while (p + 7 <= NR) {
+				len = b[p] * 256 + b[p + 1]
+				if (len < 8 || p + len - 1 > NR) exit
+				end = p + len
+				o = p + 8
+				max = name = version = ""
+				if (int(flags / 4) % 2) o += 2
+				if (int(flags / 8) % 2) { max = b[o] * 256 + b[o + 1]; o += 2 }
+				if (int(flags / 16) % 2) o += 1 + b[o]
+				if (int(flags / 32) % 2) { name = text(o, end); o += 1 + b[o] }
+				if (int(flags / 64) % 2) o += 1 + b[o]
+				if (int(flags / 128) % 2) o += 1 + b[o]
+				if (int(flags / 256) % 2 && o < end) version = text(o, end)
+				printf "%d.%d.%d.%d:%d\t%s\t%s\t\t%s\n", b[p + 5], b[p + 4], b[p + 3], b[p + 2], b[p + 6] * 256 + b[p + 7], name, max, version
+				p += len
+			}
+		}'
 }
 
 addresses_tribes1() {
@@ -199,6 +258,7 @@ probe_once() {
 		timeout 8 bash -c 'exec 3<>"/dev/tcp/$1/$2" && cat <&3' _ "${host}" "${port}" >"${reply}" 2>/dev/null || true
 		if [[ -s "${reply}" ]]; then
 			save_addresses addresses_jj2
+			save_info info_jj2
 			echo "online|$(grep -cE '^[0-9.]+:[0-9]+ ' "${reply}" || true)"
 		fi
 		;;
@@ -257,6 +317,7 @@ probe_once() {
 		if curl -fsSL --max-time 25 -A "Master-Server-List checker" "${url}" -o "${reply}" 2>/dev/null &&
 			[[ "$(od -An -N4 -tu1 "${reply}" | tr -s ' ')" == " 0 0 0 2" ]]; then
 			save_addresses addresses_mta
+			save_info info_mta
 			echo "online|$(addresses_mta | wc -l)"
 		fi
 		;;
@@ -276,7 +337,8 @@ probe_once() {
 		fi
 		;;
 	enctypex)
-		if count="$(timeout 30 "${ENCTYPEX:-${here}/enctypex}" "${host}" "${port}" "${gamename}" "${key}" "${addrfile:-}" 2>/dev/null)"; then
+		if count="$(timeout 30 "${ENCTYPEX:-${here}/enctypex}" "${host}" "${port}" "${gamename}" "${key}" "${addrfile:-}" "${addrfile:+${addrfile%.txt}.info}" 2>/dev/null)"; then
+			tidy_info
 			echo "online|${count}"
 		else
 			rc=$?
@@ -321,10 +383,11 @@ probe_once() {
 	ut2004)
 		: >"${collected}"
 		rc=0
-		timeout 60 "${UT2004_LIST:-${here}/ut2004-list}" "${host}" "${port}" "${collected}" >/dev/null || rc=$?
+		timeout 60 "${UT2004_LIST:-${here}/ut2004-list}" "${host}" "${port}" "${collected}" "${addrfile:+${addrfile%.txt}.info}" >/dev/null || rc=$?
 		case "${rc}" in
 		0)
 			save_addresses cat "${collected}"
+			tidy_info
 			echo "online|$(sort -u "${collected}" | grep -c . || true)"
 			;;
 		2) echo "no-response||connection-failed" ;;
