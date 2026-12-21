@@ -1902,7 +1902,7 @@ Players install the WON2 patch.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `brickadia.com` | [Official](https://brickadia.com/) | ✅ Online | 61 | 2026-12-20 |
+| `brickadia.com` | [Official](https://brickadia.com/) | ✅ Online | [61](https://brickadia.com/servers) | 2026-12-20 |
 
 ## Halo: Custom Edition
 
@@ -2211,7 +2211,7 @@ Players install the WON2 patch.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `www.classicube.net` | [Official](https://www.classicube.net/) | ✅ Online | 79 | 2026-12-20 |
+| `www.classicube.net` | [Official](https://www.classicube.net/) | ✅ Online | [79](https://www.classicube.net/server/list/) | 2026-12-20 |
 
 ## Rigs of Rods
 
@@ -2223,7 +2223,7 @@ Players install the WON2 patch.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `www.byond.com` | [Official](https://www.spacestation13.com/) | ✅ Online | 85 | 2026-12-20 |
+| `www.byond.com` | [Official](https://www.spacestation13.com/) | ✅ Online | [85](https://www.byond.com/games/exadv1/spacestation13) | 2026-12-20 |
 
 ## Terasology
 
