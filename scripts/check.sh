@@ -75,11 +75,11 @@ addresses_getservers() {
 }
 
 addresses_packed() {
-	reply_bytes | awk -v hlen="$1" '{ b[NR] = $1 } END {
+	reply_bytes | awk -v hlen="$1" -v le="${2:-}" '{ b[NR] = $1 } END {
 		i = 1 + hlen
 		while (i + 5 <= NR) {
 			if (b[i] == 255 && b[i + 1] == 255 && b[i + 2] == 255 && b[i + 3] == 255) { i += hlen; continue }
-			printf "%d.%d.%d.%d:%d\n", b[i], b[i+1], b[i+2], b[i+3], b[i+4] * 256 + b[i+5]
+			printf "%d.%d.%d.%d:%d\n", b[i], b[i+1], b[i+2], b[i+3], le ? b[i+5] * 256 + b[i+4] : b[i+4] * 256 + b[i+5]
 			i += 6
 		}
 	}'
@@ -413,7 +413,7 @@ probe_once() {
 		udp_query "${host}" "${port}" "c\n" && save_addresses addresses_packed 6 && echo "online|$(count_packed 6)"
 		;;
 	idtech4)
-		udp_query "${host}" "${port}" "\xff\xffgetServers\x00$(int32le "${protocol}")\x00\x00\x00\x00" && save_addresses addresses_packed 10 && echo "online|$(count_packed 10)"
+		udp_query "${host}" "${port}" "\xff\xffgetServers\x00$(int32le "${protocol}")\x00\x00\x00\x00" && save_addresses addresses_packed 10 le && echo "online|$(count_packed 10)"
 		;;
 	zandronum)
 		udp_query "${host}" "${port}" "\xff\x7c\x5d\x56\x00\x02\x00" && save_addresses addresses_zandronum && echo "online|$(count_zandronum)"
