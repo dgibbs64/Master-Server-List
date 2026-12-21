@@ -84,8 +84,8 @@ HUFFMAN_TREE = (
     "GtjpE78rnyAc3gHryv/O/uPwLZ7FvrRdbnRxC5kby7r00+iaBhV7ioTszeasUrKZMzk3SkBbbJeTh+iJQENIXje0k4j39JQJ9WRI"
     "TyaGblUzEvDn6zGKlpia2lNHK5A="
 )
-ATTEMPTS = 3
-HOST_GAP = 0.2
+HOST_GAPS = (0.2, 0.5, 1)
+ATTEMPTS = len(HOST_GAPS)
 BLOCKED = [ipaddress.ip_network(n) for n in ("0.0.0.0/8", "10.0.0.0/8", "100.64.0.0/10", "127.0.0.0/8", "169.254.0.0/16", "172.16.0.0/12", "192.168.0.0/16", "224.0.0.0/3")]
 
 
@@ -402,7 +402,7 @@ async def scan(protocol, addresses, limiter, wait, deadline):
                 break
             started = time.monotonic()
             for turn, address in paced(pending):
-                await limiter.wait(started + turn * HOST_GAP)
+                await limiter.wait(started + turn * HOST_GAPS[attempt])
                 if time.monotonic() > deadline:
                     break
                 host, _, port = address.rpartition(":")
