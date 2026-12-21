@@ -10848,6 +10848,22 @@
       ]
     },
     {
+      "name": "Abiotic Factor",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 427410,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
       "name": "Action: Source",
       "masters": [
         {
@@ -11422,6 +11438,22 @@
       ]
     },
     {
+      "name": "Ground Branch",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 16900,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
       "name": "Half-Life 2: Deathmatch",
       "masters": [
         {
@@ -11502,6 +11534,22 @@
       ]
     },
     {
+      "name": "Hell Let Loose",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 686810,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
       "name": "HumanitZ",
       "masters": [
         {
@@ -11518,6 +11566,22 @@
           "servers": 1,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Icarus",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 1149460,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
         }
       ]
     },
@@ -11642,6 +11706,38 @@
       ]
     },
     {
+      "name": "Mordhau",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 629760,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
+      "name": "Myth of Empires",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 1371580,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
       "name": "Natural Selection 2",
       "masters": [
         {
@@ -11718,6 +11814,45 @@
           "servers": 7,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "name": "Operation: Harsh Doorstop",
+      "masters": [
+        {
+          "host": "api.steampowered.com",
+          "port": null,
+          "probe": {
+            "type": "steam",
+            "appid": 736590,
+            "label": "Steam"
+          },
+          "official": true,
+          "website": "https://store.steampowered.com/"
+        }
+      ]
+    },
+    {
+      "name": "Palworld",
+      "masters": [
+        {
+          "host": "api.palworldgame.com",
+          "port": null,
+          "probe": {
+            "type": "http",
+            "url": [
+              "https://api.palworldgame.com/server/list?platform=steam&page={page}",
+              "https://api.palworldgame.com/server/list?platform=xbox&page={page}"
+            ],
+            "next": ".is_next_page",
+            "jq": "[., inputs | .server_list[] | \"\\(.address):\\(.port)\"] | unique | length",
+            "label": "Community servers",
+            "listing": false,
+            "details": ".server_list[] | [\"\\(.address):\\(.port)\", .name, .max_players, null, .version]"
+          },
+          "official": true,
+          "website": "https://www.pocketpair.jp/palworld"
         }
       ]
     },
