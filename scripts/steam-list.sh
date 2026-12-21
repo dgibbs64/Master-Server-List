@@ -15,7 +15,7 @@ trap 'rm -f "${reply}" "${found}" "${found_details}"' EXIT
 partial=false
 
 fetch() {
-	printf '%s' "${STEAM_API_KEY:?}" | curl -fsS --max-time 30 -A "Master-Server-List checker" -G -o "${reply}" \
+	printf '%s' "${STEAM_API_KEY:?}" | curl -fsS --max-time 30 -A "Master-Server-List checker (+https://github.com/dgibbs64/Master-Server-List)" -G -o "${reply}" \
 		--data-urlencode "key@-" --data-urlencode "filter=\\appid\\${appid}$1" --data-urlencode "limit=${cap}" "${url}" 2>/dev/null &&
 		jq -e '.response | type == "object"' "${reply}" >/dev/null 2>&1
 }

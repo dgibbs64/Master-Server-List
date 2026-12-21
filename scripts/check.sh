@@ -7,6 +7,7 @@ here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 min_interval="${MASTER_MIN_INTERVAL:-10}"
 retry_delay="${MASTER_RETRY_DELAY:-30}"
 silent_limit=3
+user_agent="Master-Server-List checker (+https://github.com/dgibbs64/Master-Server-List)"
 workers="${MASTER_WORKERS:-16}"
 recheck="${MASTER_RECHECK:-}"
 page_gap="${MASTER_PAGE_GAP:-1}"
@@ -280,7 +281,7 @@ fetch_pages() {
 	body="$(mktemp)"
 	for ((number = 1; number <= 500; number++)); do
 		for try in 1 2 3 4; do
-			if curl -fsSL --compressed --max-time 25 -A "Master-Server-List checker" -o "${body}" "${template//\{page\}/${number}}" 2>/dev/null; then break; fi
+			if curl -fsSL --compressed --max-time 25 -A "${user_agent}" -o "${body}" "${template//\{page\}/${number}}" 2>/dev/null; then break; fi
 			if ((try == 4)); then
 				rm -f "${body}"
 				return 1
@@ -301,10 +302,10 @@ fetch_pages() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" next="${19:-}" token replied version try
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" next="${19:-}" token replied version try saved
 	local -a versions unanswered
 	if [[ "${relay}" == true ]]; then
-		if ! curl -fsS --max-time 25 -A "Master-Server-List checker" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
+		if ! curl -fsS --max-time 25 -A "${user_agent}" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
 			! jq -e '(.status | IN("online", "no-response")) and (.servers | type == "array")' "${reply}" >/dev/null 2>&1; then
 			echo "skip||relay-unavailable"
 		elif [[ "$(jq -r '.status' "${reply}")" == online ]]; then
@@ -345,7 +346,7 @@ probe_once() {
 		;;
 	http)
 		if [[ -n "${token_url}" ]]; then
-			if ! token="$(curl -fsSL --max-time 25 -A "Master-Server-List checker" "${token_url}" 2>/dev/null | jq -r '.token // empty | @uri' 2>/dev/null)" || [[ -z "${token}" ]]; then
+			if ! token="$(curl -fsSL --max-time 25 -A "${user_agent}" "${token_url}" 2>/dev/null | jq -r '.token // empty | @uri' 2>/dev/null)" || [[ -z "${token}" ]]; then
 				echo "no-response||token-failed"
 				return 0
 			fi
@@ -362,10 +363,16 @@ probe_once() {
 				fetched=false
 				break
 			fi
-			if ! curl -fsSL --compressed --max-time 25 -A "Master-Server-List checker" "${method[@]}" "${page}" >>"${reply}" 2>/dev/null; then
-				fetched=false
-				break
+			saved="${work}/$(printf '%s' "${post}|${page}" | sha1sum | cut -c1-16).body"
+			if [[ ! -e "${saved}" ]]; then
+				if ! curl -fsSL --compressed --max-time 25 -A "${user_agent}" "${method[@]}" "${page}" >"${saved}.part" 2>/dev/null; then
+					rm -f "${saved}.part"
+					fetched=false
+					break
+				fi
+				mv "${saved}.part" "${saved}"
 			fi
+			cat "${saved}" >>"${reply}"
 		done
 		if [[ "${fetched}" == true ]]; then
 			if [[ -n "${blocked}" ]] && grep -aqE "${blocked}" "${reply}"; then
@@ -384,7 +391,7 @@ probe_once() {
 		fi
 		;;
 	fivem)
-		if curl -fsSL --max-time 120 -A "Master-Server-List checker" "${url}" -o "${reply}" 2>/dev/null &&
+		if curl -fsSL --max-time 120 -A "${user_agent}" "${url}" -o "${reply}" 2>/dev/null &&
 			count="$("${here}/frame-count" "${addrfile:-}" "${addrfile:+${collected}}" <"${reply}")"; then
 			if [[ -n "${addrfile:-}" ]]; then
 				sort -u -o "${addrfile}" "${addrfile}"
@@ -394,7 +401,7 @@ probe_once() {
 		fi
 		;;
 	mta)
-		if curl -fsSL --max-time 25 -A "Master-Server-List checker" "${url}" -o "${reply}" 2>/dev/null &&
+		if curl -fsSL --max-time 25 -A "${user_agent}" "${url}" -o "${reply}" 2>/dev/null &&
 			[[ "$(od -An -N4 -tu1 "${reply}" | tr -s ' ')" == " 0 0 0 2" ]]; then
 			save_addresses addresses_mta
 			save_info info_mta
