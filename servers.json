@@ -10667,9 +10667,13 @@
           "port": null,
           "probe": {
             "type": "http",
-            "url": "https://cdn2.arkdedicated.com/servers/asa/officialserverlist.json",
-            "jq": "length",
-            "label": "Official servers"
+            "url": [
+              "https://cdn2.arkdedicated.com/servers/asa/officialserverlist.json",
+              "https://cdn2.arkdedicated.com/servers/asa/unofficialserverlist.json"
+            ],
+            "pattern": "\"IP\": *\"[0-9]",
+            "label": "Server lists",
+            "details": ".[] | select((.IP // \"\") != \"\") | [\"\\(.IP):\\(.Port)\", .Name, .MaxPlayers]"
           },
           "official": true,
           "website": "https://survivetheark.com/",
