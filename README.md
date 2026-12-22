@@ -1293,6 +1293,7 @@ Needs TribesNext.
 | `etmaster.idsoftware.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 553 | 2026-12-21 |
 | `master.etlegacy.com:27950` | [Community](https://www.etlegacy.com/) | ✅ Online | [433](https://www.etlegacy.com/servers) | 2026-12-21 |
 | `wolfmaster.idsoftware.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 73 | 2026-12-21 |
+| `master0.etmaster.net:27950` | [Community](https://etmaster.net/) | Unchecked | - | Never |
 
 ### Retired master servers
 
@@ -1300,7 +1301,6 @@ Needs TribesNext.
 |---|---|---|---|
 | `master.idsoftware.com:27950` | Official | Not answering since 2026-10-23 | Official id Software master. The hostname no longer resolves. |
 | `master3.idsoftware.com:27950` | Official | Not answering since 2026-10-23 | Official id Software master. The hostname no longer resolves. |
-| `master0.etmaster.net:27950` | Community | Not answering since 2026-10-23 | Community master. The hostname resolves but has not answered a check. |
 
 ## World of Padman
 

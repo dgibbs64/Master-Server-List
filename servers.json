@@ -7177,6 +7177,21 @@
           "server_list": "https://www.etlegacy.com/servers",
           "last_checked": "2026-12-21",
           "check_error": "partial-count"
+        },
+        {
+          "host": "master0.etmaster.net",
+          "port": 27950,
+          "probe": {
+            "type": "getservers",
+            "port": 27950,
+            "protocol": [
+              84,
+              82
+            ],
+            "label": "Wolfenstein: Enemy Territory"
+          },
+          "official": false,
+          "website": "https://etmaster.net/"
         }
       ],
       "retired": [
@@ -7193,13 +7208,6 @@
           "official": true,
           "down_since": "2026-10-23",
           "reason": "Official id Software master. The hostname no longer resolves."
-        },
-        {
-          "host": "master0.etmaster.net",
-          "port": 27950,
-          "official": false,
-          "down_since": "2026-10-23",
-          "reason": "Community master. The hostname resolves but has not answered a check."
         }
       ]
     },
