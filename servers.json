@@ -49,11 +49,11 @@
             "blocked": "IP\\.is\\.banned"
           },
           "status": "online",
-          "servers": 56,
-          "last_seen": "2026-12-20",
+          "servers": 45,
+          "last_seen": "2026-12-21",
           "official": true,
           "website": "https://assault.cubers.net/",
-          "last_checked": "2026-12-20"
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -74,7 +74,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 87,
+          "servers": 91,
           "official": false,
           "website": "http://bf1942.org/",
           "last_checked": "2026-12-21"
@@ -144,7 +144,7 @@
             "details": ".[] | [\"\\(.ip):\\(.port)\", (.sname | gsub(\"\\\\^[0-9a-z]\"; \"\")), .maxplayers, null, .version]"
           },
           "status": "online",
-          "servers": 3767,
+          "servers": 3781,
           "last_seen": "2026-12-21",
           "official": true,
           "website": "https://beammp.com/",
@@ -174,10 +174,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 141,
+          "servers": 145,
           "official": true,
           "website": "https://www.activision.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "gsm.qtracker.com",
@@ -243,10 +244,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 507,
+          "servers": 527,
           "official": true,
           "website": "https://www.activision.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "gsm.qtracker.com",
@@ -312,10 +314,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 1295,
+          "servers": 1377,
           "official": true,
           "website": "https://www.activision.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master.cod.pm",
@@ -334,9 +337,10 @@
           "website": "https://cod.pm/",
           "server_list": "https://cod.pm/cod4/1.7",
           "status": "online",
-          "servers": 1049,
+          "servers": 1048,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ],
       "retired": [
@@ -366,10 +370,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 179,
+          "servers": 180,
           "official": true,
           "website": "https://www.activision.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -385,7 +390,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 30,
+          "servers": 31,
           "official": true,
           "website": "https://www.chocolate-doom.org/",
           "last_checked": "2026-12-21"
@@ -407,7 +412,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 2,
+          "servers": 3,
           "official": false,
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/undying",
@@ -443,7 +448,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 2,
+          "servers": 3,
           "official": false,
           "website": "https://gonespy.com/",
           "server_list": "https://master.gonespy.com/s/undying",
@@ -461,7 +466,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 2,
+          "servers": 3,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -554,7 +559,7 @@
             "details": ".servers[] | .info as $i | .addresses[] | capture(\"://(?<a>[0-9.]+:[0-9]+)$\")? | [.a, $i.name, $i.max_players]"
           },
           "status": "online",
-          "servers": 1418,
+          "servers": 1433,
           "last_seen": "2026-12-21",
           "official": true,
           "website": "https://ddnet.org/",
@@ -594,7 +599,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 7,
+          "servers": 8,
           "official": false,
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/deusex",
@@ -645,7 +650,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 7,
+          "servers": 8,
           "official": false,
           "website": "https://www.newbiesplayground.net/",
           "server_list": "https://master.newbiesplayground.net/s/deusex",
@@ -680,7 +685,7 @@
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/deusex",
           "status": "online",
-          "servers": 7,
+          "servers": 8,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -697,7 +702,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/deusex",
           "status": "online",
-          "servers": 7,
+          "servers": 8,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -732,7 +737,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -749,8 +754,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-16",
-          "last_checked": "2026-12-16"
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         },
         {
           "host": "master2.opnheat.net",
@@ -996,7 +1001,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -1013,8 +1018,8 @@
           "official": false,
           "status": "online",
           "servers": 1,
-          "last_seen": "2026-12-16",
-          "last_checked": "2026-12-16"
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ],
       "retired": [
@@ -1180,7 +1185,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         }
       ]
@@ -1337,7 +1342,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -1594,7 +1599,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -1826,7 +1831,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 33,
+          "servers": 34,
           "official": false,
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/kingpin",
@@ -1843,7 +1848,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 33,
+          "servers": 34,
           "official": false,
           "website": "https://errorist.eu/",
           "server_list": "https://master.errorist.eu/s/kingpin",
@@ -1860,7 +1865,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 33,
+          "servers": 34,
           "official": false,
           "website": "https://gonespy.com/",
           "server_list": "https://master.gonespy.com/s/kingpin",
@@ -1877,7 +1882,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 33,
+          "servers": 34,
           "official": false,
           "website": "https://www.newbiesplayground.net/",
           "server_list": "https://master.newbiesplayground.net/s/kingpin",
@@ -1894,7 +1899,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 33,
+          "servers": 34,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -1912,7 +1917,7 @@
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/kingpin",
           "status": "online",
-          "servers": 33,
+          "servers": 34,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -1929,7 +1934,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/kingpin",
           "status": "online",
-          "servers": 33,
+          "servers": 34,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -1945,7 +1950,7 @@
           "official": false,
           "website": "https://eatsleeput.com/",
           "status": "online",
-          "servers": 33,
+          "servers": 34,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -1964,7 +1969,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -1979,7 +1984,7 @@
           "official": false,
           "website": "https://maraakate.org/",
           "status": "online",
-          "servers": 38,
+          "servers": 39,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2012,7 +2017,7 @@
           "official": false,
           "website": "https://www.kingpin.info/",
           "status": "online",
-          "servers": 40,
+          "servers": 41,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -2040,7 +2045,7 @@
             "jq": ".list | length"
           },
           "status": "online",
-          "servers": 458,
+          "servers": 462,
           "last_seen": "2026-12-21",
           "official": true,
           "website": "https://www.luanti.org/",
@@ -2063,7 +2068,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 245,
+          "servers": 291,
           "official": false,
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/mohaa",
@@ -2080,7 +2085,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 192,
+          "servers": 339,
           "official": false,
           "website": "https://errorist.eu/",
           "server_list": "https://master.errorist.eu/s/mohaa",
@@ -2097,7 +2102,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 231,
+          "servers": 302,
           "official": false,
           "website": "https://gonespy.com/",
           "server_list": "https://master.gonespy.com/s/mohaa",
@@ -2114,7 +2119,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 195,
+          "servers": 303,
           "official": false,
           "website": "https://www.newbiesplayground.net/",
           "server_list": "https://master.newbiesplayground.net/s/mohaa",
@@ -2131,7 +2136,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 245,
+          "servers": 302,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2149,7 +2154,7 @@
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/mohaa",
           "status": "online",
-          "servers": 234,
+          "servers": 304,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2166,7 +2171,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/mohaa",
           "status": "online",
-          "servers": 240,
+          "servers": 354,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2182,7 +2187,7 @@
           "official": false,
           "website": "https://eatsleeput.com/",
           "status": "online",
-          "servers": 241,
+          "servers": 299,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2201,7 +2206,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -2233,7 +2238,7 @@
           "official": false,
           "website": "https://github.com/x-null",
           "status": "online",
-          "servers": 250,
+          "servers": 303,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2249,7 +2254,7 @@
           "official": false,
           "website": "https://gametir.com/",
           "status": "online",
-          "servers": 249,
+          "servers": 300,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2309,7 +2314,7 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 49,
+          "servers": 48,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://333networks.com/",
@@ -2326,7 +2331,7 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 46,
+          "servers": 44,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://errorist.eu/",
@@ -2360,7 +2365,7 @@
             "key": "y32FDc"
           },
           "status": "online",
-          "servers": 40,
+          "servers": 42,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://www.newbiesplayground.net/",
@@ -2378,7 +2383,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 49,
+          "servers": 48,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2396,7 +2401,7 @@
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/mohaab",
           "status": "online",
-          "servers": 47,
+          "servers": 44,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2413,7 +2418,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/mohaab",
           "status": "online",
-          "servers": 49,
+          "servers": 48,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2448,7 +2453,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -2463,7 +2468,7 @@
           "official": false,
           "website": "https://github.com/x-null",
           "status": "online",
-          "servers": 50,
+          "servers": 47,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2479,7 +2484,7 @@
           "official": false,
           "website": "https://gametir.com/",
           "status": "online",
-          "servers": 51,
+          "servers": 47,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2533,7 +2538,7 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 63,
+          "servers": 66,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://333networks.com/",
@@ -2550,7 +2555,7 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 59,
+          "servers": 65,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://errorist.eu/",
@@ -2567,7 +2572,7 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 63,
+          "servers": 64,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://gonespy.com/",
@@ -2584,7 +2589,7 @@
             "key": "h2P1c9"
           },
           "status": "online",
-          "servers": 60,
+          "servers": 63,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://www.newbiesplayground.net/",
@@ -2602,7 +2607,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 63,
+          "servers": 65,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2620,7 +2625,7 @@
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/mohaas",
           "status": "online",
-          "servers": 70,
+          "servers": 75,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2637,7 +2642,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/mohaas",
           "status": "online",
-          "servers": 63,
+          "servers": 66,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2653,7 +2658,7 @@
           "official": false,
           "website": "https://eatsleeput.com/",
           "status": "online",
-          "servers": 66,
+          "servers": 64,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2672,7 +2677,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -2687,7 +2692,7 @@
           "official": false,
           "website": "https://github.com/x-null",
           "status": "online",
-          "servers": 63,
+          "servers": 65,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2703,7 +2708,7 @@
           "official": false,
           "website": "https://gametir.com/",
           "status": "online",
-          "servers": 63,
+          "servers": 65,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -2895,7 +2900,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -3122,7 +3127,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -3197,7 +3202,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 21,
+          "servers": 20,
           "official": false,
           "website": "https://deathmask.net/",
           "server_list": "https://dpmaster.deathmask.net/?game=nexuiz",
@@ -3243,7 +3248,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 156,
+          "servers": 140,
           "official": true,
           "website": "https://odamex.net/",
           "server_list": "https://odamex.net/servers",
@@ -3258,7 +3263,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 156,
+          "servers": 140,
           "official": true,
           "website": "https://odamex.net/",
           "server_list": "https://odamex.net/servers",
@@ -3274,7 +3279,7 @@
           "official": false,
           "website": "http://voxelsoft.com/",
           "status": "online",
-          "servers": 125,
+          "servers": 109,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -3294,7 +3299,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 109,
+          "servers": 108,
           "official": false,
           "website": "https://deathmask.net/",
           "server_list": "https://dpmaster.deathmask.net/?game=openarena",
@@ -3310,7 +3315,7 @@
             "label": "OpenArena"
           },
           "status": "online",
-          "servers": 69,
+          "servers": 67,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://ioquake3.org/",
@@ -3332,7 +3337,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 29,
+          "servers": 25,
           "official": false,
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/postal2",
@@ -3349,7 +3354,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 10,
+          "servers": 30,
           "official": false,
           "website": "https://errorist.eu/",
           "server_list": "https://master.errorist.eu/s/postal2",
@@ -3366,7 +3371,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 18,
+          "servers": 30,
           "official": false,
           "website": "https://gonespy.com/",
           "server_list": "https://master.gonespy.com/s/postal2",
@@ -3383,7 +3388,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 10,
+          "servers": 31,
           "official": false,
           "website": "https://www.newbiesplayground.net/",
           "server_list": "https://master.newbiesplayground.net/s/postal2",
@@ -3400,7 +3405,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 31,
+          "servers": 26,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -3418,7 +3423,7 @@
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/postal2",
           "status": "online",
-          "servers": 22,
+          "servers": 26,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -3435,7 +3440,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/postal2",
           "status": "online",
-          "servers": 24,
+          "servers": 29,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -3451,7 +3456,7 @@
           "official": false,
           "website": "https://eatsleeput.com/",
           "status": "online",
-          "servers": 25,
+          "servers": 30,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -3470,7 +3475,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         }
       ],
@@ -3542,7 +3547,7 @@
           "official": false,
           "website": "https://dpmaster.sourceforge.io/",
           "status": "online",
-          "servers": 9,
+          "servers": 8,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -3569,7 +3574,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 106,
+          "servers": 108,
           "official": false,
           "website": "https://www.quakeservers.net/",
           "server_list": "https://www.quakeservers.net/quake2/servers/",
@@ -3587,7 +3592,7 @@
           "official": false,
           "website": "https://maraakate.org/",
           "status": "online",
-          "servers": 413,
+          "servers": 401,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -3649,10 +3654,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 953,
+          "servers": 952,
           "official": false,
           "website": "https://ioquake3.org/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master0.excessiveplus.net",
@@ -3668,10 +3674,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 243,
+          "servers": 232,
           "official": false,
           "website": "https://www.excessiveplus.net/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "dpmaster.deathmask.net",
@@ -3687,10 +3694,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 212,
+          "servers": 202,
           "official": false,
           "website": "https://deathmask.net/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master.maverickservers.com",
@@ -3706,9 +3714,10 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 486,
+          "servers": 482,
           "official": false,
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master.quake3arena.com",
@@ -3724,10 +3733,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 1075,
+          "servers": 1097,
           "official": true,
           "website": "https://www.idsoftware.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master.huxxer.de",
@@ -3746,7 +3756,8 @@
           "status": "online",
           "servers": 88,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ],
       "retired": [
@@ -3809,7 +3820,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 659,
+          "servers": 644,
           "official": false,
           "website": "https://www.quakeservers.net/",
           "server_list": "https://www.quakeservers.net/quakeworld/servers/",
@@ -3842,7 +3853,7 @@
           "official": false,
           "website": "https://maraakate.org/",
           "status": "online",
-          "servers": 858,
+          "servers": 630,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -3881,10 +3892,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 110,
+          "servers": 107,
           "official": true,
           "website": "https://www.idsoftware.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "dpmaster.deathmask.net",
@@ -3900,10 +3912,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 65,
+          "servers": 61,
           "official": false,
           "website": "https://deathmask.net/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "wolfmaster.s4ndmod.com",
@@ -3919,11 +3932,12 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 159,
+          "servers": 149,
           "official": false,
           "website": "https://s4ndmod.com/",
           "server_list": "https://list.s4ndmod.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ],
       "retired": [
@@ -3950,7 +3964,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 33,
+          "servers": 34,
           "official": false,
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/rune",
@@ -3967,7 +3981,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 27,
+          "servers": 33,
           "official": false,
           "website": "https://errorist.eu/",
           "server_list": "https://master.errorist.eu/s/rune",
@@ -4001,7 +4015,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 27,
+          "servers": 33,
           "official": false,
           "website": "https://www.newbiesplayground.net/",
           "server_list": "https://master.newbiesplayground.net/s/rune",
@@ -4018,7 +4032,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 33,
+          "servers": 34,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -4053,7 +4067,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/rune",
           "status": "online",
-          "servers": 33,
+          "servers": 34,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -4088,7 +4102,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -4204,7 +4218,7 @@
             "details": ".[] | [.ip, .hn, .pm, null, .vn]"
           },
           "status": "online",
-          "servers": 1419,
+          "servers": 1443,
           "last_seen": "2026-12-21",
           "official": true,
           "website": "https://open.mp/",
@@ -4263,7 +4277,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 41,
+          "servers": 44,
           "official": false,
           "website": "https://errorist.eu/",
           "server_list": "https://master.errorist.eu/s/serioussam",
@@ -4280,7 +4294,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 41,
+          "servers": 44,
           "official": false,
           "website": "https://gonespy.com/",
           "server_list": "https://master.gonespy.com/s/serioussam",
@@ -4297,7 +4311,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 41,
+          "servers": 44,
           "official": false,
           "website": "https://www.newbiesplayground.net/",
           "server_list": "https://master.newbiesplayground.net/s/serioussam",
@@ -4332,7 +4346,7 @@
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/serioussam",
           "status": "online",
-          "servers": 41,
+          "servers": 44,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -4349,7 +4363,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/serioussam",
           "status": "online",
-          "servers": 41,
+          "servers": 44,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -4365,7 +4379,7 @@
           "official": false,
           "website": "https://eatsleeput.com/",
           "status": "online",
-          "servers": 41,
+          "servers": 44,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -4384,7 +4398,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         }
       ],
@@ -4421,7 +4435,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 71,
+          "servers": 69,
           "official": false,
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/serioussamse",
@@ -4438,7 +4452,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 71,
+          "servers": 69,
           "official": false,
           "website": "https://errorist.eu/",
           "server_list": "https://master.errorist.eu/s/serioussamse",
@@ -4489,7 +4503,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 73,
+          "servers": 70,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -4540,7 +4554,7 @@
           "official": false,
           "website": "https://eatsleeput.com/",
           "status": "online",
-          "servers": 71,
+          "servers": 69,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -4559,7 +4573,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -4816,7 +4830,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -4887,7 +4901,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 57,
+          "servers": 59,
           "official": false,
           "website": "https://1fxmod.org/",
           "last_checked": "2026-12-21"
@@ -5043,7 +5057,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         }
       ],
@@ -5140,7 +5154,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 43,
+          "servers": 45,
           "official": false,
           "last_checked": "2026-12-21"
         },
@@ -5155,7 +5169,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 42,
+          "servers": 44,
           "official": false,
           "website": "https://stvef.org/",
           "last_checked": "2026-12-21"
@@ -5171,7 +5185,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 42,
+          "servers": 44,
           "official": false,
           "website": "https://tjps.eu/",
           "last_checked": "2026-12-21"
@@ -5204,10 +5218,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 60,
+          "servers": 61,
           "official": false,
           "website": "https://jk2mv.org/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master.jkhub.org",
@@ -5226,7 +5241,8 @@
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://jkhub.org/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master.ouned.de",
@@ -5243,9 +5259,10 @@
           "official": false,
           "website": "https://ouned.de/",
           "status": "online",
-          "servers": 60,
+          "servers": 61,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ],
       "retired": [
@@ -5275,10 +5292,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 261,
+          "servers": 260,
           "official": false,
           "website": "https://jkhub.org/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master.jk2mv.org",
@@ -5293,11 +5311,12 @@
             "label": "Star Wars Jedi Knight: Jedi Academy"
           },
           "status": "online",
-          "servers": 5,
+          "servers": 241,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://jk2mv.org/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ],
       "retired": [
@@ -5321,7 +5340,7 @@
             "port": 41999
           },
           "status": "online",
-          "servers": 4,
+          "servers": 3,
           "last_seen": "2026-12-21",
           "official": true,
           "website": "http://tesseract.gg/",
@@ -5343,7 +5362,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 6,
+          "servers": 10,
           "official": true,
           "website": "https://tremulous.net/",
           "last_checked": "2026-12-21"
@@ -5363,7 +5382,7 @@
             "pattern": "[0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+:[0-9]+"
           },
           "status": "online",
-          "servers": 35,
+          "servers": 36,
           "last_seen": "2026-12-21",
           "official": false,
           "website": "https://tribesnext.com/",
@@ -5524,7 +5543,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -5570,7 +5589,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 82,
+          "servers": 83,
           "official": false,
           "website": "https://wiki.oldunreal.com/",
           "last_checked": "2026-12-21"
@@ -5586,7 +5605,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 71,
+          "servers": 72,
           "official": false,
           "last_checked": "2026-12-21"
         },
@@ -5601,7 +5620,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 82,
+          "servers": 83,
           "official": false,
           "website": "https://www.newbiesplayground.net/",
           "server_list": "https://master.newbiesplayground.net/s/unreal",
@@ -5618,7 +5637,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 82,
+          "servers": 83,
           "official": false,
           "website": "https://gonespy.com/",
           "server_list": "https://master.gonespy.com/s/unreal",
@@ -5635,7 +5654,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 82,
+          "servers": 83,
           "official": false,
           "website": "https://errorist.eu/",
           "server_list": "https://master.errorist.eu/s/unreal",
@@ -5653,7 +5672,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 83,
+          "servers": 84,
           "official": false,
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/unreal",
@@ -5670,7 +5689,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 81,
+          "servers": 83,
           "official": false,
           "website": "https://eatsleeput.com/",
           "last_checked": "2026-12-21"
@@ -5690,7 +5709,7 @@
           "official": false,
           "website": "https://frag-net.com/",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -5719,7 +5738,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 80,
+          "servers": 81,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -5736,7 +5755,7 @@
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/unreal",
           "status": "online",
-          "servers": 82,
+          "servers": 83,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -5753,7 +5772,7 @@
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/unreal",
           "status": "online",
-          "servers": 80,
+          "servers": 81,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -6050,7 +6069,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -6165,7 +6184,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 596,
+          "servers": 616,
           "official": false,
           "website": "https://333networks.com/",
           "last_checked": "2026-12-21"
@@ -6180,7 +6199,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 555,
+          "servers": 568,
           "official": false,
           "website": "https://errorist.eu/",
           "last_checked": "2026-12-21"
@@ -6195,7 +6214,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 548,
+          "servers": 560,
           "official": false,
           "website": "https://gonespy.com/",
           "last_checked": "2026-12-21"
@@ -6281,7 +6300,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -6383,7 +6402,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 946,
+          "servers": 932,
           "official": false,
           "website": "https://333networks.com/",
           "server_list": "https://master.333networks.com/s/ut",
@@ -6400,7 +6419,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 945,
+          "servers": 933,
           "official": false,
           "website": "https://gonespy.com/",
           "server_list": "https://master.gonespy.com/s/ut",
@@ -6417,7 +6436,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 941,
+          "servers": 939,
           "official": false,
           "website": "https://www.newbiesplayground.net/",
           "server_list": "https://master.newbiesplayground.net/s/ut",
@@ -6434,7 +6453,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 941,
+          "servers": 940,
           "official": false,
           "website": "https://wiki.oldunreal.com/",
           "last_checked": "2026-12-21"
@@ -6450,7 +6469,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 938,
+          "servers": 931,
           "official": false,
           "website": "https://noccer.de/",
           "server_list": "https://master.noccer.de/s/ut",
@@ -6467,7 +6486,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 942,
+          "servers": 935,
           "official": false,
           "website": "https://errorist.eu/",
           "server_list": "https://master.errorist.eu/s/ut",
@@ -6485,7 +6504,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 938,
+          "servers": 931,
           "official": false,
           "website": "https://unrealarchive.org/",
           "server_list": "https://master-au.unrealarchive.org/s/ut",
@@ -6502,7 +6521,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 942,
+          "servers": 932,
           "official": false,
           "website": "https://eatsleeput.com/",
           "last_checked": "2026-12-21"
@@ -6522,7 +6541,7 @@
           "official": false,
           "website": "https://frag-net.com/",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -6551,7 +6570,7 @@
           },
           "official": false,
           "status": "online",
-          "servers": 946,
+          "servers": 933,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -6584,7 +6603,7 @@
           "official": false,
           "website": "https://github.com/cetteup/GameserverLister",
           "status": "online",
-          "servers": 792,
+          "servers": 795,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -6742,7 +6761,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 300,
+          "servers": 311,
           "official": true,
           "website": "https://www.urbanterror.info/",
           "server_list": "https://www.urbanterror.info/servers/list/",
@@ -6759,7 +6778,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 300,
+          "servers": 312,
           "official": true,
           "website": "https://www.urbanterror.info/",
           "server_list": "https://www.urbanterror.info/servers/list/",
@@ -6779,7 +6798,7 @@
             "jq": ".data | length"
           },
           "status": "online",
-          "servers": 2551,
+          "servers": 2587,
           "last_seen": "2026-12-21",
           "official": true,
           "website": "https://www.vintagestory.at/",
@@ -6810,7 +6829,8 @@
           "official": false,
           "website": "https://deathmask.net/",
           "server_list": "https://dpmaster.deathmask.net/?game=warfork",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master1.forbidden.gg",
@@ -6826,10 +6846,11 @@
             "label": "Warfork"
           },
           "status": "online",
-          "servers": 92,
+          "servers": 93,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21",
-          "website": "https://warfork.com/"
+          "website": "https://warfork.com/",
+          "last_full_count": "2026-12-21"
         }
       ],
       "retired": [
@@ -6857,7 +6878,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 22,
+          "servers": 23,
           "official": false,
           "website": "https://deathmask.net/",
           "server_list": "https://dpmaster.deathmask.net/?game=warsow",
@@ -7026,7 +7047,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -7110,10 +7131,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 546,
+          "servers": 553,
           "official": true,
           "website": "https://www.idsoftware.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "wolfmaster.idsoftware.com",
@@ -7129,10 +7151,11 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 71,
+          "servers": 73,
           "official": true,
           "website": "https://www.idsoftware.com/",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         },
         {
           "host": "master.etlegacy.com",
@@ -7148,11 +7171,12 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 442,
+          "servers": 433,
           "official": false,
           "website": "https://www.etlegacy.com/",
           "server_list": "https://www.etlegacy.com/servers",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "check_error": "partial-count"
         },
         {
           "host": "master0.etmaster.net",
@@ -7241,7 +7265,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 300,
+          "servers": 303,
           "official": false,
           "website": "https://deathmask.net/",
           "server_list": "https://dpmaster.deathmask.net/?game=xonotic",
@@ -7260,7 +7284,7 @@
           "official": false,
           "website": "https://dpmaster.sourceforge.io/",
           "status": "online",
-          "servers": 268,
+          "servers": 274,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -7287,7 +7311,7 @@
           },
           "status": "online",
           "last_seen": "2026-12-21",
-          "servers": 739,
+          "servers": 755,
           "official": true,
           "website": "https://zandronum.com/",
           "last_checked": "2026-12-21"
@@ -8016,7 +8040,7 @@
           "servers": null,
           "last_seen": "2026-12-20",
           "last_checked": "2026-12-21",
-          "check_error": "timeout",
+          "check_error": "connection-failed",
           "failed_checks": 1
         },
         {
@@ -8665,7 +8689,7 @@
           "status": "online",
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21",
-          "servers": 14
+          "servers": 15
         },
         {
           "host": "master.renwspy.com",
@@ -8797,7 +8821,7 @@
           "website": "https://crymp.org/",
           "server_list": "https://crymp.org/servers",
           "status": "online",
-          "servers": 15,
+          "servers": 16,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -8900,7 +8924,7 @@
           "website": "https://vietcong.fr/",
           "server_list": "https://vietcong.fr/serverlist.php",
           "status": "online",
-          "servers": 59,
+          "servers": 57,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -8987,7 +9011,7 @@
           "official": false,
           "website": "https://maraakate.org/",
           "status": "online",
-          "servers": 15,
+          "servers": 14,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -9132,7 +9156,7 @@
           "official": false,
           "website": "https://ut4.timiimit.com/",
           "status": "online",
-          "servers": 33,
+          "servers": 37,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9153,7 +9177,7 @@
           "official": false,
           "website": "https://steamlessproject.nl/",
           "status": "online",
-          "servers": 88,
+          "servers": 89,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -9183,7 +9207,7 @@
           "official": false,
           "website": "https://steamlessproject.nl/",
           "status": "online",
-          "servers": 88,
+          "servers": 89,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -9198,7 +9222,7 @@
           "official": false,
           "website": "https://steamlessproject.nl/",
           "status": "online",
-          "servers": 88,
+          "servers": 89,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9227,7 +9251,7 @@
           "official": true,
           "website": "https://www.taleworlds.com/",
           "status": "online",
-          "servers": 265,
+          "servers": 266,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9247,7 +9271,7 @@
           "official": true,
           "website": "https://spacestation14.com/",
           "status": "online",
-          "servers": 200,
+          "servers": 205,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9266,7 +9290,7 @@
           "official": true,
           "website": "https://skyrim-together.com/",
           "status": "online",
-          "servers": 94,
+          "servers": 96,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9305,7 +9329,7 @@
           "website": "https://brickadia.com/",
           "server_list": "https://brickadia.com/servers",
           "status": "online",
-          "servers": 68,
+          "servers": 71,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9368,7 +9392,7 @@
           "website": "https://www.bf2hub.com/",
           "server_list": "https://www.bf2hub.com/servers",
           "status": "online",
-          "servers": 117,
+          "servers": 116,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -9385,7 +9409,7 @@
           "official": false,
           "website": "https://gameppy.com/",
           "status": "online",
-          "servers": 118,
+          "servers": 117,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -9432,7 +9456,7 @@
           "website": "https://multitheftauto.com/",
           "server_list": "https://community.multitheftauto.com/index.php?p=servers",
           "status": "online",
-          "servers": 3179,
+          "servers": 3244,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9452,7 +9476,7 @@
           "official": true,
           "website": "https://vc-mp.org/",
           "status": "online",
-          "servers": 65,
+          "servers": 64,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9474,7 +9498,7 @@
           "website": "https://rage.mp/",
           "server_list": "https://rage.mp/servers",
           "status": "online",
-          "servers": 44,
+          "servers": 41,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9518,7 +9542,7 @@
           "website": "https://www.beamdog.com/",
           "server_list": "https://nwn.beamdog.net/",
           "status": "online",
-          "servers": 322,
+          "servers": 337,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9561,7 +9585,7 @@
           "website": "https://www.openra.net/",
           "server_list": "https://www.openra.net/games/",
           "status": "online",
-          "servers": 356,
+          "servers": 354,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9582,7 +9606,7 @@
           "website": "https://www.openttd.org/",
           "server_list": "https://servers.openttd.org/",
           "status": "online",
-          "servers": 357,
+          "servers": 370,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9646,7 +9670,7 @@
           "website": "https://fivem.net/",
           "server_list": "https://servers.fivem.net/",
           "status": "online",
-          "servers": 31167,
+          "servers": 31890,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9668,7 +9692,7 @@
           "official": true,
           "website": "https://supertuxkart.net/",
           "status": "online",
-          "servers": 43,
+          "servers": 46,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9688,7 +9712,7 @@
           "official": true,
           "website": "https://xash.su/",
           "status": "online",
-          "servers": 7,
+          "servers": 8,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9708,7 +9732,7 @@
           "official": false,
           "website": "https://ofpisnotdead.com/",
           "status": "online",
-          "servers": 23,
+          "servers": 25,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9795,7 +9819,7 @@
           "official": false,
           "website": "https://plutonium.pw/",
           "status": "online",
-          "servers": 163,
+          "servers": 162,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9817,7 +9841,7 @@
           "official": false,
           "website": "https://plutonium.pw/",
           "status": "online",
-          "servers": 241,
+          "servers": 246,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9839,7 +9863,7 @@
           "official": false,
           "website": "https://plutonium.pw/",
           "status": "online",
-          "servers": 769,
+          "servers": 781,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9861,7 +9885,7 @@
           "official": false,
           "website": "https://plutonium.pw/",
           "status": "online",
-          "servers": 113,
+          "servers": 112,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9882,7 +9906,7 @@
           "official": false,
           "website": "https://buildandshoot.com/",
           "status": "online",
-          "servers": 42,
+          "servers": 40,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9903,7 +9927,7 @@
           "website": "https://iw4x.io/",
           "server_list": "https://iw4x.io/servers",
           "status": "online",
-          "servers": 196,
+          "servers": 193,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9924,7 +9948,7 @@
           "official": false,
           "website": "https://eldewrito.org/",
           "status": "online",
-          "servers": 13,
+          "servers": 14,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -9968,7 +9992,7 @@
           "official": false,
           "website": "https://w3dhub.com/",
           "status": "online",
-          "servers": 21,
+          "servers": 24,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10054,12 +10078,10 @@
           },
           "official": true,
           "website": "https://totemarts.games/",
-          "status": "no-response",
-          "servers": null,
-          "last_seen": "2026-12-20",
-          "last_checked": "2026-12-21",
-          "check_error": "no-reply",
-          "failed_checks": 2
+          "status": "online",
+          "servers": 47,
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -10123,7 +10145,7 @@
           "website": "https://novahq.net/",
           "server_list": "https://nw.novahq.net/lw",
           "status": "online",
-          "servers": 11,
+          "servers": 9,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10145,7 +10167,7 @@
           "website": "https://novahq.net/",
           "server_list": "https://nw.novahq.net/tfd",
           "status": "online",
-          "servers": 2,
+          "servers": 3,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10167,7 +10189,7 @@
           "website": "https://novahq.net/",
           "server_list": "https://nw.novahq.net/bhd",
           "status": "online",
-          "servers": 37,
+          "servers": 38,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10343,7 +10365,7 @@
           "official": true,
           "website": "https://tes3mp.com/",
           "status": "online",
-          "servers": 106,
+          "servers": 110,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10365,7 +10387,7 @@
           "official": true,
           "website": "https://www.bzflag.org/",
           "status": "online",
-          "servers": 275,
+          "servers": 277,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10456,7 +10478,7 @@
           "website": "https://www.classicube.net/",
           "server_list": "https://www.classicube.net/server/list/",
           "status": "online",
-          "servers": 79,
+          "servers": 80,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10499,7 +10521,7 @@
           "website": "https://www.spacestation13.com/",
           "server_list": "https://www.byond.com/games/exadv1/spacestation13",
           "status": "online",
-          "servers": 87,
+          "servers": 89,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10630,7 +10652,7 @@
           "official": true,
           "website": "https://www.srb2.org/",
           "status": "online",
-          "servers": 44,
+          "servers": 52,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         },
@@ -10647,7 +10669,7 @@
           "official": false,
           "website": "https://www.srb2.org/",
           "status": "online",
-          "servers": 45,
+          "servers": 54,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10714,7 +10736,7 @@
           "official": true,
           "website": "https://www.mumble.info/",
           "status": "online",
-          "servers": 307,
+          "servers": 310,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10739,7 +10761,7 @@
           "official": true,
           "website": "https://survivetheark.com/",
           "status": "online",
-          "servers": 3005,
+          "servers": 52263,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10761,7 +10783,7 @@
           "website": "https://www.realitymod.com/",
           "server_list": "https://www.realitymod.com/prspy",
           "status": "online",
-          "servers": 22,
+          "servers": 21,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10811,7 +10833,7 @@
           "official": true,
           "website": "https://www.klei.com/games/dont-starve-together",
           "status": "online",
-          "servers": 24802,
+          "servers": 10339,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10882,7 +10904,7 @@
           "official": true,
           "website": "https://www.beyondallreason.info/",
           "status": "online",
-          "servers": 121,
+          "servers": 282,
           "last_seen": "2026-12-21",
           "last_checked": "2026-12-21"
         }
@@ -10902,9 +10924,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 15189,
+          "servers": 14369,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -10920,7 +10943,12 @@
             "label": "Steam"
           },
           "official": true,
-          "website": "https://store.steampowered.com/"
+          "website": "https://store.steampowered.com/",
+          "status": "online",
+          "servers": 1950,
+          "last_full_count": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -10940,7 +10968,8 @@
           "status": "online",
           "servers": 2,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -10975,9 +11004,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 846,
+          "servers": 851,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -10995,9 +11025,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 24971,
+          "servers": 27999,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11015,9 +11046,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 3786,
+          "servers": 3868,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11035,9 +11067,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 498,
+          "servers": 482,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11057,7 +11090,8 @@
           "status": "online",
           "servers": 4,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11075,9 +11109,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 43,
+          "servers": 42,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11097,7 +11132,8 @@
           "status": "online",
           "servers": 3,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11115,9 +11151,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 13,
+          "servers": 14,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11137,7 +11174,8 @@
           "status": "online",
           "servers": 5,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11155,9 +11193,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 2830,
+          "servers": 2806,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11175,9 +11214,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 75755,
+          "servers": 85198,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11195,9 +11235,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 39332,
+          "servers": 39065,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11215,9 +11256,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 535,
+          "servers": 417,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11235,9 +11277,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 31618,
+          "servers": 38374,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11255,9 +11298,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 181,
+          "servers": 177,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11275,9 +11319,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 146,
+          "servers": 153,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11297,7 +11342,8 @@
           "status": "online",
           "servers": 83,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11315,9 +11361,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 46,
+          "servers": 47,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11335,9 +11382,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 46315,
+          "servers": 46259,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11355,9 +11403,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 40,
+          "servers": 39,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11377,7 +11426,8 @@
           "status": "online",
           "servers": 7,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11397,7 +11447,8 @@
           "status": "online",
           "servers": 13,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11415,9 +11466,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 15,
+          "servers": 17,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11452,9 +11504,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 1679,
+          "servers": 1668,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11472,9 +11525,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 107,
+          "servers": 109,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11492,9 +11546,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 5550,
+          "servers": 5688,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11510,7 +11565,12 @@
             "label": "Steam"
           },
           "official": true,
-          "website": "https://store.steampowered.com/"
+          "website": "https://store.steampowered.com/",
+          "status": "online",
+          "servers": 92,
+          "last_full_count": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -11528,9 +11588,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 226,
+          "servers": 255,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11548,9 +11609,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 24,
+          "servers": 25,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11568,9 +11630,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 1535,
+          "servers": 1564,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11588,9 +11651,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 52,
+          "servers": 54,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11606,7 +11670,12 @@
             "label": "Steam"
           },
           "official": true,
-          "website": "https://store.steampowered.com/"
+          "website": "https://store.steampowered.com/",
+          "status": "online",
+          "servers": 238,
+          "last_full_count": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -11626,7 +11695,8 @@
           "status": "online",
           "servers": 1,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11642,7 +11712,12 @@
             "label": "Steam"
           },
           "official": true,
-          "website": "https://store.steampowered.com/"
+          "website": "https://store.steampowered.com/",
+          "status": "online",
+          "servers": 6578,
+          "last_full_count": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -11660,9 +11735,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 536,
+          "servers": 529,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11682,7 +11758,8 @@
           "status": "online",
           "servers": 6,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11702,7 +11779,8 @@
           "status": "online",
           "servers": 7,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11720,9 +11798,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 409,
+          "servers": 416,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11740,9 +11819,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 1256,
+          "servers": 1305,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11760,9 +11840,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 18530,
+          "servers": 17839,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11778,7 +11859,12 @@
             "label": "Steam"
           },
           "official": true,
-          "website": "https://store.steampowered.com/"
+          "website": "https://store.steampowered.com/",
+          "status": "online",
+          "servers": 137,
+          "last_full_count": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -11794,7 +11880,12 @@
             "label": "Steam"
           },
           "official": true,
-          "website": "https://store.steampowered.com/"
+          "website": "https://store.steampowered.com/",
+          "status": "online",
+          "servers": 243,
+          "last_full_count": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -11812,9 +11903,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 81,
+          "servers": 82,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11832,9 +11924,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 363,
+          "servers": 360,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11854,7 +11947,8 @@
           "status": "online",
           "servers": 2,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11872,9 +11966,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 7,
+          "servers": 8,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11890,7 +11985,12 @@
             "label": "Steam"
           },
           "official": true,
-          "website": "https://store.steampowered.com/"
+          "website": "https://store.steampowered.com/",
+          "status": "online",
+          "servers": 17,
+          "last_full_count": "2026-12-21",
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -11913,7 +12013,11 @@
             "details": ".server_list[] | [\"\\(.address):\\(.port)\", .name, .max_players, null, .version]"
           },
           "official": true,
-          "website": "https://www.pocketpair.jp/palworld"
+          "website": "https://www.pocketpair.jp/palworld",
+          "status": "online",
+          "servers": 5990,
+          "last_seen": "2026-12-21",
+          "last_checked": "2026-12-21"
         }
       ]
     },
@@ -11931,9 +12035,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 32,
+          "servers": 33,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11951,9 +12056,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 35,
+          "servers": 33,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11971,9 +12077,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 21010,
+          "servers": 20592,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -11991,9 +12098,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 954,
+          "servers": 965,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12013,7 +12121,8 @@
           "status": "online",
           "servers": 22,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12031,9 +12140,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 11508,
+          "servers": 11554,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12051,9 +12161,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 1963,
+          "servers": 1977,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12071,9 +12182,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 54,
+          "servers": 56,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12091,9 +12203,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 335,
+          "servers": 363,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12111,9 +12224,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 2124,
+          "servers": 2140,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12131,9 +12245,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 75,
+          "servers": 105,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12151,9 +12266,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 165,
+          "servers": 166,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12171,9 +12287,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 60,
+          "servers": 59,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12191,9 +12308,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 1779,
+          "servers": 1621,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12211,9 +12329,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 17540,
+          "servers": 18118,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     },
@@ -12231,9 +12350,10 @@
           "official": true,
           "website": "https://store.steampowered.com/",
           "status": "online",
-          "servers": 29,
+          "servers": 30,
           "last_seen": "2026-12-21",
-          "last_checked": "2026-12-21"
+          "last_checked": "2026-12-21",
+          "last_full_count": "2026-12-21"
         }
       ]
     }
