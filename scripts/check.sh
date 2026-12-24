@@ -302,7 +302,7 @@ fetch_pages() {
 }
 
 probe_once() {
-	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" next="${19:-}" accept="${20:-}" token replied version try saved
+	local host="$1" type="$2" port="$3" game="$4" protocol="$5" gamename="$6" key="$7" url="$8" jqexpr="$9" pattern="${10}" count rc format="${11:-text}" push="${12:-false}" appid="${13:-}" token_url="${14:-}" relay="${15:-false}" blocked="${16:-}" post="${17:-}" details="${18:-}" next="${19:-}" accept="${20:-}" split="${21:-}" token replied version try saved
 	local -a versions unanswered
 	if [[ "${relay}" == true ]]; then
 		if ! curl -fsS --max-time 25 -A "${user_agent}" -o "${reply}" "${relay_url}/api/master-query/${host}/${port}/${type}" 2>/dev/null ||
@@ -498,7 +498,7 @@ probe_once() {
 			echo "skip||no-api-key"
 		else
 			rc=0
-			count="$(timeout 600 "${here}/steam-list.sh" "${appid}" "${addrfile:-}" "${addrfile:+${addrfile%.txt}.info}")" || rc=$?
+			count="$(STEAM_SPLIT_MODE="${split}" timeout 600 "${here}/steam-list.sh" "${appid}" "${addrfile:-}" "${addrfile:+${addrfile%.txt}.info}")" || rc=$?
 			case "${rc}" in
 			0) echo "online|${count}" ;;
 			3) echo "online|${count}|partial-count" ;;
@@ -542,7 +542,7 @@ check_group() {
 			waiting=()
 			earliest=0
 			for entry in "${queue[@]}"; do
-				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post, .details, .next, .accept) | . // "" | tostring' <<<"${entry}")
+				mapfile -t fields < <(jq -r '.[0], (.[1] | .type, .port, .game, (.protocol | if type == "array" then map(tostring) | join(" ") else . end), .gamename, .key, (.url | if type == "array" then join(" ") else . end), .jq, .pattern, .format, .push, .appid, .token_url, .relay, .blocked, .post, .details, .next, .accept, .split) | . // "" | tostring' <<<"${entry}")
 				host="${fields[0]}"
 				endpoint="${host}:${fields[2]}"
 				cached=false

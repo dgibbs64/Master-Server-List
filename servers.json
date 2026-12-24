@@ -11209,7 +11209,8 @@
           "probe": {
             "type": "steam",
             "appid": 10,
-            "label": "Steam"
+            "label": "Steam",
+            "split": "flags"
           },
           "official": true,
           "website": "https://store.steampowered.com/",
@@ -11272,7 +11273,8 @@
           "probe": {
             "type": "steam",
             "appid": 240,
-            "label": "Steam"
+            "label": "Steam",
+            "split": "flags"
           },
           "official": true,
           "website": "https://store.steampowered.com/",
@@ -11377,7 +11379,8 @@
           "probe": {
             "type": "steam",
             "appid": 221100,
-            "label": "Steam"
+            "label": "Steam",
+            "split": "flags"
           },
           "official": true,
           "website": "https://store.steampowered.com/",
