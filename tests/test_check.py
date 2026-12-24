@@ -155,7 +155,12 @@ def steam_filter_api(servers):
             if key == "nor":
                 negate = int(value)
                 continue
-            hit = key == "appid" or bool(server.get(key)) == (value == "1")
+            if key == "map":
+                hit = server.get("map") == value
+            elif key == "name_match":
+                hit = server.get("name", "").lower().startswith(value.rstrip("*").lower())
+            else:
+                hit = key == "appid" or bool(server.get(key)) == (value == "1")
             if negate:
                 negate -= 1
                 hit = not hit
@@ -166,7 +171,7 @@ def steam_filter_api(servers):
     def respond(query):
         limit = int(query["limit"][0])
         found = [s for s in servers if matches(s, query["filter"][0])]
-        return {"response": {"servers": [{"addr": s["addr"]} for s in found[:limit]]}}
+        return {"response": {"servers": [{"addr": s["addr"], **{k: s[k] for k in ("map", "name") if k in s}} for s in found[:limit]]}}
 
     return respond
 
@@ -601,6 +606,39 @@ class CheckTests(unittest.TestCase):
         self.addCleanup(api.close)
         result, _, _, _ = self.run_check([steam_entry()], STEAM_API_KEY="test-key", STEAM_API_URL=api.url, STEAM_CAP="2", STEAM_SPLIT_AT="2")
         self.assertEqual((result[0]["status"], result[0]["servers"], result[0]["check_error"]), ("online", 2, "partial-count"))
+
+    def test_steam_list_split_by_map_when_flag_splits_do_not_help(self):
+        servers = [{"addr": "192.0.2.%d:27015" % n, "map": m} for n, m in enumerate("AAABBC", 1)]
+        api = SteamApi(body=steam_filter_api(servers))
+        self.addCleanup(api.close)
+        result, _, _, addresses = self.run_check([steam_entry()], STEAM_API_KEY="test-key", STEAM_API_URL=api.url, STEAM_CAP="4", STEAM_SPLIT_AT="4")
+        self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", 6))
+        self.assertNotIn("check_error", result[0])
+        self.assertEqual(next(iter(addresses.values())).splitlines(), [s["addr"] for s in servers])
+        filters = [q["filter"][0] for q in api.queries]
+        self.assertTrue(any(f.endswith("\\map\\A") for f in filters))
+        self.assertTrue(any(f.endswith("\\nor\\2\\map\\A\\map\\B") for f in filters))
+
+    def test_steam_flags_only_split_stops_before_maps(self):
+        servers = [{"addr": "192.0.2.%d:27015" % n, "map": m} for n, m in enumerate("AAABBC", 1)]
+        api = SteamApi(body=steam_filter_api(servers))
+        self.addCleanup(api.close)
+        master = steam_entry()
+        master["probe"]["split"] = "flags"
+        result, _, _, _ = self.run_check([master], STEAM_API_KEY="test-key", STEAM_API_URL=api.url, STEAM_CAP="4", STEAM_SPLIT_AT="4")
+        self.assertEqual((result[0]["status"], result[0]["servers"], result[0]["check_error"]), ("online", 4, "partial-count"))
+        self.assertFalse(any("\\map\\" in q["filter"][0] for q in api.queries))
+
+    def test_capped_steam_map_is_split_by_name(self):
+        servers = [{"addr": "192.0.2.%d:27015" % n, "map": "A", "name": name} for n, name in enumerate(["alpha", "Able", "bravo", "Bear", "#1"], 1)]
+        api = SteamApi(body=steam_filter_api(servers))
+        self.addCleanup(api.close)
+        result, _, _, addresses = self.run_check([steam_entry()], STEAM_API_KEY="test-key", STEAM_API_URL=api.url, STEAM_CAP="4", STEAM_SPLIT_AT="4")
+        self.assertEqual((result[0]["status"], result[0]["servers"]), ("online", 5))
+        self.assertNotIn("check_error", result[0])
+        self.assertEqual(sorted(next(iter(addresses.values())).splitlines()), sorted(s["addr"] for s in servers))
+        filters = [q["filter"][0] for q in api.queries]
+        self.assertTrue(any(f.endswith("\\map\\A\\name_match\\a*") for f in filters))
 
     def test_steam_rejected_key_is_no_response(self):
         api = SteamApi(status=403, body={})
