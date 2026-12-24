@@ -619,6 +619,16 @@ class CheckTests(unittest.TestCase):
         self.assertTrue(any(f.endswith("\\map\\A") for f in filters))
         self.assertTrue(any(f.endswith("\\nor\\2\\map\\A\\map\\B") for f in filters))
 
+    def test_steam_flags_only_split_stops_before_maps(self):
+        servers = [{"addr": "192.0.2.%d:27015" % n, "map": m} for n, m in enumerate("AAABBC", 1)]
+        api = SteamApi(body=steam_filter_api(servers))
+        self.addCleanup(api.close)
+        master = steam_entry()
+        master["probe"]["split"] = "flags"
+        result, _, _, _ = self.run_check([master], STEAM_API_KEY="test-key", STEAM_API_URL=api.url, STEAM_CAP="4", STEAM_SPLIT_AT="4")
+        self.assertEqual((result[0]["status"], result[0]["servers"], result[0]["check_error"]), ("online", 4, "partial-count"))
+        self.assertFalse(any("\\map\\" in q["filter"][0] for q in api.queries))
+
     def test_capped_steam_map_is_split_by_name(self):
         servers = [{"addr": "192.0.2.%d:27015" % n, "map": "A", "name": name} for n, name in enumerate(["alpha", "Able", "bravo", "Bear", "#1"], 1)]
         api = SteamApi(body=steam_filter_api(servers))

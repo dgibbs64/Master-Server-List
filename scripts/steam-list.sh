@@ -7,6 +7,7 @@ details="${3:-}"
 url="${STEAM_API_URL:-https://api.steampowered.com/IGameServersService/GetServerList/v1/}"
 cap="${STEAM_CAP:-10000}"
 split_at="${STEAM_SPLIT_AT:-$((cap * 95 / 100))}"
+mode="${STEAM_SPLIT_MODE:-}"
 splits=('\noplayers\1' '\linux\1' '\secure\1' '\dedicated\1' '\password\1' '\full\1')
 reply="$(mktemp)"
 found="$(mktemp)"
@@ -54,6 +55,10 @@ collect() {
 			got="${sum}"
 			return
 		fi
+	fi
+	if [[ "${mode}" == "flags" ]]; then
+		partial=true
+		return
 	fi
 	collect_by "${filter}" $((flags + 1)) map "" "${maps}"
 }
