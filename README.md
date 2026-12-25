@@ -30,6 +30,8 @@ Each IPv4 address has its own queue, and up to 16 addresses are checked at once.
 
 </details>
 
+A `guide` gives players the steps to see servers in game. Methods are listed best first, each with a `kind` (`built-in`, `client`, `patch`, `config`, `console` or `hosts`), plain-text `steps` and the project page the steps come from in `url`. `checked` is the day a person last read those pages.
+
 To contribute, edit `servers.json`, run `./scripts/generate-readme.sh` and open a pull request.
 
 Status as of: 2026-12-25
@@ -410,6 +412,24 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 
 ## Deus Ex
 
+<details>
+<summary>Player guide</summary>
+
+GameSpy closed its master servers, which this game used. One settings change restores the server list.
+
+**[333networks master server](https://333networks.com/instructions/deusex)** (Windows)
+
+1. Close the game, then back up `DeusEx.ini` in the `System` folder.
+2. Open it and find the `[DeusEx.MenuScreenJoinGame]` section.
+3. Replace the old GameSpy `MasterServerAddress` line with the line below and save.
+4. Restart the game and check `Multiplayer Games`.
+
+```text
+MasterServerAddress=master.333networks.com
+```
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.deusexnetwork.com:27900` | [Community](https://www.deusexnetwork.com/) | ✅ Online | [7](https://www.deusexnetwork.com/serverlist) | 2026-12-25 |
@@ -501,7 +521,18 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 
 ## Halo: Combat Evolved
 
-Needs Bungie's patch 1.0.10.
+<details>
+<summary>Player guide</summary>
+
+GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch moves the game to a new server list.
+
+**[Halo PC 1.0.10 patch](https://www.bungie.net/en/Forum/Post/64943622)** (Windows, version 1.0.10)
+
+1. Back up `halo.exe` in your Halo folder.
+2. Download the Halo PC 1.0.10 update from the Bungie post and run it.
+3. Start the game and open the multiplayer server list.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -605,6 +636,30 @@ Needs Bungie's patch 1.0.10.
 
 ## Medal of Honor: Allied Assault
 
+<details>
+<summary>Player guide</summary>
+
+The original in-game server list used GameSpy, which closed in 2014. Pick one of these to get it working again.
+
+**[OpenMoHAA](https://github.com/openmoh/openmohaa/blob/main/docs/markdown/01-intro/01-installation.md)** (Windows, Linux, macOS)
+
+A free, open-source version of the game engine that uses your existing game files.
+
+1. Find your game folder, the one that contains `main`.
+2. Download the latest release for your system and extract it into that folder. On Windows, install the Microsoft Visual C++ x64 runtime first.
+3. Start `launch_openmohaa_base` and open the multiplayer server list.
+
+**[Patched game file](https://333networks.com/instructions/mohaa/c)** (Windows, version 1.11)
+
+1. Close the game and make a copy of `MOHAA.exe`.
+2. Replace it with the patched `MOHAA.exe` from 333networks.
+
+**[Hosts file](https://333networks.com/instructions/hosts)**
+
+1. Point the old GameSpy address at a community master, as the linked page explains. You need administrator rights.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [311](https://master.gonespy.com/s/mohaa) | 2026-12-25 |
@@ -631,7 +686,29 @@ Needs Bungie's patch 1.0.10.
 
 ## Medal of Honor: Allied Assault Breakthrough
 
-Needs the patched binaries from 333networks.com/instructions/mohaa.
+<details>
+<summary>Player guide</summary>
+
+The original in-game server list used GameSpy, which closed in 2014. Pick one of these to get it working again.
+
+**[OpenMoHAA](https://github.com/openmoh/openmohaa/blob/main/docs/markdown/01-intro/01-installation.md)** (Windows, Linux, macOS)
+
+A free, open-source version of the game engine that uses your existing game files.
+
+1. Find your game folder, the one that contains `main`.
+2. Download the latest release for your system and extract it into that folder. On Windows, install the Microsoft Visual C++ x64 runtime first.
+3. Start `launch_openmohaa_breakthrough` and open the multiplayer server list.
+
+**[Patched game file](https://333networks.com/instructions/mohaa/c)** (Windows, version 2.40)
+
+1. Close the game and make a copy of `moh_Breakthrough.exe`.
+2. Replace it with the patched `moh_Breakthrough.exe` from 333networks.
+
+**[Hosts file](https://333networks.com/instructions/hosts)**
+
+1. Point the old GameSpy address at a community master, as the linked page explains. You need administrator rights.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -657,7 +734,29 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 
 ## Medal of Honor: Allied Assault Spearhead
 
-Needs the patched binaries from 333networks.com/instructions/mohaa.
+<details>
+<summary>Player guide</summary>
+
+The original in-game server list used GameSpy, which closed in 2014. Pick one of these to get it working again.
+
+**[OpenMoHAA](https://github.com/openmoh/openmohaa/blob/main/docs/markdown/01-intro/01-installation.md)** (Windows, Linux, macOS)
+
+A free, open-source version of the game engine that uses your existing game files.
+
+1. Find your game folder, the one that contains `main`.
+2. Download the latest release for your system and extract it into that folder. On Windows, install the Microsoft Visual C++ x64 runtime first.
+3. Start `launch_openmohaa_spearhead` and open the multiplayer server list.
+
+**[Patched game file](https://333networks.com/instructions/mohaa/c)** (Windows, version 2.15)
+
+1. Close the game and make a copy of `moh_spearhead.exe`.
+2. Replace it with the patched `moh_spearhead.exe` from 333networks.
+
+**[Hosts file](https://333networks.com/instructions/hosts)**
+
+1. Point the old GameSpy address at a community master, as the linked page explains. You need administrator rights.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -682,6 +781,30 @@ Needs the patched binaries from 333networks.com/instructions/mohaa.
 | `master.openspy.net:27900` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Mobile Forces
+
+<details>
+<summary>Player guide</summary>
+
+GameSpy closed its master servers, which this game used. Point it at community master servers instead.
+
+**[Community master servers](https://333networks.com/instructions/mobileforces)** (Windows)
+
+1. Close the game, then back up `MobileForces.ini` in the `System` folder.
+2. Open `MobileForces.ini` and replace the old `ListFactories` lines in `[RageBrowserAll]` with the lines below.
+3. Set `bFallbackFactories=False` there and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.
+4. Start the game and open `Multiplayer Games`.
+
+```text
+[RageBrowserAll]
+ListFactories[0]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.333networks.com,MasterServerTCPPort=28900,Region=0,GameName=mobileforces
+ListFactories[1]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.errorist.eu,MasterServerTCPPort=28900,Region=0,GameName=mobileforces
+bFallbackFactories=False
+
+[UBrowser.UBrowserMainClientWindow]
+bKeepMasterServer=True
+```
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -760,6 +883,20 @@ Needs the NerfArena.net Community Pack (http://www.nerfarena.net/).
 
 ## Postal 2
 
+<details>
+<summary>Player guide</summary>
+
+GameSpy closed its master servers, which this game used. Point it at a community master server instead.
+
+**[333networks master server](https://333networks.com/instructions/postal2)** (Windows)
+
+1. Close the game, then back up `Postal2.ini` in the `System` folder.
+2. Open it and find the `ListFactories` line with the old GameSpy address under `[UBrowserAll]`. Change only the address to `master.333networks.com` and keep the rest of the line.
+3. Set `bFallbackFactories=False` in the same section and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.
+4. Start the game and open the multiplayer server list.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [57](https://master.noccer.de/s/postal2) | 2026-12-25 |
@@ -815,6 +952,20 @@ Needs the NerfArena.net Community Pack (http://www.nerfarena.net/).
 
 ## Quake 3
 
+<details>
+<summary>Player guide</summary>
+
+ioquake3 is a maintained open-source engine for your copy of Quake III Arena.
+
+**[ioquake3](https://ioquake3.org/help/players-guide/)** (Windows, Linux, macOS)
+
+1. Download ioquake3 and unzip it into a folder of your choice.
+2. Copy `pak0.pk3` from the `baseq3` folder of your Quake III Arena installation into the ioquake3 `baseq3` folder.
+3. Download the patch data from the same guide and copy `pak1.pk3` to `pak8.pk3` into `baseq3`.
+4. Start ioquake3.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.quake3arena.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 1109 | 2026-12-25 |
@@ -832,7 +983,24 @@ Needs the NerfArena.net Community Pack (http://www.nerfarena.net/).
 
 ## Quake 4
 
-Players set net_master0 to master.quakehub.net. Server owners set it in net_master1 to net_master4.
+<details>
+<summary>Player guide</summary>
+
+If the in-game server list is empty or short, add the QuakeHub community master server.
+
+**[QuakeHub master server](http://master.quakehub.net)** (Windows)
+
+1. Create a file called `autoexec.cfg` in the `q4base` folder of your Quake 4 installation.
+2. Add the line below and save the file.
+3. Start the game and open `Multiplayer`, then `Internet`.
+
+```text
+seta net_master0 "master.quakehub.net"
+```
+
+</details>
+
+Server owners set net_master1 to net_master4 to master.quakehub.net.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -840,6 +1008,19 @@ Players set net_master0 to master.quakehub.net. Server owners set it in net_mast
 | `master.quakehub.net:27650` | [Community](https://quakehub.net/) | ✅ Online | [17](https://quakehub.net/) | 2026-12-25 |
 
 ## QuakeWorld
+
+<details>
+<summary>Player guide</summary>
+
+ezQuake is a QuakeWorld client with a built-in server browser.
+
+**[ezQuake](https://ezquake.com/info/getting-started.html)** (Windows, Linux, macOS)
+
+1. Buy and install Quake.
+2. Download ezQuake and extract it into your Quake folder.
+3. Start ezQuake and join a server in the built-in server browser.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -849,6 +1030,20 @@ Players set net_master0 to master.quakehub.net. Server owners set it in net_mast
 | `master.quakeworld.nu:27000` | [Community](https://www.quakeworld.nu/) | ✅ Online | [305](https://hub.quakeworld.nu/servers) | 2026-12-25 |
 
 ## Return to Castle Wolfenstein
+
+<details>
+<summary>Player guide</summary>
+
+iortcw is an open-source engine for your copy of Return to Castle Wolfenstein.
+
+**[iortcw](https://github.com/iortcw/iortcw#quick-start-guide)** (Windows, Linux, macOS)
+
+1. Install your copy of the game, then download the latest iortcw release and `patch-data-141.zip` from the project releases.
+2. Extract the release into a new folder.
+3. Copy `mp_bin.pk3`, `mp_pak0.pk3` to `mp_pak5.pk3` and `mp_pakmaps0.pk3` to `mp_pakmaps6.pk3` from `Main` to the new `Main` folder.
+4. Extract the patch data into the new folder, then start the `iowolfmp` program.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -863,6 +1058,20 @@ Players set net_master0 to master.quakehub.net. Server owners set it in net_mast
 | `wolfmaster.rtcwmp.com:27950` | Community | Not answering since 2026-10-23 | Community master. The hostname resolves but has not answered a check. |
 
 ## Rune
+
+<details>
+<summary>Player guide</summary>
+
+GameSpy closed its master servers, which this game used. Point it at a community master server instead.
+
+**[333networks master server](https://333networks.com/instructions/rune)** (Windows)
+
+1. Close the game, then back up `Rune.ini` in the `System` folder.
+2. Open it and find the `ListFactories` line with the old GameSpy address under `[UBrowserAll]`. Change only the address to `master.333networks.com` and keep the rest of the line.
+3. Set `bFallbackFactories=False` in the same section and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.
+4. Start the game and open the multiplayer server list.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -892,6 +1101,19 @@ Players set net_master0 to master.quakehub.net. Server owners set it in net_mast
 
 ## San Andreas Multiplayer (SA:MP / open.mp)
 
+<details>
+<summary>Player guide</summary>
+
+The open.mp launcher finds and joins multiplayer servers for GTA: San Andreas.
+
+**[open.mp launcher](https://open.mp/docs/faq)** (Windows, version 1.0)
+
+1. Have the PC version of GTA: San Andreas v1.0 installed. Other versions, including Steam copies, will not work as sold.
+2. Download and install the open.mp launcher.
+3. Pick a server from the list in the launcher and join.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `api.open.mp` | [Official](https://open.mp/) | ✅ Online | [1449](https://open.mp/servers) | 2026-12-25 |
@@ -903,6 +1125,24 @@ Players set net_master0 to master.quakehub.net. Server owners set it in net_mast
 | `master.sauerbraten.org:28787` | [Official](http://sauerbraten.org/) | ✅ Online | 66 | 2026-12-25 |
 
 ## Serious Sam
+
+<details>
+<summary>Player guide</summary>
+
+The Steam version already uses 333networks. Other retail copies need a community patch to see servers.
+
+**[Steam version](https://333networks.com/instructions/serioussam)** (Windows)
+
+1. Start the Steam version and go online. No configuration is needed.
+
+**[Serious Sam Classics Patch](https://github.com/SamClassicPatch/SuperProject/wiki/How-to-Setup-instructions)** (Windows, version 1.05)
+
+1. Back up your game folder.
+2. Download the `TFE1.05` zip from the project's releases.
+3. Extract the zip into the game folder and agree to replace files. Replaced originals are kept with `_OG` in the name.
+4. Start `SeriousSam_Custom.exe` and open the multiplayer server list.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -924,6 +1164,24 @@ Players set net_master0 to master.quakehub.net. Server owners set it in net_mast
 | `master.errorist.tk:27900` | Community | Not answering since 2026-10-23 | Moved to master.errorist.eu. |
 
 ## Serious Sam: Second Encounter
+
+<details>
+<summary>Player guide</summary>
+
+The Steam version already uses 333networks. Other retail copies need a community patch to see servers.
+
+**[Steam version](https://333networks.com/instructions/serioussam)** (Windows)
+
+1. Start the Steam version and go online. No configuration is needed.
+
+**[Serious Sam Classics Patch](https://github.com/SamClassicPatch/SuperProject/wiki/How-to-Setup-instructions)** (Windows, version 1.05 or 1.07)
+
+1. Back up your game folder.
+2. Download the `TSE1.07` zip for Steam, or the `TSE1.05` zip for a 1.05 copy, from the project's releases.
+3. Extract the zip into the game folder and agree to replace files. Replaced originals are kept with `_OG` in the name.
+4. Start `SeriousSam_Custom.exe` and open the multiplayer server list.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -984,6 +1242,20 @@ Players set net_master0 to master.quakehub.net. Server owners set it in net_mast
 
 ## Soldier of Fortune II
 
+<details>
+<summary>Player guide</summary>
+
+If the in-game list is empty because the official master server is down, a patched executable reads the 1fx. master instead.
+
+**[1fx. Master server executable](https://1fxmod.org/clpatch/)** (Windows, version 1.00 or 1.03)
+
+1. Back up your SoF2 folder.
+2. On the 1fx. client patches page, download the patched executables for your version, 1.00 or 1.03.
+3. Extract `SoF2MP.1fxmaster.exe` and put it next to `SoF2MP.exe`.
+4. Run `SoF2MP.1fxmaster.exe` and open the server list.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.1fxmod.org:20110` | [Community](https://1fxmod.org/) | ✅ Online | 56 | 2026-12-25 |
@@ -1036,6 +1308,29 @@ Needs the community master server patch, or a hosts file entry for ef2master.act
 
 ## Star Wars Jedi Knight II: Jedi Outcast
 
+<details>
+<summary>Player guide</summary>
+
+JK2MV is a community multiplayer client for Jedi Outcast.
+
+**[JK2MV for Windows](https://jk2mv.org/downloads/)** (Windows, version 1.04)
+
+1. Install the game from Steam or CD. CD installs also need the 1.04 patch.
+2. Run the original multiplayer once.
+3. Install JK2MV and start it.
+
+**[JK2MV for macOS](https://jk2mv.org/downloads/)** (macOS)
+
+1. Install the game from Steam or the App Store.
+2. Put the JK2MV app in the same folder as the game and run it.
+
+**[JK2MV for Linux](https://jk2mv.org/downloads/)** (Linux)
+
+1. Copy game assets 0, 1, 2 and 5 into `~/.jk2mv/base`.
+2. Install the JK2MV package and run it.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.jkhub.org:28060` | [Community](https://jkhub.org/) | ✅ Online | 75 | 2026-12-25 |
@@ -1049,6 +1344,25 @@ Needs the community master server patch, or a hosts file entry for ef2master.act
 | `masterjk2.ravensoft.com:28060` | Official | Not answering since 2026-10-23 | Official Raven Software master. The hostname resolves but has not answered a check. |
 
 ## Star Wars Jedi Knight: Jedi Academy
+
+<details>
+<summary>Player guide</summary>
+
+OpenJK is an open-source client for your copy of Jedi Academy.
+
+**[OpenJK](https://github.com/JACoders/OpenJK#readme)** (Windows, Linux)
+
+1. Download the latest OpenJK build from the project page.
+2. Extract it into the `GameData` folder of your Jedi Academy installation.
+3. Run `openjk.x86.exe` on Windows or `openjk.x86_64` on Linux.
+
+**[OpenJK for macOS](https://github.com/JACoders/OpenJK#readme)** (macOS)
+
+1. Run `brew install sdl2` in Terminal.
+2. Extract the OpenJK DMG into the `Contents` folder of the Jedi Academy app.
+3. Run `OpenJK.app`.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1075,7 +1389,19 @@ Needs the community master server patch, or a hosts file entry for ef2master.act
 
 ## Tribes 2
 
-Needs TribesNext.
+<details>
+<summary>Player guide</summary>
+
+TribesNext is a community patch that gets Tribes 2 online again, with its own accounts and server list.
+
+**[TribesNext](https://www.tribesnext.com/)** (Windows)
+
+1. Back up your Tribes 2 folder, then apply the TribesNext patch from the site.
+2. Start the game with the `Tribes 2 Online` shortcut and click `Create Account`.
+3. On the `WARRIOR` tab, choose a skin and voice.
+4. Click `JOIN` to see the server list.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1103,6 +1429,20 @@ Needs TribesNext.
 | `master.gamespy.com:27900` | Official | Shut down 2014-05-31 | GameSpy ended all hosted services. Games also used per-game hosts under master.gamespy.com. [Source](https://www.pcgamer.com/au/gamespy-multiplayer-service-shutting-down-next-month) |
 
 ## Unreal
+
+<details>
+<summary>Player guide</summary>
+
+GameSpy closed its master servers, which this game used. Point it at a community master server instead.
+
+**[333networks master server](https://333networks.com/instructions/unreal)** (Windows, Linux)
+
+1. Close the game, then back up `Unreal.ini` in the `System` folder.
+2. Open it and find the `ListFactories` line with the old GameSpy address under `[UBrowserAll]`. Change only the address to `master.333networks.com` and keep the rest of the line.
+3. Set `bFallbackFactories=False` in the same section and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.
+4. Start the game and open the multiplayer server list.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1161,6 +1501,34 @@ Needs TribesNext.
 
 ## Unreal Tournament 2004
 
+<details>
+<summary>Player guide</summary>
+
+Epic's master server has shut down. A patch or one settings edit brings the server list back.
+
+**[OldUnreal 3374 patch](https://github.com/OldUnreal/UT2004Patches)** (Windows, Linux, macOS)
+
+1. Back up your whole UT2004 folder.
+2. For a manual install, update to version 3369 and install the Epic ECE Bonus Pack first.
+3. Install the OldUnreal patch into your existing game, following the README for your system.
+4. Start the game and open the server browser.
+
+**[333networks master servers](https://333networks.com/instructions/ut2004)** (Windows, Linux)
+
+1. Close the game, then back up `UT2004.ini` in `System` (`UT2004-win64.ini` for the 64-bit game).
+2. In `[IpDrv.MasterServerLink]`, delete the line containing `ut2004master.epicgames.com`.
+3. Type in the `MasterServerList` lines below and save.
+4. Restart the game, then reopen the file to check your changes stayed.
+
+```text
+[IpDrv.MasterServerLink]
+MasterServerList=(Address="ut2004master.333networks.com",Port=28902)
+MasterServerList=(Address="ut2004master.errorist.eu",Port=28902)
+MasterServerList=(Address="ut2004master.gonespy.com",Port=28902)
+```
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `ut2004master.333networks.com:28902` | [Community](https://333networks.com/) | ✅ Online | 571 | 2026-12-25 |
@@ -1188,6 +1556,38 @@ Needs TribesNext.
 | `utmaster.openspy.net:28902` | Community | Shut down 2026-12 | OpenSpy has shut down its hosted service. The software remains available for self-hosting. [Source](https://openspy.net/) |
 
 ## Unreal Tournament 99
+
+<details>
+<summary>Player guide</summary>
+
+The OldUnreal patch connects to community master servers, so the in-game server list works again.
+
+**[OldUnreal 469e patch](https://github.com/OldUnreal/UnrealTournamentPatches/releases/tag/v469e)** (Windows, Linux, macOS)
+
+1. Back up your whole Unreal Tournament folder.
+2. Install patch 469e from the OldUnreal releases page over your existing game.
+3. Start the game and open the server browser.
+4. If the list is empty, open `Options` > `Preferences` > `Network` and click `Update/Fix Network Settings`.
+
+**[333networks master servers](https://333networks.com/instructions/ut)** (Windows, Linux)
+
+1. Close the game, then back up `UnrealTournament.ini` in the `System` folder.
+2. Open `UnrealTournament.ini` and replace the old `ListFactories` lines in `[UBrowserAll]` with the lines below.
+3. Set `bFallbackFactories=False` there and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.
+4. Start the game and open `Multiplayer Games`.
+
+```text
+[UBrowserAll]
+ListFactories[0]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.333networks.com,MasterServerTCPPort=28900,Region=0,GameName=ut
+ListFactories[1]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.newbiesplayground.net,MasterServerTCPPort=28900,Region=0,GameName=ut
+ListFactories[2]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.errorist.eu,MasterServerTCPPort=28900,Region=0,GameName=ut
+bFallbackFactories=False
+
+[UBrowser.UBrowserMainClientWindow]
+bKeepMasterServer=True
+```
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1287,6 +1687,25 @@ Needs TribesNext.
 | `master.errorist.tk:27900` | Community | Not answering since 2026-10-23 | Moved to master.errorist.eu. |
 
 ## Wolfenstein: Enemy Territory
+
+<details>
+<summary>Player guide</summary>
+
+ET: Legacy is a maintained open-source client for Enemy Territory.
+
+**[ET: Legacy (Windows installer)](https://github.com/etlegacy/etlegacy/wiki/Windows)** (Windows)
+
+1. Get the Windows installer from the ET: Legacy download page.
+2. Run it and choose a new folder, not an existing Enemy Territory or ET: Legacy folder.
+3. Let it download the original game files if it does not find them, then start ET: Legacy.
+
+**[ET: Legacy (manual)](https://github.com/etlegacy/etlegacy#readme)** (Linux, macOS)
+
+1. Download ET: Legacy for your system from its download page.
+2. Copy the original `pak0.pk3` into the `etmain` folder.
+3. Start ET: Legacy. It cannot join PunkBuster servers or servers running ETPro.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1721,7 +2140,31 @@ Needs the reTHAWed mod, plus the OpnHeat patcher or its hosts file entries: http
 
 ## Unreal Tournament 3
 
-UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. OpnHeat requires its own patcher: https://opnheat.net/games/ut3.
+<details>
+<summary>Player guide</summary>
+
+OpenSpy, which replaced GameSpy for this game, has ended. Either method brings the Internet server list back.
+
+**[UT3.sk patch](https://ut3.sk/en/master-server)** (Windows)
+
+One `dinput8.dll` that redirects login and the server list to UT3.sk.
+
+1. Download `dinput8.dll` using the link on the UT3.sk page.
+2. Put it in `...\Unreal Tournament 3\Binaries\`, next to `UT3.exe`. Back up any `dinput8.dll` already there.
+3. Start the game, choose `Create Profile` to make a new account, then open the server list. Old accounts do not carry over.
+4. To undo, close the game and delete the file.
+
+**[OpnHeat Patcher](https://opnheat.net/games/ut3)** (Windows, version 2.1)
+
+Changes the server names in `UT3.exe` and keeps a backup.
+
+1. Disc copies: install Epic's patch 2.1 first. Then run OpnHeat Patcher and choose `Patch games for OpnHeat`.
+2. Tick `Unreal Tournament 3` and apply. The patcher keeps a backup and `Undo` restores it.
+3. Start the game and sign in with any name without spaces and the password `opnheat`. Then open the Internet server list.
+
+</details>
+
+Server owners need the UT3.sk patched executable (https://ut3.sk/en/master-server) or the OpnHeat patcher (https://opnheat.net/games/ut3).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1749,7 +2192,23 @@ UT3.sk requires its client patch and a new account; server owners need its patch
 
 ## SWAT 4
 
-Needs the swat4stats Engine.dll patch.
+<details>
+<summary>Player guide</summary>
+
+Two hosts file lines point SWAT 4 and its expansion at a community master server.
+
+**[swat4stats master server](https://swat4stats.com/)** (Windows)
+
+1. Open `C:\Windows\System32\drivers\etc\hosts` in Notepad as administrator and back it up first.
+2. Add the two lines below at the end and save the file.
+3. Open the server browser in the game. If no servers show, restart your PC.
+
+```text
+116.202.182.15 swat4.available.gamespy.com swat4.master.gamespy.com swat4.ms15.gamespy.com
+116.202.182.15 swat4xp1.available.gamespy.com swat4xp1.master.gamespy.com swat4xp1.ms16.gamespy.com
+```
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1764,7 +2223,20 @@ Needs the swat4stats Engine.dll patch.
 
 ## Crysis
 
-Needs the CryMP client.
+<details>
+<summary>Player guide</summary>
+
+CryMP is a community client that gets Crysis multiplayer working again. You need your own copy of the game.
+
+**[CryMP client](https://crymp.org/faq)** (Windows, version 1.1.1.6156)
+
+For the original Crysis, not the Remastered edition.
+
+1. Back up your Crysis folder. If the game is version `1.1.1.5767`, patch it to `1.1.1.6156`.
+2. Download the CryMP launcher from the site. If `Install` is greyed out, choose your Crysis game folder.
+3. Click `Install`, then click `Play`.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1794,7 +2266,22 @@ Needs the installer from crysiswarsmp.com.
 
 ## Vietcong
 
-Players point master.gamespy.com at one of the community masters in the Windows hosts file: 46.28.109.117 (https://www.vietcong1.de/en/alternative-server-list/) or 51.68.46.73 (vietcong.tk).
+<details>
+<summary>Player guide</summary>
+
+The developers shut down the official servers. One hosts file line brings back an in-game server list.
+
+**[Alternative server list](https://www.vietcong1.de/en/alternative-server-list/)** (Windows)
+
+1. Open `C:\Windows\System32\drivers\etc\hosts` in Notepad as administrator and back it up first.
+2. Add the line below at the end and save the file.
+3. Start the game and open the multiplayer server list.
+
+```text
+46.28.109.117 master.gamespy.com
+```
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1815,6 +2302,21 @@ Players point master.gamespy.com at one of the community masters in the Windows 
 | `play.redeclipse.net:28800` | [Official](https://redeclipse.net/) | ✅ Online | [15](https://redeclipse.net/servers) | 2026-12-25 |
 
 ## Daikatana
+
+<details>
+<summary>Player guide</summary>
+
+A community server browser lists games from a replacement master server.
+
+**[Daikatana Server Browser](https://github.com/maraakate/daikatana/wiki/Downloads)** (Windows)
+
+A separate browser from the Daikatana 1.3 project.
+
+1. Download the Server Browser from the Daikatana 1.3 wiki's Downloads page.
+2. Extract it into your Daikatana folder.
+3. Run `DK_Browser.exe` and pick a server.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1851,7 +2353,40 @@ Point the game at the community masters by pasting $Server::MasterAddressN0 into
 
 ## Unreal Tournament 4 (pre-alpha)
 
-Needs an account at https://ut4.timiimit.com.
+<details>
+<summary>Player guide</summary>
+
+A community master server lets an installed copy of the Unreal Tournament pre-alpha log in and play online.
+
+**[UT4 Master Server](https://ut4.timiimit.com/Instructions/StockUT4)** (Windows)
+
+1. Create an account on the UT4 Master Server website.
+2. Back up `Engine.ini` in `Documents\UnrealTournament\Saved\Config\WindowsNoEditor`, then add the lines below to its end.
+3. Make a shortcut to `Engine\Binaries\Win64\UE4-Win64-Shipping.exe` in your UT4 installation and open its `Properties`.
+4. At the end of `Target`, add a space and `UnrealTournament -epicapp=UnrealTournamentDev -epicenv=Prod -EpicPortal`. Start it and log in with your username.
+
+```text
+[OnlineSubsystemMcp.BaseServiceMcp]
+Domain=master-ut4.timiimit.com
+Protocol=https
+[OnlineSubsystemMcp.GameServiceMcp]
+Domain=master-ut4.timiimit.com
+Protocol=https
+[OnlineSubsystemMcp.AccountServiceMcp]
+Domain=master-ut4.timiimit.com
+Protocol=https
+[OnlineSubsystemMcp.OnlineFriendsMcp]
+Domain=master-ut4.timiimit.com
+Protocol=https
+[OnlineSubsystemMcp.PersonaServiceMcp]
+Domain=master-ut4.timiimit.com
+Protocol=https
+[OnlineSubsystemMcp.OnlineImageServiceMcp]
+Domain=master-ut4.timiimit.com
+Protocol=https
+```
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1888,6 +2423,20 @@ Players install the WON2 patch.
 
 ## Skyrim Together Reborn
 
+<details>
+<summary>Player guide</summary>
+
+Skyrim Together Reborn is a mod that adds multiplayer to Skyrim Special Edition.
+
+**[Skyrim Together Reborn](https://wiki.tiltedphoques.com/tilted-online/guides/client-setup)** (Windows, version 1.6)
+
+1. Own Skyrim Special Edition on Steam, version 1.6 or later, and launch it once from Steam.
+2. Install `Skyrim Together Reborn` and `Address Library for SKSE Plugins` from Nexus Mods with a mod manager.
+3. Run `SkyrimTogether.exe`, select `SkyrimSE.exe` when asked, start a new game and leave the Helgen cave.
+4. Press `F2` or `Right-Ctrl`, choose `Connect`, then enter the server address and password.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `skyrim-reborn-list.skyrim-together.com` | [Official](https://skyrim-together.com/) | ✅ Online | 93 | 2026-12-25 |
@@ -1906,11 +2455,40 @@ Players install the WON2 patch.
 
 ## Halo: Custom Edition
 
+<details>
+<summary>Player guide</summary>
+
+GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch moves the game to a new server list.
+
+**[Halo Custom Edition 1.0.10 patch](https://www.bungie.net/en/Forum/Post/64943622)** (Windows, version 1.0.10)
+
+1. Back up `haloce.exe` in your Halo folder.
+2. Download the Halo Custom Edition 1.0.10 update from the Bungie post and run it.
+3. Start the game and open the multiplayer server list.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `s1.master.hosthpc.com` | Official | ✅ Online | 226 | 2026-12-25 |
 
 ## Battlefield 2
+
+<details>
+<summary>Player guide</summary>
+
+GameSpy's shutdown broke the in-game server list. BF2Hub replaces it.
+
+**[BF2Hub Client](https://www.bf2hub.com/home/maintenance.php)** (Windows, version 1.50)
+
+A closed-source launcher that also backs up your GameSpy account and stats to BF2Hub.
+
+1. Update Battlefield 2 to version 1.50. The BF2Hub patching page explains which patches you need.
+2. Download and install the BF2Hub Client from `bf2hub.com`.
+3. Open the client from its tray icon and check the fields at the top are green. Click any that are not to fix them.
+4. Click `Play Battlefield 2`.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -1933,6 +2511,19 @@ Players install the WON2 patch.
 
 ## Vice City Multiplayer (VC:MP)
 
+<details>
+<summary>Player guide</summary>
+
+VC:MP adds multiplayer to GTA: Vice City, with a server browser connected to a master list.
+
+**[VC:MP 0.4](https://vc-mp.org/)** (Windows)
+
+1. Install your own copy of GTA: Vice City. The client download page lists the versions that work.
+2. Download the VC:MP 0.4 client installer from the link on the VC:MP site and run it.
+3. Start VC:MP and pick a server in its server browser.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `master.vc-mp.org` | [Official](https://vc-mp.org/) | ✅ Online | 66 | 2026-12-25 |
@@ -1944,6 +2535,22 @@ Players install the WON2 patch.
 | `cdn.rage.mp` | [Official](https://rage.mp/) | ✅ Online | [40](https://rage.mp/servers) | 2026-12-25 |
 
 ## Tom Clancy's Rainbow Six 3: Raven Shield
+
+<details>
+<summary>Player guide</summary>
+
+Ubisoft shut down its server list. OpenRVS replaces it with a community server list.
+
+**[OpenRVS](https://github.com/OpenRVS-devs/OpenRVS)** (Windows)
+
+An open-source add-on for the game.
+
+1. Close the game and back up its `system` folder.
+2. Download the latest OpenRVS release ZIP from the Releases page.
+3. Extract the contents of the ZIP into the game's `system` folder.
+4. Start the game and open the server list.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2011,11 +2618,41 @@ Players install the WON2 patch.
 
 ## Codename Eagle
 
+<details>
+<summary>Player guide</summary>
+
+GameSpy has shut down. The community 1.50 patch points the server list at a new master server.
+
+**[Community 1.50 patch](https://github.com/rexxars/codename-eagle-patch)** (Windows, version full game 1.0 to 1.43)
+
+1. Back up your Codename Eagle folder.
+2. Download the `Full-game 1.50 patch` from the project's releases page.
+3. Run it and point it at your Codename Eagle folder. Saved games, high scores and key bindings are kept.
+4. Open `join game` and click `Refresh list`.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `ceservers.net` | [Community](https://codenameeagle.net/) | ✅ Online | [2](https://ceservers.net/) | 2026-12-25 |
 
 ## Aliens versus Predator 2
+
+<details>
+<summary>Player guide</summary>
+
+The community Master Server Patch restores online multiplayer by replacing the original master server.
+
+**[AvP2 Master Server Patch](https://avpunknown.com/avp2master/downloads)** (Windows)
+
+An unofficial community patch.
+
+1. Back up your game folder.
+2. Download the `MSP 2.4` installer and run it as administrator.
+3. If you own Primal Hunt, then install `Primal Hunt MSP 1.1`.
+4. Install the official `Multiplayer Map Update #1` from the same page, which is required to play on AvP2 servers.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2053,6 +2690,19 @@ Players install the WON2 patch.
 
 ## Ace of Spades (Build and Shoot)
 
+<details>
+<summary>Player guide</summary>
+
+OpenSpades is an open-source client compatible with Ace of Spades 0.75 servers.
+
+**[OpenSpades](https://github.com/yvt/openspades#readme)** (Windows, Linux, macOS)
+
+1. Download the latest release from the OpenSpades GitHub page. On Linux you can run `flatpak install flathub jp.yvt.OpenSpades`.
+2. Install or extract it and start OpenSpades.
+3. Pick a server from the list on the main screen.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `services.buildandshoot.com` | [Community](https://buildandshoot.com/) | ✅ Online | 41 | 2026-12-25 |
@@ -2076,6 +2726,19 @@ Players install the WON2 patch.
 | `risinghub.net` | [Community](https://risinghub.net/) | ✅ Online | [17](https://risinghub.net/games) | 2026-12-25 |
 
 ## Command & Conquer: Renegade
+
+<details>
+<summary>Player guide</summary>
+
+W3D Hub Launcher patches your copy of Renegade and joins online multiplayer servers.
+
+**[W3D Hub Launcher](https://w3dhub.com/)** (Windows)
+
+1. Install your own copy of Renegade from Steam, the EA App or the original discs.
+2. Download and install the W3D Hub Launcher from the W3D Hub site.
+3. Use the launcher to patch Renegade and join a server.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2149,11 +2812,46 @@ Players install the WON2 patch.
 
 ## Descent 3
 
+<details>
+<summary>Player guide</summary>
+
+The open-source Descent 3 engine runs your own copy on current systems, and PXO supports the game online.
+
+**[Descent 3 open source engine](https://github.com/DescentDevelopers/Descent3/blob/main/USAGE.md)** (Windows, Linux, macOS, version 1.4)
+
+1. Install your copy of Descent 3 (GOG or Steam) and update it to version 1.4 if it is older.
+2. Copy all `.hog` files and the `missions` folder into a new folder named `D3-open-source`, then create a `custom` folder in it.
+3. Download the latest release from the project and copy its files into `D3-open-source`, overwriting any conflicts.
+4. Run `Descent3`. For PXO play, register at `pxo.nottheeye.com` and enter your in-game login in the game.
+
+</details>
+
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [4](https://pxo.nottheeye.com/games/active) | 2026-12-25 |
 
 ## FreeSpace 2
+
+<details>
+<summary>Player guide</summary>
+
+Retail FreeSpace 2 still looks for the original PXO, which shut down in 2003. These methods connect to the new PXO.
+
+**[FreeSpace Open with Knossos.NET](https://pxo.nottheeye.com/support/how-to/knossos)** (Windows, Linux, macOS)
+
+1. Buy FreeSpace 2 from GOG or Steam.
+2. Install Knossos.NET from its GitHub releases and complete the Quick Setup Guide.
+3. Create and validate an account at `pxo.nottheeye.com`.
+4. In Knossos, open `Multiplayer` to set your PXO login and see active games.
+
+**[PXO config file for retail FreeSpace 2](https://pxo.nottheeye.com/support/setup)** (Windows, version 1.20)
+
+1. Create and validate an account at `pxo.nottheeye.com`.
+2. Back up `Data\multi.cfg` in your game folder.
+3. Download `multi.cfg` from the PXO setup page into `Data`, overwriting the original.
+4. Enter your in-game PXO login under `Options`, `Multi`, then choose `Multiplayer` from the main menu.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2178,6 +2876,20 @@ Players install the WON2 patch.
 | `api.worldunited.gg` | [Community](https://soapboxrace.world/) | ✅ Online | 6 | 2026-12-25 |
 
 ## The Elder Scrolls III: Morrowind (TES3MP)
+
+<details>
+<summary>Player guide</summary>
+
+TES3MP adds multiplayer to Morrowind through the OpenMW engine, with its own server browser.
+
+**[TES3MP](https://github.com/TES3MP/TES3MP/wiki/Quickstart-guide)** (Windows, Linux)
+
+1. Download the latest TES3MP package from its GitHub releases and unpack it into its own folder.
+2. Run `openmw-wizard` from that folder and point it at your Morrowind installation.
+3. Run `openmw-launcher` and select your expansions and plugins under `Data Files`.
+4. Run `tes3mp-browser`, then double click a server and connect.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
@@ -2305,6 +3017,25 @@ Players install the WON2 patch.
 | `lobby-v2-cdn.klei.com` | [Official](https://www.klei.com/games/dont-starve-together) | ✅ Online | 24621 | 2026-12-25 |
 
 ## Jazz Jackrabbit 2
+
+<details>
+<summary>Player guide</summary>
+
+JJ2+ is a mod that adds features and fixes to Jazz Jackrabbit 2, including multiplayer.
+
+**[Jazz Jackrabbit 2 Plus (GOG)](https://jj2.plus/guide_install.php)** (Windows)
+
+1. Buy Jazz Jackrabbit 2 from GOG.
+2. Add `Jazz Jackrabbit 2 Plus`, which is free, to your GOG account.
+3. Install `Jazz Jackrabbit 2 Plus` and run it.
+
+**[JJ2+ for other copies](https://jj2.plus/guide_install.php)** (Windows, version 1.23 or 1.24)
+
+1. Back up your Jazz Jackrabbit 2 folder.
+2. Update the full game to version 1.23 if it is older. Demo, beta and LK Avalon copies do not work.
+3. Run the JJ2+ Installer linked from the install page on your game folder.
+
+</details>
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|

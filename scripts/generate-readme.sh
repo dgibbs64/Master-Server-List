@@ -38,6 +38,8 @@ Each IPv4 address has its own queue, and up to 16 addresses are checked at once.
 
 </details>
 
+A `guide` gives players the steps to see servers in game. Methods are listed best first, each with a `kind` (`built-in`, `client`, `patch`, `config`, `console` or `hosts`), plain-text `steps` and the project page the steps come from in `url`. `checked` is the day a person last read those pages.
+
 To contribute, edit `servers.json`, run `./scripts/generate-readme.sh` and open a pull request.
 
 EOF
@@ -52,6 +54,17 @@ EOF
 		"\n</details>\n",
 		(.games[]
 			| "## \(.name)\n",
+			(if .guide then
+				"<details>\n<summary>Player guide</summary>\n",
+				"\(.guide.intro)\n",
+				(.guide.methods[] |
+					"**[\(.name)](\(.url))**\([(.platforms // [] | join(", ")), (if .version then "version \(.version)" else "" end)] | map(select(. != "")) | join(", ") | if . == "" then "" else " (\(.))" end)\n",
+					(if .summary then "\(.summary)\n" else empty end),
+					(.steps | to_entries[] | "\(.key + 1). \(.value)"),
+					"",
+					(if .code then "```text\n\(.code)\n```\n" else empty end)),
+				"</details>\n"
+			else empty end),
 			(if .notes then "\(.notes)\n" else empty end),
 			(if (.masters | length) > 0 then
 				"| Master server | Run by | Status | Servers | Last seen |",

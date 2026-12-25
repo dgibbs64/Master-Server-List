@@ -570,6 +570,27 @@
     },
     {
       "name": "Deus Ex",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy closed its master servers, which this game used. One settings change restores the server list.",
+        "methods": [
+          {
+            "kind": "config",
+            "name": "333networks master server",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Close the game, then back up `DeusEx.ini` in the `System` folder.",
+              "Open it and find the `[DeusEx.MenuScreenJoinGame]` section.",
+              "Replace the old GameSpy `MasterServerAddress` line with the line below and save.",
+              "Restart the game and check `Multiplayer Games`."
+            ],
+            "code": "MasterServerAddress=master.333networks.com",
+            "url": "https://333networks.com/instructions/deusex"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.deusexnetwork.com",
@@ -1392,7 +1413,26 @@
     },
     {
       "name": "Halo: Combat Evolved",
-      "notes": "Needs Bungie's patch 1.0.10.",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch moves the game to a new server list.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "Halo PC 1.0.10 patch",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.0.10",
+            "steps": [
+              "Back up `halo.exe` in your Halo folder.",
+              "Download the Halo PC 1.0.10 update from the Bungie post and run it.",
+              "Start the game and open the multiplayer server list."
+            ],
+            "url": "https://www.bungie.net/en/Forum/Post/64943622"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "s1.master.hosthpc.com",
@@ -2044,6 +2084,49 @@
     },
     {
       "name": "Medal of Honor: Allied Assault",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The original in-game server list used GameSpy, which closed in 2014. Pick one of these to get it working again.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "OpenMoHAA",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "summary": "A free, open-source version of the game engine that uses your existing game files.",
+            "steps": [
+              "Find your game folder, the one that contains `main`.",
+              "Download the latest release for your system and extract it into that folder. On Windows, install the Microsoft Visual C++ x64 runtime first.",
+              "Start `launch_openmohaa_base` and open the multiplayer server list."
+            ],
+            "url": "https://github.com/openmoh/openmohaa/blob/main/docs/markdown/01-intro/01-installation.md"
+          },
+          {
+            "kind": "patch",
+            "name": "Patched game file",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.11",
+            "steps": [
+              "Close the game and make a copy of `MOHAA.exe`.",
+              "Replace it with the patched `MOHAA.exe` from 333networks."
+            ],
+            "url": "https://333networks.com/instructions/mohaa/c"
+          },
+          {
+            "kind": "hosts",
+            "name": "Hosts file",
+            "steps": [
+              "Point the old GameSpy address at a community master, as the linked page explains. You need administrator rights."
+            ],
+            "url": "https://333networks.com/instructions/hosts"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -2288,7 +2371,49 @@
     },
     {
       "name": "Medal of Honor: Allied Assault Breakthrough",
-      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa.",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The original in-game server list used GameSpy, which closed in 2014. Pick one of these to get it working again.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "OpenMoHAA",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "summary": "A free, open-source version of the game engine that uses your existing game files.",
+            "steps": [
+              "Find your game folder, the one that contains `main`.",
+              "Download the latest release for your system and extract it into that folder. On Windows, install the Microsoft Visual C++ x64 runtime first.",
+              "Start `launch_openmohaa_breakthrough` and open the multiplayer server list."
+            ],
+            "url": "https://github.com/openmoh/openmohaa/blob/main/docs/markdown/01-intro/01-installation.md"
+          },
+          {
+            "kind": "patch",
+            "name": "Patched game file",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "2.40",
+            "steps": [
+              "Close the game and make a copy of `moh_Breakthrough.exe`.",
+              "Replace it with the patched `moh_Breakthrough.exe` from 333networks."
+            ],
+            "url": "https://333networks.com/instructions/mohaa/c"
+          },
+          {
+            "kind": "hosts",
+            "name": "Hosts file",
+            "steps": [
+              "Point the old GameSpy address at a community master, as the linked page explains. You need administrator rights."
+            ],
+            "url": "https://333networks.com/instructions/hosts"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -2510,7 +2635,49 @@
     },
     {
       "name": "Medal of Honor: Allied Assault Spearhead",
-      "notes": "Needs the patched binaries from 333networks.com/instructions/mohaa.",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The original in-game server list used GameSpy, which closed in 2014. Pick one of these to get it working again.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "OpenMoHAA",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "summary": "A free, open-source version of the game engine that uses your existing game files.",
+            "steps": [
+              "Find your game folder, the one that contains `main`.",
+              "Download the latest release for your system and extract it into that folder. On Windows, install the Microsoft Visual C++ x64 runtime first.",
+              "Start `launch_openmohaa_spearhead` and open the multiplayer server list."
+            ],
+            "url": "https://github.com/openmoh/openmohaa/blob/main/docs/markdown/01-intro/01-installation.md"
+          },
+          {
+            "kind": "patch",
+            "name": "Patched game file",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "2.15",
+            "steps": [
+              "Close the game and make a copy of `moh_spearhead.exe`.",
+              "Replace it with the patched `moh_spearhead.exe` from 333networks."
+            ],
+            "url": "https://333networks.com/instructions/mohaa/c"
+          },
+          {
+            "kind": "hosts",
+            "name": "Hosts file",
+            "steps": [
+              "Point the old GameSpy address at a community master, as the linked page explains. You need administrator rights."
+            ],
+            "url": "https://333networks.com/instructions/hosts"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -2732,6 +2899,27 @@
     },
     {
       "name": "Mobile Forces",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy closed its master servers, which this game used. Point it at community master servers instead.",
+        "methods": [
+          {
+            "kind": "config",
+            "name": "Community master servers",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Close the game, then back up `MobileForces.ini` in the `System` folder.",
+              "Open `MobileForces.ini` and replace the old `ListFactories` lines in `[RageBrowserAll]` with the lines below.",
+              "Set `bFallbackFactories=False` there and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.",
+              "Start the game and open `Multiplayer Games`."
+            ],
+            "code": "[RageBrowserAll]\nListFactories[0]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.333networks.com,MasterServerTCPPort=28900,Region=0,GameName=mobileforces\nListFactories[1]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.errorist.eu,MasterServerTCPPort=28900,Region=0,GameName=mobileforces\nbFallbackFactories=False\n\n[UBrowser.UBrowserMainClientWindow]\nbKeepMasterServer=True",
+            "url": "https://333networks.com/instructions/mobileforces"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -3303,6 +3491,26 @@
     },
     {
       "name": "Postal 2",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy closed its master servers, which this game used. Point it at a community master server instead.",
+        "methods": [
+          {
+            "kind": "config",
+            "name": "333networks master server",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Close the game, then back up `Postal2.ini` in the `System` folder.",
+              "Open it and find the `ListFactories` line with the old GameSpy address under `[UBrowserAll]`. Change only the address to `master.333networks.com` and keep the rest of the line.",
+              "Set `bFallbackFactories=False` in the same section and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.",
+              "Start the game and open the multiplayer server list."
+            ],
+            "url": "https://333networks.com/instructions/postal2"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -3615,6 +3823,28 @@
     },
     {
       "name": "Quake 3",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "ioquake3 is a maintained open-source engine for your copy of Quake III Arena.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "ioquake3",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "steps": [
+              "Download ioquake3 and unzip it into a folder of your choice.",
+              "Copy `pak0.pk3` from the `baseq3` folder of your Quake III Arena installation into the ioquake3 `baseq3` folder.",
+              "Download the patch data from the same guide and copy `pak1.pk3` to `pak8.pk3` into `baseq3`.",
+              "Start ioquake3."
+            ],
+            "url": "https://ioquake3.org/help/players-guide/"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.ioquake3.org",
@@ -3748,6 +3978,26 @@
     },
     {
       "name": "Quake 4",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "If the in-game server list is empty or short, add the QuakeHub community master server.",
+        "methods": [
+          {
+            "kind": "config",
+            "name": "QuakeHub master server",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Create a file called `autoexec.cfg` in the `q4base` folder of your Quake 4 installation.",
+              "Add the line below and save the file.",
+              "Start the game and open `Multiplayer`, then `Internet`."
+            ],
+            "code": "seta net_master0 \"master.quakehub.net\"",
+            "url": "http://master.quakehub.net"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "q4master.idsoftware.com",
@@ -3781,10 +4031,31 @@
           "last_checked": "2026-12-25"
         }
       ],
-      "notes": "Players set net_master0 to master.quakehub.net. Server owners set it in net_master1 to net_master4."
+      "notes": "Server owners set net_master1 to net_master4 to master.quakehub.net."
     },
     {
       "name": "QuakeWorld",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "ezQuake is a QuakeWorld client with a built-in server browser.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "ezQuake",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "steps": [
+              "Buy and install Quake.",
+              "Download ezQuake and extract it into your Quake folder.",
+              "Start ezQuake and join a server in the built-in server browser."
+            ],
+            "url": "https://ezquake.com/info/getting-started.html"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.quakeservers.net",
@@ -3853,6 +4124,28 @@
     },
     {
       "name": "Return to Castle Wolfenstein",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "iortcw is an open-source engine for your copy of Return to Castle Wolfenstein.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "iortcw",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "steps": [
+              "Install your copy of the game, then download the latest iortcw release and `patch-data-141.zip` from the project releases.",
+              "Extract the release into a new folder.",
+              "Copy `mp_bin.pk3`, `mp_pak0.pk3` to `mp_pak5.pk3` and `mp_pakmaps0.pk3` to `mp_pakmaps6.pk3` from `Main` to the new `Main` folder.",
+              "Extract the patch data into the new folder, then start the `iowolfmp` program."
+            ],
+            "url": "https://github.com/iortcw/iortcw#quick-start-guide"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "wolfmaster.idsoftware.com",
@@ -3928,6 +4221,26 @@
     },
     {
       "name": "Rune",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy closed its master servers, which this game used. Point it at a community master server instead.",
+        "methods": [
+          {
+            "kind": "config",
+            "name": "333networks master server",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Close the game, then back up `Rune.ini` in the `System` folder.",
+              "Open it and find the `ListFactories` line with the old GameSpy address under `[UBrowserAll]`. Change only the address to `master.333networks.com` and keep the rest of the line.",
+              "Set `bFallbackFactories=False` in the same section and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.",
+              "Start the game and open the multiplayer server list."
+            ],
+            "url": "https://333networks.com/instructions/rune"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -4181,6 +4494,26 @@
     },
     {
       "name": "San Andreas Multiplayer (SA:MP / open.mp)",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The open.mp launcher finds and joins multiplayer servers for GTA: San Andreas.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "open.mp launcher",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.0",
+            "steps": [
+              "Have the PC version of GTA: San Andreas v1.0 installed. Other versions, including Steam copies, will not work as sold.",
+              "Download and install the open.mp launcher.",
+              "Pick a server from the list in the launcher and join."
+            ],
+            "url": "https://open.mp/docs/faq"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "api.open.mp",
@@ -4222,6 +4555,38 @@
     },
     {
       "name": "Serious Sam",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The Steam version already uses 333networks. Other retail copies need a community patch to see servers.",
+        "methods": [
+          {
+            "kind": "built-in",
+            "name": "Steam version",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Start the Steam version and go online. No configuration is needed."
+            ],
+            "url": "https://333networks.com/instructions/serioussam"
+          },
+          {
+            "kind": "patch",
+            "name": "Serious Sam Classics Patch",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.05",
+            "steps": [
+              "Back up your game folder.",
+              "Download the `TFE1.05` zip from the project's releases.",
+              "Extract the zip into the game folder and agree to replace files. Replaced originals are kept with `_OG` in the name.",
+              "Start `SeriousSam_Custom.exe` and open the multiplayer server list."
+            ],
+            "url": "https://github.com/SamClassicPatch/SuperProject/wiki/How-to-Setup-instructions"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -4395,6 +4760,38 @@
     },
     {
       "name": "Serious Sam: Second Encounter",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The Steam version already uses 333networks. Other retail copies need a community patch to see servers.",
+        "methods": [
+          {
+            "kind": "built-in",
+            "name": "Steam version",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Start the Steam version and go online. No configuration is needed."
+            ],
+            "url": "https://333networks.com/instructions/serioussam"
+          },
+          {
+            "kind": "patch",
+            "name": "Serious Sam Classics Patch",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.05 or 1.07",
+            "steps": [
+              "Back up your game folder.",
+              "Download the `TSE1.07` zip for Steam, or the `TSE1.05` zip for a 1.05 copy, from the project's releases.",
+              "Extract the zip into the game folder and agree to replace files. Replaced originals are kept with `_OG` in the name.",
+              "Start `SeriousSam_Custom.exe` and open the multiplayer server list."
+            ],
+            "url": "https://github.com/SamClassicPatch/SuperProject/wiki/How-to-Setup-instructions"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -4857,6 +5254,27 @@
     },
     {
       "name": "Soldier of Fortune II",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "If the in-game list is empty because the official master server is down, a patched executable reads the 1fx. master instead.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "1fx. Master server executable",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.00 or 1.03",
+            "steps": [
+              "Back up your SoF2 folder.",
+              "On the 1fx. client patches page, download the patched executables for your version, 1.00 or 1.03.",
+              "Extract `SoF2MP.1fxmaster.exe` and put it next to `SoF2MP.exe`.",
+              "Run `SoF2MP.1fxmaster.exe` and open the server list."
+            ],
+            "url": "https://1fxmod.org/clpatch/"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.1fxmod.org",
@@ -5169,6 +5587,50 @@
     },
     {
       "name": "Star Wars Jedi Knight II: Jedi Outcast",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "JK2MV is a community multiplayer client for Jedi Outcast.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "JK2MV for Windows",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.04",
+            "steps": [
+              "Install the game from Steam or CD. CD installs also need the 1.04 patch.",
+              "Run the original multiplayer once.",
+              "Install JK2MV and start it."
+            ],
+            "url": "https://jk2mv.org/downloads/"
+          },
+          {
+            "kind": "client",
+            "name": "JK2MV for macOS",
+            "platforms": [
+              "macOS"
+            ],
+            "steps": [
+              "Install the game from Steam or the App Store.",
+              "Put the JK2MV app in the same folder as the game and run it."
+            ],
+            "url": "https://jk2mv.org/downloads/"
+          },
+          {
+            "kind": "client",
+            "name": "JK2MV for Linux",
+            "platforms": [
+              "Linux"
+            ],
+            "steps": [
+              "Copy game assets 0, 1, 2 and 5 into `~/.jk2mv/base`.",
+              "Install the JK2MV package and run it."
+            ],
+            "url": "https://jk2mv.org/downloads/"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.jk2mv.org",
@@ -5243,6 +5705,39 @@
     },
     {
       "name": "Star Wars Jedi Knight: Jedi Academy",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "OpenJK is an open-source client for your copy of Jedi Academy.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "OpenJK",
+            "platforms": [
+              "Windows",
+              "Linux"
+            ],
+            "steps": [
+              "Download the latest OpenJK build from the project page.",
+              "Extract it into the `GameData` folder of your Jedi Academy installation.",
+              "Run `openjk.x86.exe` on Windows or `openjk.x86_64` on Linux."
+            ],
+            "url": "https://github.com/JACoders/OpenJK#readme"
+          },
+          {
+            "kind": "client",
+            "name": "OpenJK for macOS",
+            "platforms": [
+              "macOS"
+            ],
+            "steps": [
+              "Run `brew install sdl2` in Terminal.",
+              "Extract the OpenJK DMG into the `Contents` folder of the Jedi Academy app.",
+              "Run `OpenJK.app`."
+            ],
+            "url": "https://github.com/JACoders/OpenJK#readme"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.jkhub.org",
@@ -5338,7 +5833,26 @@
     },
     {
       "name": "Tribes 2",
-      "notes": "Needs TribesNext.",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "TribesNext is a community patch that gets Tribes 2 online again, with its own accounts and server list.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "TribesNext",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Back up your Tribes 2 folder, then apply the TribesNext patch from the site.",
+              "Start the game with the `Tribes 2 Online` shortcut and click `Create Account`.",
+              "On the `WARRIOR` tab, choose a skin and voice.",
+              "Click `JOIN` to see the server list."
+            ],
+            "url": "https://www.tribesnext.com/"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.tribesnext.com",
@@ -5542,6 +6056,27 @@
     },
     {
       "name": "Unreal",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy closed its master servers, which this game used. Point it at a community master server instead.",
+        "methods": [
+          {
+            "kind": "config",
+            "name": "333networks master server",
+            "platforms": [
+              "Windows",
+              "Linux"
+            ],
+            "steps": [
+              "Close the game, then back up `Unreal.ini` in the `System` folder.",
+              "Open it and find the `ListFactories` line with the old GameSpy address under `[UBrowserAll]`. Change only the address to `master.333networks.com` and keep the rest of the line.",
+              "Set `bFallbackFactories=False` in the same section and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.",
+              "Start the game and open the multiplayer server list."
+            ],
+            "url": "https://333networks.com/instructions/unreal"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.oldunreal.com",
@@ -6081,6 +6616,44 @@
     },
     {
       "name": "Unreal Tournament 2004",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "Epic's master server has shut down. A patch or one settings edit brings the server list back.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "OldUnreal 3374 patch",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "steps": [
+              "Back up your whole UT2004 folder.",
+              "For a manual install, update to version 3369 and install the Epic ECE Bonus Pack first.",
+              "Install the OldUnreal patch into your existing game, following the README for your system.",
+              "Start the game and open the server browser."
+            ],
+            "url": "https://github.com/OldUnreal/UT2004Patches"
+          },
+          {
+            "kind": "config",
+            "name": "333networks master servers",
+            "platforms": [
+              "Windows",
+              "Linux"
+            ],
+            "steps": [
+              "Close the game, then back up `UT2004.ini` in `System` (`UT2004-win64.ini` for the 64-bit game).",
+              "In `[IpDrv.MasterServerLink]`, delete the line containing `ut2004master.epicgames.com`.",
+              "Type in the `MasterServerList` lines below and save.",
+              "Restart the game, then reopen the file to check your changes stayed."
+            ],
+            "code": "[IpDrv.MasterServerLink]\nMasterServerList=(Address=\"ut2004master.333networks.com\",Port=28902)\nMasterServerList=(Address=\"ut2004master.errorist.eu\",Port=28902)\nMasterServerList=(Address=\"ut2004master.gonespy.com\",Port=28902)",
+            "url": "https://333networks.com/instructions/ut2004"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -6349,6 +6922,44 @@
     },
     {
       "name": "Unreal Tournament 99",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The OldUnreal patch connects to community master servers, so the in-game server list works again.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "OldUnreal 469e patch",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "steps": [
+              "Back up your whole Unreal Tournament folder.",
+              "Install patch 469e from the OldUnreal releases page over your existing game.",
+              "Start the game and open the server browser.",
+              "If the list is empty, open `Options` > `Preferences` > `Network` and click `Update/Fix Network Settings`."
+            ],
+            "url": "https://github.com/OldUnreal/UnrealTournamentPatches/releases/tag/v469e"
+          },
+          {
+            "kind": "config",
+            "name": "333networks master servers",
+            "platforms": [
+              "Windows",
+              "Linux"
+            ],
+            "steps": [
+              "Close the game, then back up `UnrealTournament.ini` in the `System` folder.",
+              "Open `UnrealTournament.ini` and replace the old `ListFactories` lines in `[UBrowserAll]` with the lines below.",
+              "Set `bFallbackFactories=False` there and `bKeepMasterServer=True` under `[UBrowser.UBrowserMainClientWindow]`.",
+              "Start the game and open `Multiplayer Games`."
+            ],
+            "code": "[UBrowserAll]\nListFactories[0]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.333networks.com,MasterServerTCPPort=28900,Region=0,GameName=ut\nListFactories[1]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.newbiesplayground.net,MasterServerTCPPort=28900,Region=0,GameName=ut\nListFactories[2]=UBrowser.UBrowserGSpyFact,MasterServerAddress=master.errorist.eu,MasterServerTCPPort=28900,Region=0,GameName=ut\nbFallbackFactories=False\n\n[UBrowser.UBrowserMainClientWindow]\nbKeepMasterServer=True",
+            "url": "https://333networks.com/instructions/ut"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.333networks.com",
@@ -7071,6 +7682,39 @@
     },
     {
       "name": "Wolfenstein: Enemy Territory",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "ET: Legacy is a maintained open-source client for Enemy Territory.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "ET: Legacy (Windows installer)",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Get the Windows installer from the ET: Legacy download page.",
+              "Run it and choose a new folder, not an existing Enemy Territory or ET: Legacy folder.",
+              "Let it download the original game files if it does not find them, then start ET: Legacy."
+            ],
+            "url": "https://github.com/etlegacy/etlegacy/wiki/Windows"
+          },
+          {
+            "kind": "client",
+            "name": "ET: Legacy (manual)",
+            "platforms": [
+              "Linux",
+              "macOS"
+            ],
+            "steps": [
+              "Download ET: Legacy for your system from its download page.",
+              "Copy the original `pak0.pk3` into the `etmain` folder.",
+              "Start ET: Legacy. It cannot join PunkBuster servers or servers running ETPro."
+            ],
+            "url": "https://github.com/etlegacy/etlegacy#readme"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "etmaster.idsoftware.com",
@@ -8609,6 +9253,42 @@
     },
     {
       "name": "Unreal Tournament 3",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "OpenSpy, which replaced GameSpy for this game, has ended. Either method brings the Internet server list back.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "UT3.sk patch",
+            "platforms": [
+              "Windows"
+            ],
+            "summary": "One `dinput8.dll` that redirects login and the server list to UT3.sk.",
+            "steps": [
+              "Download `dinput8.dll` using the link on the UT3.sk page.",
+              "Put it in `...\\Unreal Tournament 3\\Binaries\\`, next to `UT3.exe`. Back up any `dinput8.dll` already there.",
+              "Start the game, choose `Create Profile` to make a new account, then open the server list. Old accounts do not carry over.",
+              "To undo, close the game and delete the file."
+            ],
+            "url": "https://ut3.sk/en/master-server"
+          },
+          {
+            "kind": "patch",
+            "name": "OpnHeat Patcher",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "2.1",
+            "summary": "Changes the server names in `UT3.exe` and keeps a backup.",
+            "steps": [
+              "Disc copies: install Epic's patch 2.1 first. Then run OpnHeat Patcher and choose `Patch games for OpnHeat`.",
+              "Tick `Unreal Tournament 3` and apply. The patcher keeps a backup and `Undo` restores it.",
+              "Start the game and sign in with any name without spaces and the password `opnheat`. Then open the Internet server list."
+            ],
+            "url": "https://opnheat.net/games/ut3"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "u3.opnheat.net",
@@ -8677,7 +9357,7 @@
           "source": "https://openspy.net/"
         }
       ],
-      "notes": "UT3.sk requires its client patch and a new account; server owners need its patched executable: https://ut3.sk/en/master-server. OpnHeat requires its own patcher: https://opnheat.net/games/ut3."
+      "notes": "Server owners need the UT3.sk patched executable (https://ut3.sk/en/master-server) or the OpnHeat patcher (https://opnheat.net/games/ut3)."
     },
     {
       "name": "Vietcong 2",
@@ -8713,7 +9393,26 @@
     },
     {
       "name": "SWAT 4",
-      "notes": "Needs the swat4stats Engine.dll patch.",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "Two hosts file lines point SWAT 4 and its expansion at a community master server.",
+        "methods": [
+          {
+            "kind": "hosts",
+            "name": "swat4stats master server",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Open `C:\\Windows\\System32\\drivers\\etc\\hosts` in Notepad as administrator and back it up first.",
+              "Add the two lines below at the end and save the file.",
+              "Open the server browser in the game. If no servers show, restart your PC."
+            ],
+            "code": "116.202.182.15 swat4.available.gamespy.com swat4.master.gamespy.com swat4.ms15.gamespy.com\n116.202.182.15 swat4xp1.available.gamespy.com swat4xp1.master.gamespy.com swat4xp1.ms16.gamespy.com",
+            "url": "https://swat4stats.com/"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.swat4stats.com",
@@ -8764,7 +9463,27 @@
     },
     {
       "name": "Crysis",
-      "notes": "Needs the CryMP client.",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "CryMP is a community client that gets Crysis multiplayer working again. You need your own copy of the game.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "CryMP client",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.1.1.6156",
+            "summary": "For the original Crysis, not the Remastered edition.",
+            "steps": [
+              "Back up your Crysis folder. If the game is version `1.1.1.5767`, patch it to `1.1.1.6156`.",
+              "Download the CryMP launcher from the site. If `Install` is greyed out, choose your Crysis game folder.",
+              "Click `Install`, then click `Play`."
+            ],
+            "url": "https://crymp.org/faq"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "m.crymp.org",
@@ -8864,7 +9583,26 @@
     },
     {
       "name": "Vietcong",
-      "notes": "Players point master.gamespy.com at one of the community masters in the Windows hosts file: 46.28.109.117 (https://www.vietcong1.de/en/alternative-server-list/) or 51.68.46.73 (vietcong.tk).",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The developers shut down the official servers. One hosts file line brings back an in-game server list.",
+        "methods": [
+          {
+            "kind": "hosts",
+            "name": "Alternative server list",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Open `C:\\Windows\\System32\\drivers\\etc\\hosts` in Notepad as administrator and back it up first.",
+              "Add the line below at the end and save the file.",
+              "Start the game and open the multiplayer server list."
+            ],
+            "code": "46.28.109.117 master.gamespy.com",
+            "url": "https://www.vietcong1.de/en/alternative-server-list/"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "51.68.46.73",
@@ -8956,6 +9694,26 @@
     },
     {
       "name": "Daikatana",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "A community server browser lists games from a replacement master server.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "Daikatana Server Browser",
+            "platforms": [
+              "Windows"
+            ],
+            "summary": "A separate browser from the Daikatana 1.3 project.",
+            "steps": [
+              "Download the Server Browser from the Daikatana 1.3 wiki's Downloads page.",
+              "Extract it into your Daikatana folder.",
+              "Run `DK_Browser.exe` and pick a server."
+            ],
+            "url": "https://github.com/maraakate/daikatana/wiki/Downloads"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.maraakate.org",
@@ -9101,7 +9859,27 @@
     },
     {
       "name": "Unreal Tournament 4 (pre-alpha)",
-      "notes": "Needs an account at https://ut4.timiimit.com.",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "A community master server lets an installed copy of the Unreal Tournament pre-alpha log in and play online.",
+        "methods": [
+          {
+            "kind": "config",
+            "name": "UT4 Master Server",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Create an account on the UT4 Master Server website.",
+              "Back up `Engine.ini` in `Documents\\UnrealTournament\\Saved\\Config\\WindowsNoEditor`, then add the lines below to its end.",
+              "Make a shortcut to `Engine\\Binaries\\Win64\\UE4-Win64-Shipping.exe` in your UT4 installation and open its `Properties`.",
+              "At the end of `Target`, add a space and `UnrealTournament -epicapp=UnrealTournamentDev -epicenv=Prod -EpicPortal`. Start it and log in with your username."
+            ],
+            "code": "[OnlineSubsystemMcp.BaseServiceMcp]\nDomain=master-ut4.timiimit.com\nProtocol=https\n[OnlineSubsystemMcp.GameServiceMcp]\nDomain=master-ut4.timiimit.com\nProtocol=https\n[OnlineSubsystemMcp.AccountServiceMcp]\nDomain=master-ut4.timiimit.com\nProtocol=https\n[OnlineSubsystemMcp.OnlineFriendsMcp]\nDomain=master-ut4.timiimit.com\nProtocol=https\n[OnlineSubsystemMcp.PersonaServiceMcp]\nDomain=master-ut4.timiimit.com\nProtocol=https\n[OnlineSubsystemMcp.OnlineImageServiceMcp]\nDomain=master-ut4.timiimit.com\nProtocol=https",
+            "url": "https://ut4.timiimit.com/Instructions/StockUT4"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master-ut4.timiimit.com",
@@ -9237,6 +10015,27 @@
     },
     {
       "name": "Skyrim Together Reborn",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "Skyrim Together Reborn is a mod that adds multiplayer to Skyrim Special Edition.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "Skyrim Together Reborn",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.6",
+            "steps": [
+              "Own Skyrim Special Edition on Steam, version 1.6 or later, and launch it once from Steam.",
+              "Install `Skyrim Together Reborn` and `Address Library for SKSE Plugins` from Nexus Mods with a mod manager.",
+              "Run `SkyrimTogether.exe`, select `SkyrimSE.exe` when asked, start a new game and leave the Helgen cave.",
+              "Press `F2` or `Right-Ctrl`, choose `Connect`, then enter the server address and password."
+            ],
+            "url": "https://wiki.tiltedphoques.com/tilted-online/guides/client-setup"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "skyrim-reborn-list.skyrim-together.com",
@@ -9295,6 +10094,26 @@
     },
     {
       "name": "Halo: Custom Edition",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch moves the game to a new server list.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "Halo Custom Edition 1.0.10 patch",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.0.10",
+            "steps": [
+              "Back up `haloce.exe` in your Halo folder.",
+              "Download the Halo Custom Edition 1.0.10 update from the Bungie post and run it.",
+              "Start the game and open the multiplayer server list."
+            ],
+            "url": "https://www.bungie.net/en/Forum/Post/64943622"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "s1.master.hosthpc.com",
@@ -9315,6 +10134,28 @@
     },
     {
       "name": "Battlefield 2",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy's shutdown broke the in-game server list. BF2Hub replaces it.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "BF2Hub Client",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.50",
+            "summary": "A closed-source launcher that also backs up your GameSpy account and stats to BF2Hub.",
+            "steps": [
+              "Update Battlefield 2 to version 1.50. The BF2Hub patching page explains which patches you need.",
+              "Download and install the BF2Hub Client from `bf2hub.com`.",
+              "Open the client from its tray icon and check the fields at the top are green. Click any that are not to fix them.",
+              "Click `Play Battlefield 2`."
+            ],
+            "url": "https://www.bf2hub.com/home/maintenance.php"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.playbf2.ru",
@@ -9422,6 +10263,25 @@
     },
     {
       "name": "Vice City Multiplayer (VC:MP)",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "VC:MP adds multiplayer to GTA: Vice City, with a server browser connected to a master list.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "VC:MP 0.4",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Install your own copy of GTA: Vice City. The client download page lists the versions that work.",
+              "Download the VC:MP 0.4 client installer from the link on the VC:MP site and run it.",
+              "Start VC:MP and pick a server in its server browser."
+            ],
+            "url": "https://vc-mp.org/"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.vc-mp.org",
@@ -9464,6 +10324,27 @@
     },
     {
       "name": "Tom Clancy's Rainbow Six 3: Raven Shield",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "Ubisoft shut down its server list. OpenRVS replaces it with a community server list.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "OpenRVS",
+            "platforms": [
+              "Windows"
+            ],
+            "summary": "An open-source add-on for the game.",
+            "steps": [
+              "Close the game and back up its `system` folder.",
+              "Download the latest OpenRVS release ZIP from the Releases page.",
+              "Extract the contents of the ZIP into the game's `system` folder.",
+              "Start the game and open the server list."
+            ],
+            "url": "https://github.com/OpenRVS-devs/OpenRVS"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "openrvs.org",
@@ -9698,6 +10579,27 @@
     },
     {
       "name": "Codename Eagle",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "GameSpy has shut down. The community 1.50 patch points the server list at a new master server.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "Community 1.50 patch",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "full game 1.0 to 1.43",
+            "steps": [
+              "Back up your Codename Eagle folder.",
+              "Download the `Full-game 1.50 patch` from the project's releases page.",
+              "Run it and point it at your Codename Eagle folder. Saved games, high scores and key bindings are kept.",
+              "Open `join game` and click `Refresh list`."
+            ],
+            "url": "https://github.com/rexxars/codename-eagle-patch"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "ceservers.net",
@@ -9720,6 +10622,27 @@
     },
     {
       "name": "Aliens versus Predator 2",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The community Master Server Patch restores online multiplayer by replacing the original master server.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "AvP2 Master Server Patch",
+            "platforms": [
+              "Windows"
+            ],
+            "summary": "An unofficial community patch.",
+            "steps": [
+              "Back up your game folder.",
+              "Download the `MSP 2.4` installer and run it as administrator.",
+              "If you own Primal Hunt, then install `Primal Hunt MSP 1.1`.",
+              "Install the official `Multiplayer Map Update #1` from the same page, which is required to play on AvP2 servers."
+            ],
+            "url": "https://avpunknown.com/avp2master/downloads"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "serverlist.avpunknown.com",
@@ -9851,6 +10774,27 @@
     },
     {
       "name": "Ace of Spades (Build and Shoot)",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "OpenSpades is an open-source client compatible with Ace of Spades 0.75 servers.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "OpenSpades",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "steps": [
+              "Download the latest release from the OpenSpades GitHub page. On Linux you can run `flatpak install flathub jp.yvt.OpenSpades`.",
+              "Install or extract it and start OpenSpades.",
+              "Pick a server from the list on the main screen."
+            ],
+            "url": "https://github.com/yvt/openspades#readme"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "services.buildandshoot.com",
@@ -9936,6 +10880,25 @@
     },
     {
       "name": "Command & Conquer: Renegade",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "W3D Hub Launcher patches your copy of Renegade and joins online multiplayer servers.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "W3D Hub Launcher",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Install your own copy of Renegade from Steam, the EA App or the original discs.",
+              "Download and install the W3D Hub Launcher from the W3D Hub site.",
+              "Use the launcher to patch Renegade and join a server."
+            ],
+            "url": "https://w3dhub.com/"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "gsh.w3dhub.com",
@@ -10202,6 +11165,29 @@
     },
     {
       "name": "Descent 3",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "The open-source Descent 3 engine runs your own copy on current systems, and PXO supports the game online.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "Descent 3 open source engine",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "version": "1.4",
+            "steps": [
+              "Install your copy of Descent 3 (GOG or Steam) and update it to version 1.4 if it is older.",
+              "Copy all `.hog` files and the `missions` folder into a new folder named `D3-open-source`, then create a `custom` folder in it.",
+              "Download the latest release from the project and copy its files into `D3-open-source`, overwriting any conflicts.",
+              "Run `Descent3`. For PXO play, register at `pxo.nottheeye.com` and enter your in-game login in the game."
+            ],
+            "url": "https://github.com/DescentDevelopers/Descent3/blob/main/USAGE.md"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "pxo.nottheeye.com",
@@ -10224,6 +11210,43 @@
     },
     {
       "name": "FreeSpace 2",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "Retail FreeSpace 2 still looks for the original PXO, which shut down in 2003. These methods connect to the new PXO.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "FreeSpace Open with Knossos.NET",
+            "platforms": [
+              "Windows",
+              "Linux",
+              "macOS"
+            ],
+            "steps": [
+              "Buy FreeSpace 2 from GOG or Steam.",
+              "Install Knossos.NET from its GitHub releases and complete the Quick Setup Guide.",
+              "Create and validate an account at `pxo.nottheeye.com`.",
+              "In Knossos, open `Multiplayer` to set your PXO login and see active games."
+            ],
+            "url": "https://pxo.nottheeye.com/support/how-to/knossos"
+          },
+          {
+            "kind": "patch",
+            "name": "PXO config file for retail FreeSpace 2",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.20",
+            "steps": [
+              "Create and validate an account at `pxo.nottheeye.com`.",
+              "Back up `Data\\multi.cfg` in your game folder.",
+              "Download `multi.cfg` from the PXO setup page into `Data`, overwriting the original.",
+              "Enter your in-game PXO login under `Options`, `Multi`, then choose `Multiplayer` from the main menu."
+            ],
+            "url": "https://pxo.nottheeye.com/support/setup"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "pxo.nottheeye.com",
@@ -10311,6 +11334,27 @@
     },
     {
       "name": "The Elder Scrolls III: Morrowind (TES3MP)",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "TES3MP adds multiplayer to Morrowind through the OpenMW engine, with its own server browser.",
+        "methods": [
+          {
+            "kind": "client",
+            "name": "TES3MP",
+            "platforms": [
+              "Windows",
+              "Linux"
+            ],
+            "steps": [
+              "Download the latest TES3MP package from its GitHub releases and unpack it into its own folder.",
+              "Run `openmw-wizard` from that folder and point it at your Morrowind installation.",
+              "Run `openmw-launcher` and select your expansions and plugins under `Data Files`.",
+              "Run `tes3mp-browser`, then double click a server and connect."
+            ],
+            "url": "https://github.com/TES3MP/TES3MP/wiki/Quickstart-guide"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "master.tes3mp.com",
@@ -10801,6 +11845,39 @@
     },
     {
       "name": "Jazz Jackrabbit 2",
+      "guide": {
+        "checked": "2026-12-25",
+        "intro": "JJ2+ is a mod that adds features and fixes to Jazz Jackrabbit 2, including multiplayer.",
+        "methods": [
+          {
+            "kind": "patch",
+            "name": "Jazz Jackrabbit 2 Plus (GOG)",
+            "platforms": [
+              "Windows"
+            ],
+            "steps": [
+              "Buy Jazz Jackrabbit 2 from GOG.",
+              "Add `Jazz Jackrabbit 2 Plus`, which is free, to your GOG account.",
+              "Install `Jazz Jackrabbit 2 Plus` and run it."
+            ],
+            "url": "https://jj2.plus/guide_install.php"
+          },
+          {
+            "kind": "patch",
+            "name": "JJ2+ for other copies",
+            "platforms": [
+              "Windows"
+            ],
+            "version": "1.23 or 1.24",
+            "steps": [
+              "Back up your Jazz Jackrabbit 2 folder.",
+              "Update the full game to version 1.23 if it is older. Demo, beta and LK Avalon copies do not work.",
+              "Run the JJ2+ Installer linked from the install page on your game folder."
+            ],
+            "url": "https://jj2.plus/guide_install.php"
+          }
+        ]
+      },
       "masters": [
         {
           "host": "list.digiex.net",
