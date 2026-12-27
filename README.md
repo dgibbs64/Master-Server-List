@@ -34,7 +34,7 @@ A `guide` gives players the steps to see servers in game. Methods are listed bes
 
 To contribute, edit `servers.json`, run `./scripts/generate-readme.sh` and open a pull request.
 
-Status as of: 2026-12-26
+Status as of: 2026-12-27
 
 ## Games
 
@@ -298,8 +298,8 @@ Status as of: 2026-12-26
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.alienarena.org:27900` | [Official](https://alienarena.org/) | ✅ Online | 19 | 2026-12-26 |
-| `master2.alienarena.org:27900` | [Official](https://alienarena.org/) | ✅ Online | 18 | 2026-12-26 |
+| `master.alienarena.org:27900` | [Official](https://alienarena.org/) | ✅ Online | 19 | 2026-12-27 |
+| `master2.alienarena.org:27900` | [Official](https://alienarena.org/) | ✅ Online | 18 | 2026-12-27 |
 
 ## AssaultCube
 
@@ -313,9 +313,9 @@ Needs the multiplayer patch from bf1942.org.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.bf1942.org` | [Community](http://bf1942.org/) | ✅ Online | 92 | 2026-12-26 |
-| `echo-gaming.com` | [Community](https://echo-gaming.com/) | ✅ Online | 87 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.bf1942.org` | [Community](http://bf1942.org/) | ✅ Online | 89 | 2026-12-27 |
+| `echo-gaming.com` | [Community](https://echo-gaming.com/) | ✅ Online | 87 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -328,15 +328,15 @@ Needs the multiplayer patch from bf1942.org.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `backend.beammp.com` | [Official](https://beammp.com/) | ✅ Online | [3804](https://beammp.com/servers) | 2026-12-26 |
+| `backend.beammp.com` | [Official](https://beammp.com/) | ✅ Online | [3856](https://beammp.com/servers) | 2026-12-27 |
 
 ## Call of Duty
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `codmaster.activision.com:20510` | [Official](https://www.activision.com/) | ✅ Online | 193 | 2026-12-26 |
+| `codmaster.activision.com:20510` | [Official](https://www.activision.com/) | ✅ Online | 203 | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 141 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -348,9 +348,9 @@ Needs the multiplayer patch from bf1942.org.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `gsm.qtracker.com:27900` | Community | ✅ Online | 561 | 2026-12-20 |
-| `cod2master.activision.com:20710` | [Official](https://www.activision.com/) | ✅ Online | 509 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `gsm.qtracker.com:27900` | Community | ✅ Online | 561 | 2026-12-27 |
+| `cod2master.activision.com:20710` | [Official](https://www.activision.com/) | ✅ Online | 474 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -362,8 +362,8 @@ Needs the multiplayer patch from bf1942.org.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `cod4master.activision.com:20810` | [Official](https://www.activision.com/) | ✅ Online | 1290 | 2026-12-26 |
-| `master.cod.pm:20810` | [Community](https://cod.pm/) | ✅ Online | [1068](https://cod.pm/cod4/1.7) | 2026-12-26 |
+| `cod4master.activision.com:20810` | [Official](https://www.activision.com/) | ✅ Online | 1265 | 2026-12-27 |
+| `master.cod.pm:20810` | [Community](https://cod.pm/) | ✅ Online | [1064](https://cod.pm/cod4/1.7) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -375,13 +375,13 @@ Needs the multiplayer patch from bf1942.org.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `coduomaster.activision.com:20610` | [Official](https://www.activision.com/) | ✅ Online | 254 | 2026-12-26 |
+| `coduomaster.activision.com:20610` | [Official](https://www.activision.com/) | ✅ Online | 263 | 2026-12-27 |
 
 ## Chocolate Doom
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.chocolate-doom.org:2342` | [Official](https://www.chocolate-doom.org/) | ✅ Online | 29 | 2026-12-26 |
+| `master.chocolate-doom.org:2342` | [Official](https://www.chocolate-doom.org/) | ✅ Online | 32 | 2026-12-27 |
 
 ## Clive Barker's Undying
 
@@ -389,13 +389,13 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [2](https://master.333networks.com/s/undying) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [2](https://master.errorist.eu/s/undying) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [2](https://master.gonespy.com/s/undying) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-26 |
-| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=undying) | 2026-12-26 |
-| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=undying) | 2026-12-26 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [2](https://master.333networks.com/s/undying) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [2](https://master.errorist.eu/s/undying) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [2](https://master.gonespy.com/s/undying) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-27 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=undying) | 2026-12-27 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=undying) | 2026-12-27 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -408,7 +408,7 @@ Multiplayer requires Undying Renewal (https://www.moddb.com/mods/undying-renewal
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master1.ddnet.org` | [Official](https://ddnet.org/) | ✅ Online | [1489](https://ddnet.org/status/) | 2026-12-26 |
+| `master1.ddnet.org` | [Official](https://ddnet.org/) | ✅ Online | [1471](https://ddnet.org/status/) | 2026-12-27 |
 
 ## Deus Ex
 
@@ -432,19 +432,19 @@ MasterServerAddress=master.333networks.com
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.deusexnetwork.com:27900` | [Community](https://www.deusexnetwork.com/) | ✅ Online | [7](https://www.deusexnetwork.com/serverlist) | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [7](https://master.333networks.com/s/deusex) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [7](https://master.errorist.eu/s/deusex) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [7](https://master.gonespy.com/s/deusex) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [7](https://master.newbiesplayground.net/s/deusex) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 7 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [7](https://master-au.unrealarchive.org/s/deusex) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [7](https://master.noccer.de/s/deusex) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 7 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 7 | 2026-12-26 |
+| `master.deusexnetwork.com:27900` | [Community](https://www.deusexnetwork.com/) | ✅ Online | [7](https://www.deusexnetwork.com/serverlist) | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [7](https://master.333networks.com/s/deusex) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [7](https://master.errorist.eu/s/deusex) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [7](https://master.gonespy.com/s/deusex) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [7](https://master.newbiesplayground.net/s/deusex) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 7 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [7](https://master-au.unrealarchive.org/s/deusex) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [7](https://master.noccer.de/s/deusex) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 7 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 7 | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-21 |
-| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=deusex) | 2026-12-26 |
-| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=deusex) | 2026-12-26 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=deusex) | 2026-12-27 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=deusex) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -459,21 +459,21 @@ MasterServerAddress=master.333networks.com
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `idnet.ua-corp.com:27650` | [Official](https://www.idsoftware.com/) | ✅ Online | 30 | 2026-12-26 |
+| `idnet.ua-corp.com:27650` | [Official](https://www.idsoftware.com/) | ✅ Online | 26 | 2026-12-27 |
 
 ## Drakan: Order of the Flame
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [1](https://master.333networks.com/s/drakan) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [1](https://master.errorist.eu/s/drakan) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [1](https://master.gonespy.com/s/drakan) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [1](https://master.newbiesplayground.net/s/drakan) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [1](https://master-au.unrealarchive.org/s/drakan) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [1](https://master.noccer.de/s/drakan) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 1 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 1 | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [2](https://master.333networks.com/s/drakan) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [2](https://master.errorist.eu/s/drakan) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [2](https://master.gonespy.com/s/drakan) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [2](https://master.newbiesplayground.net/s/drakan) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [2](https://master-au.unrealarchive.org/s/drakan) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [2](https://master.noccer.de/s/drakan) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 2 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 2 | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-21 |
 
 ### Retired master servers
@@ -486,31 +486,31 @@ MasterServerAddress=master.333networks.com
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [4](https://master.333networks.com/s/dnf) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [4](https://master.errorist.eu/s/dnf) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [4](https://master.gonespy.com/s/dnf) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [4](https://master.newbiesplayground.net/s/dnf) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 4 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [4](https://master-au.unrealarchive.org/s/dnf) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [4](https://master.noccer.de/s/dnf) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 4 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 4 | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [4](https://master.333networks.com/s/dnf) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [4](https://master.gonespy.com/s/dnf) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [4](https://master.newbiesplayground.net/s/dnf) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 4 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [4](https://master-au.unrealarchive.org/s/dnf) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [4](https://master.noccer.de/s/dnf) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 4 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 4 | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [3](https://master.errorist.eu/s/dnf) | 2026-12-27 |
 
 ## Global Operations
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [4](https://master.333networks.com/s/globalops) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [4](https://master.errorist.eu/s/globalops) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [4](https://master.gonespy.com/s/globalops) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [4](https://master.newbiesplayground.net/s/globalops) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 4 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [4](https://master-au.unrealarchive.org/s/globalops) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [4](https://master.noccer.de/s/globalops) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 4 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 4 | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [4](https://master.333networks.com/s/globalops) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [4](https://master.errorist.eu/s/globalops) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [4](https://master.gonespy.com/s/globalops) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [4](https://master.newbiesplayground.net/s/globalops) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 4 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [4](https://master-au.unrealarchive.org/s/globalops) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [4](https://master.noccer.de/s/globalops) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 4 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 4 | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-22 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -536,8 +536,8 @@ GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch mo
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `s1.master.hosthpc.com` | Official | ✅ Online | 86 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `s1.master.hosthpc.com` | Official | ✅ Online | 88 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -549,17 +549,17 @@ GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch mo
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [3](https://master.333networks.com/s/heretic2) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [3](https://master.errorist.eu/s/heretic2) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [3](https://master.gonespy.com/s/heretic2) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [3](https://master.newbiesplayground.net/s/heretic2) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 3 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [3](https://master-au.unrealarchive.org/s/heretic2) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [3](https://master.noccer.de/s/heretic2) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 3 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 3 | 2026-12-26 |
-| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-26 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [3](https://master.333networks.com/s/heretic2) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [3](https://master.errorist.eu/s/heretic2) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [3](https://master.gonespy.com/s/heretic2) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [3](https://master.newbiesplayground.net/s/heretic2) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 3 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [3](https://master-au.unrealarchive.org/s/heretic2) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [3](https://master.noccer.de/s/heretic2) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 3 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 3 | 2026-12-27 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-27 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -574,13 +574,13 @@ GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch mo
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 1 | 2026-12-26 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 1 | 2026-12-27 |
 
 ## HeXenWorld
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-26 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -594,9 +594,9 @@ GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch mo
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 0 | 2026-12-22 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/ironstorm) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/ironstorm) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/ironstorm) | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/ironstorm) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/ironstorm) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/ironstorm) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -609,17 +609,17 @@ GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch mo
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.kingpin.info:27900` | [Community](https://www.kingpin.info/) | ✅ Online | 42 | 2026-12-26 |
-| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 40 | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [35](https://master.333networks.com/s/kingpin) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [35](https://master.errorist.eu/s/kingpin) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [35](https://master.gonespy.com/s/kingpin) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [35](https://master.newbiesplayground.net/s/kingpin) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 35 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [35](https://master-au.unrealarchive.org/s/kingpin) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [35](https://master.noccer.de/s/kingpin) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 35 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 35 | 2026-12-26 |
+| `master.kingpin.info:27900` | [Community](https://www.kingpin.info/) | ✅ Online | 42 | 2026-12-27 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 40 | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [35](https://master.333networks.com/s/kingpin) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [35](https://master.errorist.eu/s/kingpin) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [35](https://master.gonespy.com/s/kingpin) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [35](https://master.newbiesplayground.net/s/kingpin) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 35 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [35](https://master-au.unrealarchive.org/s/kingpin) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [35](https://master.noccer.de/s/kingpin) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 35 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 35 | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 2 | 2026-12-23 |
 
 ### Retired master servers
@@ -632,7 +632,7 @@ GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch mo
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `servers.luanti.org` | [Official](https://www.luanti.org/) | ✅ Online | [420](https://servers.luanti.org/) | 2026-12-26 |
+| `servers.luanti.org` | [Official](https://www.luanti.org/) | ✅ Online | [429](https://servers.luanti.org/) | 2026-12-27 |
 
 ## Medal of Honor: Allied Assault
 
@@ -662,19 +662,19 @@ A free, open-source version of the game engine that uses your existing game file
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [373](https://master.noccer.de/s/mohaa) | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [356](https://master.333networks.com/s/mohaa) | 2026-12-26 |
-| `master.x-null.net:27900` | [Community](https://github.com/x-null) | ✅ Online | 314 | 2026-12-26 |
-| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 314 | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [294](https://master.gonespy.com/s/mohaa) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [289](https://master.errorist.eu/s/mohaa) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 288 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 285 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [282](https://master-au.unrealarchive.org/s/mohaa) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 274 | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [224](https://master.newbiesplayground.net/s/mohaa) | 2026-12-26 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 252 | 2026-12-27 |
+| `master.x-null.net:27900` | [Community](https://github.com/x-null) | ✅ Online | 250 | 2026-12-27 |
+| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 250 | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [247](https://master.gonespy.com/s/mohaa) | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [246](https://master-au.unrealarchive.org/s/mohaa) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [245](https://master.errorist.eu/s/mohaa) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 245 | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [243](https://master.333networks.com/s/mohaa) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [243](https://master.noccer.de/s/mohaa) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 243 | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [204](https://master.newbiesplayground.net/s/mohaa) | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 4 | 2026-12-23 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -712,18 +712,18 @@ A free, open-source version of the game engine that uses your existing game file
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [46](https://master.333networks.com/s/mohaab) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 46 | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [45](https://master.errorist.eu/s/mohaab) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 45 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 45 | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [44](https://master.noccer.de/s/mohaab) | 2026-12-26 |
-| `master.x-null.net:27900` | [Community](https://github.com/x-null) | ✅ Online | 44 | 2026-12-26 |
-| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 44 | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [43](https://master.gonespy.com/s/mohaab) | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [42](https://master-au.unrealarchive.org/s/mohaab) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [39](https://master.newbiesplayground.net/s/mohaab) | 2026-12-26 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 42 | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [41](https://master.333networks.com/s/mohaab) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [41](https://master.noccer.de/s/mohaab) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [40](https://master.errorist.eu/s/mohaab) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 40 | 2026-12-27 |
+| `master.x-null.net:27900` | [Community](https://github.com/x-null) | ✅ Online | 40 | 2026-12-27 |
+| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 40 | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 39 | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [38](https://master.gonespy.com/s/mohaab) | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [37](https://master-au.unrealarchive.org/s/mohaab) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [34](https://master.newbiesplayground.net/s/mohaab) | 2026-12-27 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -760,18 +760,18 @@ A free, open-source version of the game engine that uses your existing game file
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [74](https://master-au.unrealarchive.org/s/mohaas) | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [69](https://master.333networks.com/s/mohaas) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 69 | 2026-12-26 |
-| `master.x-null.net:27900` | [Community](https://github.com/x-null) | ✅ Online | 69 | 2026-12-26 |
-| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 69 | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [68](https://master.errorist.eu/s/mohaas) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [68](https://master.noccer.de/s/mohaas) | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 67 | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [66](https://master.gonespy.com/s/mohaas) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 66 | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [62](https://master.newbiesplayground.net/s/mohaas) | 2026-12-26 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [79](https://master-au.unrealarchive.org/s/mohaas) | 2026-12-27 |
+| `master.x-null.net:27900` | [Community](https://github.com/x-null) | ✅ Online | 74 | 2026-12-27 |
+| `master.gametir.com:27900` | [Community](https://gametir.com/) | ✅ Online | 74 | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [73](https://master.333networks.com/s/mohaas) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [73](https://master.errorist.eu/s/mohaas) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 73 | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [73](https://master.noccer.de/s/mohaas) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [71](https://master.gonespy.com/s/mohaas) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 71 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 71 | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [66](https://master.newbiesplayground.net/s/mohaas) | 2026-12-27 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -808,17 +808,17 @@ bKeepMasterServer=True
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [1](https://master.333networks.com/s/mobileforces) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [1](https://master.errorist.eu/s/mobileforces) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [1](https://master.gonespy.com/s/mobileforces) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [1](https://master.newbiesplayground.net/s/mobileforces) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [1](https://master-au.unrealarchive.org/s/mobileforces) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [1](https://master.noccer.de/s/mobileforces) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 1 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 1 | 2026-12-26 |
-| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=mobileforces) | 2026-12-26 |
-| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=mobileforces) | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [1](https://master.333networks.com/s/mobileforces) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [1](https://master.errorist.eu/s/mobileforces) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [1](https://master.gonespy.com/s/mobileforces) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [1](https://master.newbiesplayground.net/s/mobileforces) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 1 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [1](https://master-au.unrealarchive.org/s/mobileforces) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [1](https://master.noccer.de/s/mobileforces) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 1 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 1 | 2026-12-27 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=mobileforces) | 2026-12-27 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=mobileforces) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -833,18 +833,18 @@ Needs the NerfArena.net Community Pack (http://www.nerfarena.net/).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/nerfarena) | 2026-12-26 |
-| `master.oldunreal.com:27900` | [Community](https://wiki.oldunreal.com/) | ✅ Online | 0 | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/nerfarena) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/nerfarena) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [0](https://master.newbiesplayground.net/s/nerfarena) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [0](https://master-au.unrealarchive.org/s/nerfarena) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [0](https://master.noccer.de/s/nerfarena) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-26 |
-| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=nerfarena) | 2026-12-26 |
-| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=nerfarena) | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/nerfarena) | 2026-12-27 |
+| `master.oldunreal.com:27900` | [Community](https://wiki.oldunreal.com/) | ✅ Online | 0 | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/nerfarena) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/nerfarena) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [0](https://master.newbiesplayground.net/s/nerfarena) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [0](https://master-au.unrealarchive.org/s/nerfarena) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [0](https://master.noccer.de/s/nerfarena) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-27 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=nerfarena) | 2026-12-27 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=nerfarena) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -857,8 +857,8 @@ Needs the NerfArena.net Community Pack (http://www.nerfarena.net/).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [21](https://dpmaster.deathmask.net/?game=nexuiz) | 2026-12-26 |
-| `dpm.dpmaster.org:27777` | [Community](https://dpmaster.sourceforge.io/) | ✅ Online | 0 | 2026-12-26 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [21](https://dpmaster.deathmask.net/?game=nexuiz) | 2026-12-27 |
+| `dpm.dpmaster.org:27777` | [Community](https://dpmaster.sourceforge.io/) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -870,16 +870,16 @@ Needs the NerfArena.net Community Pack (http://www.nerfarena.net/).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master1.odamex.net:15000` | [Official](https://odamex.net/) | ✅ Online | [143](https://odamex.net/servers) | 2026-12-26 |
-| `master2.odamex.net:15000` | [Official](https://odamex.net/) | ✅ Online | [143](https://odamex.net/servers) | 2026-12-26 |
-| `voxelsoft.com:15000` | [Community](http://voxelsoft.com/) | ✅ Online | 116 | 2026-12-26 |
+| `master1.odamex.net:15000` | [Official](https://odamex.net/) | ✅ Online | [143](https://odamex.net/servers) | 2026-12-27 |
+| `master2.odamex.net:15000` | [Official](https://odamex.net/) | ✅ Online | [143](https://odamex.net/servers) | 2026-12-27 |
+| `voxelsoft.com:15000` | [Community](http://voxelsoft.com/) | ✅ Online | 116 | 2026-12-27 |
 
 ## OpenArena
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [107](https://dpmaster.deathmask.net/?game=openarena) | 2026-12-26 |
-| `master.ioquake3.org:27950` | [Community](https://ioquake3.org/) | ✅ Online | 65 | 2026-12-26 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [107](https://dpmaster.deathmask.net/?game=openarena) | 2026-12-27 |
+| `master.ioquake3.org:27950` | [Community](https://ioquake3.org/) | ✅ Online | 65 | 2026-12-27 |
 
 ## Postal 2
 
@@ -899,15 +899,15 @@ GameSpy closed its master servers, which this game used. Point it at a community
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [62](https://master.333networks.com/s/postal2) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [60](https://master.gonespy.com/s/postal2) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [58](https://master.errorist.eu/s/postal2) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [57](https://master.noccer.de/s/postal2) | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 57 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [53](https://master-au.unrealarchive.org/s/postal2) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 53 | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 52 | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [40](https://master.newbiesplayground.net/s/postal2) | 2026-12-26 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [40](https://master.gonespy.com/s/postal2) | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [36](https://master.333networks.com/s/postal2) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 36 | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [34](https://master.noccer.de/s/postal2) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [31](https://master.errorist.eu/s/postal2) | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [30](https://master-au.unrealarchive.org/s/postal2) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 29 | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [20](https://master.newbiesplayground.net/s/postal2) | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ⚠️ No response | - | 2026-12-26 |
 
 ### Retired master servers
 
@@ -919,14 +919,14 @@ GameSpy closed its master servers, which this game used. Point it at a community
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [5](https://dpmaster.deathmask.net/?game=q3rally) | 2026-12-26 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [5](https://dpmaster.deathmask.net/?game=q3rally) | 2026-12-27 |
 
 ## Quake (DarkPlaces)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [91](https://dpmaster.deathmask.net/?game=quake) | 2026-12-26 |
-| `dpm.dpmaster.org:27777` | [Community](https://dpmaster.sourceforge.io/) | ✅ Online | 65 | 2026-12-26 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [33](https://dpmaster.deathmask.net/?game=quake) | 2026-12-27 |
+| `dpm.dpmaster.org:27777` | [Community](https://dpmaster.sourceforge.io/) | ✅ Online | 8 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -938,9 +938,9 @@ GameSpy closed its master servers, which this game used. Point it at a community
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 410 | 2026-12-26 |
-| `master.quakeservers.net:27900` | [Community](https://www.quakeservers.net/) | ✅ Online | [113](https://www.quakeservers.net/quake2/servers/) | 2026-12-26 |
-| `master.itbacon.com:27900` | [Community](https://itbacon.com/) | ✅ Online | [29](https://quake2.itbacon.com/servers.php) | 2026-12-26 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 418 | 2026-12-27 |
+| `master.quakeservers.net:27900` | [Community](https://www.quakeservers.net/) | ✅ Online | [108](https://www.quakeservers.net/quake2/servers/) | 2026-12-27 |
+| `master.itbacon.com:27900` | [Community](https://itbacon.com/) | ✅ Online | [29](https://quake2.itbacon.com/servers.php) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -968,12 +968,12 @@ ioquake3 is a maintained open-source engine for your copy of Quake III Arena.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.quake3arena.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 1130 | 2026-12-26 |
-| `master.ioquake3.org:27950` | [Community](https://ioquake3.org/) | ✅ Online | 981 | 2026-12-26 |
-| `master.maverickservers.com:27950` | Community | ✅ Online | 492 | 2026-12-26 |
-| `master0.excessiveplus.net:27950` | [Community](https://www.excessiveplus.net/) | ✅ Online | 239 | 2026-12-26 |
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 204 | 2026-12-26 |
-| `master.huxxer.de:27950` | [Community](https://huxxer.de/) | ✅ Online | 87 | 2026-12-26 |
+| `master.quake3arena.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 1124 | 2026-12-27 |
+| `master.ioquake3.org:27950` | [Community](https://ioquake3.org/) | ✅ Online | 977 | 2026-12-27 |
+| `master.maverickservers.com:27950` | Community | ✅ Online | 485 | 2026-12-27 |
+| `master0.excessiveplus.net:27950` | [Community](https://www.excessiveplus.net/) | ✅ Online | 230 | 2026-12-27 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 204 | 2026-12-27 |
+| `master.huxxer.de:27950` | [Community](https://huxxer.de/) | ✅ Online | 79 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1004,8 +1004,8 @@ Server owners set net_master1 to net_master4 to master.quakehub.net.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `q4master.idsoftware.com:27650` | [Official](https://www.idsoftware.com/) | ✅ Online | 24 | 2026-12-26 |
-| `master.quakehub.net:27650` | [Community](https://quakehub.net/) | ✅ Online | [16](https://quakehub.net/) | 2026-12-26 |
+| `q4master.idsoftware.com:27650` | [Official](https://www.idsoftware.com/) | ✅ Online | 23 | 2026-12-27 |
+| `master.quakehub.net:27650` | [Community](https://quakehub.net/) | ✅ Online | [16](https://quakehub.net/) | 2026-12-27 |
 
 ## QuakeWorld
 
@@ -1024,10 +1024,10 @@ ezQuake is a QuakeWorld client with a built-in server browser.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.quakeservers.net:27000` | [Community](https://www.quakeservers.net/) | ✅ Online | [646](https://www.quakeservers.net/quakeworld/servers/) | 2026-12-26 |
-| `qwmaster.fodquake.net:27000` | [Community](http://fodquake.net/) | ✅ Online | 584 | 2026-12-26 |
-| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 343 | 2026-12-26 |
-| `master.quakeworld.nu:27000` | [Community](https://www.quakeworld.nu/) | ✅ Online | [306](https://hub.quakeworld.nu/servers) | 2026-12-26 |
+| `master.quakeservers.net:27000` | [Community](https://www.quakeservers.net/) | ✅ Online | [632](https://www.quakeservers.net/quakeworld/servers/) | 2026-12-27 |
+| `qwmaster.fodquake.net:27000` | [Community](http://fodquake.net/) | ✅ Online | 583 | 2026-12-27 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 324 | 2026-12-27 |
+| `master.quakeworld.nu:27000` | [Community](https://www.quakeworld.nu/) | ✅ Online | [305](https://hub.quakeworld.nu/servers) | 2026-12-27 |
 
 ## Return to Castle Wolfenstein
 
@@ -1047,9 +1047,9 @@ iortcw is an open-source engine for your copy of Return to Castle Wolfenstein.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `wolfmaster.s4ndmod.com:27950` | [Community](https://s4ndmod.com/) | ✅ Online | [155](https://list.s4ndmod.com/) | 2026-12-26 |
-| `wolfmaster.idsoftware.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 100 | 2026-12-26 |
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 63 | 2026-12-26 |
+| `wolfmaster.s4ndmod.com:27950` | [Community](https://s4ndmod.com/) | ✅ Online | [153](https://list.s4ndmod.com/) | 2026-12-27 |
+| `wolfmaster.idsoftware.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 93 | 2026-12-27 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | 58 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1075,18 +1075,18 @@ GameSpy closed its master servers, which this game used. Point it at a community
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [32](https://master.333networks.com/s/rune) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [32](https://master.errorist.eu/s/rune) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [32](https://master.gonespy.com/s/rune) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 32 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [32](https://master-au.unrealarchive.org/s/rune) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [32](https://master.noccer.de/s/rune) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 32 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 32 | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [27](https://master.newbiesplayground.net/s/rune) | 2026-12-26 |
-| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=rune) | 2026-12-26 |
-| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=rune) | 2026-12-26 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [31](https://master.333networks.com/s/rune) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [31](https://master.errorist.eu/s/rune) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [31](https://master.gonespy.com/s/rune) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 31 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [31](https://master-au.unrealarchive.org/s/rune) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [31](https://master.noccer.de/s/rune) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 31 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 31 | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [26](https://master.newbiesplayground.net/s/rune) | 2026-12-27 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=rune) | 2026-12-27 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=rune) | 2026-12-27 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1116,13 +1116,13 @@ The open.mp launcher finds and joins multiplayer servers for GTA: San Andreas.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.open.mp` | [Official](https://open.mp/) | ✅ Online | [1417](https://open.mp/servers) | 2026-12-26 |
+| `api.open.mp` | [Official](https://open.mp/) | ✅ Online | [1400](https://open.mp/servers) | 2026-12-27 |
 
 ## Sauerbraten
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.sauerbraten.org:28787` | [Official](http://sauerbraten.org/) | ✅ Online | 65 | 2026-12-26 |
+| `master.sauerbraten.org:28787` | [Official](http://sauerbraten.org/) | ✅ Online | 65 | 2026-12-27 |
 
 ## Serious Sam
 
@@ -1146,15 +1146,15 @@ The Steam version already uses 333networks. Other retail copies need a community
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [43](https://master.333networks.com/s/serioussam) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [43](https://master.errorist.eu/s/serioussam) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [43](https://master.gonespy.com/s/serioussam) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 43 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [43](https://master-au.unrealarchive.org/s/serioussam) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [43](https://master.noccer.de/s/serioussam) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 43 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 43 | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [42](https://master.newbiesplayground.net/s/serioussam) | 2026-12-26 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [42](https://master.gonespy.com/s/serioussam) | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 42 | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [41](https://master.333networks.com/s/serioussam) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [41](https://master.errorist.eu/s/serioussam) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 41 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [41](https://master-au.unrealarchive.org/s/serioussam) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [41](https://master.noccer.de/s/serioussam) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 41 | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [40](https://master.newbiesplayground.net/s/serioussam) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1185,17 +1185,17 @@ The Steam version already uses 333networks. Other retail copies need a community
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [89](https://master.gonespy.com/s/serioussamse) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [88](https://master.errorist.eu/s/serioussamse) | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 87 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [86](https://master-au.unrealarchive.org/s/serioussamse) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [86](https://master.noccer.de/s/serioussamse) | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [85](https://master.333networks.com/s/serioussamse) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 85 | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 82 | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [75](https://master.newbiesplayground.net/s/serioussamse) | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [82](https://master.333networks.com/s/serioussamse) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [82](https://master.errorist.eu/s/serioussamse) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 82 | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [81](https://master.gonespy.com/s/serioussamse) | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [80](https://master-au.unrealarchive.org/s/serioussamse) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [80](https://master.noccer.de/s/serioussamse) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 80 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 80 | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [69](https://master.newbiesplayground.net/s/serioussamse) | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 3 | 2026-12-24 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1209,28 +1209,28 @@ The Steam version already uses 333networks. Other retail copies need a community
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.smokin-guns.org:27950` | [Official](https://www.smokin-guns.org/) | ✅ Online | 9 | 2026-12-26 |
+| `master.smokin-guns.org:27950` | [Official](https://www.smokin-guns.org/) | ✅ Online | 9 | 2026-12-27 |
 
 ## Soldat
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.soldat.pl` | [Official](https://soldat.pl/) | ✅ Online | 76 | 2026-12-26 |
+| `api.soldat.pl` | [Official](https://soldat.pl/) | ✅ Online | 75 | 2026-12-27 |
 
 ## Soldier of Fortune
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [31](https://master.333networks.com/s/sofretail) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [31](https://master.errorist.eu/s/sofretail) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [31](https://master.gonespy.com/s/sofretail) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [31](https://master.newbiesplayground.net/s/sofretail) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 31 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [31](https://master-au.unrealarchive.org/s/sofretail) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [31](https://master.noccer.de/s/sofretail) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 31 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 31 | 2026-12-26 |
-| `sof1master.megalag.org:28900` | [Community](http://sof1.megalag.org/sofplus/) | ✅ Online | [31](http://sof1.megalag.org/server/) | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [31](https://master.333networks.com/s/sofretail) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [31](https://master.errorist.eu/s/sofretail) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [31](https://master.gonespy.com/s/sofretail) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [31](https://master.newbiesplayground.net/s/sofretail) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 31 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [31](https://master-au.unrealarchive.org/s/sofretail) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [31](https://master.noccer.de/s/sofretail) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 31 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 31 | 2026-12-27 |
+| `sof1master.megalag.org:28900` | [Community](http://sof1.megalag.org/sofplus/) | ✅ Online | [31](http://sof1.megalag.org/server/) | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 30 | 2026-12-24 |
 
 ### Retired master servers
@@ -1258,16 +1258,16 @@ If the in-game list is empty because the official master server is down, a patch
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.1fxmod.org:20110` | [Community](https://1fxmod.org/) | ✅ Online | 56 | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/sof2) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/sof2) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/sof2) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [0](https://master.newbiesplayground.net/s/sof2) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [0](https://master-au.unrealarchive.org/s/sof2) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [0](https://master.noccer.de/s/sof2) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-26 |
+| `master.1fxmod.org:20110` | [Community](https://1fxmod.org/) | ✅ Online | 58 | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/sof2) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/sof2) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/sof2) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [0](https://master.newbiesplayground.net/s/sof2) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [0](https://master-au.unrealarchive.org/s/sof2) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [0](https://master.noccer.de/s/sof2) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1282,9 +1282,9 @@ Needs the community master server patch, or a hosts file entry for ef2master.act
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.hazardmodding.com:29250` | [Community](https://hazardmodding.com/) | ✅ Online | 6 | 2026-12-26 |
-| `master.stef2.daggolin.de:29250` | Community | ✅ Online | 6 | 2026-12-26 |
-| `ef2master.sfu-server.de:29250` | [Community](http://sfu-server.de/) | ✅ Online | 6 | 2026-12-26 |
+| `master.hazardmodding.com:29250` | [Community](https://hazardmodding.com/) | ✅ Online | 6 | 2026-12-27 |
+| `master.stef2.daggolin.de:29250` | Community | ✅ Online | 6 | 2026-12-27 |
+| `ef2master.sfu-server.de:29250` | [Community](http://sfu-server.de/) | ✅ Online | 6 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1296,9 +1296,9 @@ Needs the community master server patch, or a hosts file entry for ef2master.act
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.stef1.daggolin.de:27953` | Community | ✅ Online | 46 | 2026-12-26 |
-| `master.stvef.org:27953` | [Community](https://stvef.org/) | ✅ Online | 45 | 2026-12-26 |
-| `efmaster.tjps.eu:27953` | [Community](https://tjps.eu/) | ✅ Online | 44 | 2026-12-26 |
+| `master.stef1.daggolin.de:27953` | Community | ✅ Online | 49 | 2026-12-27 |
+| `master.stvef.org:27953` | [Community](https://stvef.org/) | ✅ Online | 48 | 2026-12-27 |
+| `efmaster.tjps.eu:27953` | [Community](https://tjps.eu/) | ✅ Online | 47 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1333,9 +1333,9 @@ JK2MV is a community multiplayer client for Jedi Outcast.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.jkhub.org:28060` | [Community](https://jkhub.org/) | ✅ Online | 75 | 2026-12-26 |
-| `master.jk2mv.org:28060` | [Community](https://jk2mv.org/) | ✅ Online | 62 | 2026-12-26 |
-| `master.ouned.de:28060` | [Community](https://ouned.de/) | ✅ Online | 62 | 2026-12-26 |
+| `master.jkhub.org:28060` | [Community](https://jkhub.org/) | ✅ Online | 70 | 2026-12-27 |
+| `master.jk2mv.org:28060` | [Community](https://jk2mv.org/) | ✅ Online | 63 | 2026-12-27 |
+| `master.ouned.de:28060` | [Community](https://ouned.de/) | ✅ Online | 63 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1366,8 +1366,8 @@ OpenJK is an open-source client for your copy of Jedi Academy.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.jkhub.org:29060` | [Community](https://jkhub.org/) | ✅ Online | 267 | 2026-12-26 |
-| `master.jk2mv.org:29060` | [Community](https://jk2mv.org/) | ✅ Online | 241 | 2026-12-26 |
+| `master.jkhub.org:29060` | [Community](https://jkhub.org/) | ✅ Online | 257 | 2026-12-27 |
+| `master.jk2mv.org:29060` | [Community](https://jk2mv.org/) | ✅ Online | 241 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1379,13 +1379,13 @@ OpenJK is an open-source client for your copy of Jedi Academy.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.tesseract.gg:41999` | [Official](http://tesseract.gg/) | ✅ Online | 3 | 2026-12-26 |
+| `master.tesseract.gg:41999` | [Official](http://tesseract.gg/) | ✅ Online | 3 | 2026-12-27 |
 
 ## Tremulous
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.tremulous.net:30710` | [Official](https://tremulous.net/) | ✅ Online | 6 | 2026-12-26 |
+| `master.tremulous.net:30710` | [Official](https://tremulous.net/) | ✅ Online | 6 | 2026-12-27 |
 
 ## Tribes 2
 
@@ -1405,22 +1405,22 @@ TribesNext is a community patch that gets Tribes 2 online again, with its own ac
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.tribesnext.com` | [Community](https://tribesnext.com/) | ✅ Online | [36](https://tribesnext.com/#servers) | 2026-12-26 |
+| `master.tribesnext.com` | [Community](https://tribesnext.com/) | ✅ Online | [35](https://tribesnext.com/#servers) | 2026-12-27 |
 
 ## Turok 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-24 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/turok2) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/turok2) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/turok2) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [0](https://master.newbiesplayground.net/s/turok2) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [0](https://master-au.unrealarchive.org/s/turok2) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [0](https://master.noccer.de/s/turok2) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/turok2) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/turok2) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/turok2) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [0](https://master.newbiesplayground.net/s/turok2) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [0](https://master-au.unrealarchive.org/s/turok2) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [0](https://master.noccer.de/s/turok2) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1446,22 +1446,22 @@ GameSpy closed its master servers, which this game used. Point it at a community
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [90](https://master-au.unrealarchive.org/s/unreal) | 2026-12-26 |
-| `master.oldunreal.com:27900` | [Community](https://wiki.oldunreal.com/) | ✅ Online | 89 | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [89](https://master.newbiesplayground.net/s/unreal) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [89](https://master.gonespy.com/s/unreal) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [89](https://master.errorist.eu/s/unreal) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 89 | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [89](https://master.noccer.de/s/unreal) | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 87 | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 87 | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [87](https://master.333networks.com/s/unreal) | 2026-12-26 |
-| `master.hypercoop.tk:27900` | Community | ✅ Online | 76 | 2026-12-26 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [91](https://master.errorist.eu/s/unreal) | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [90](https://master-au.unrealarchive.org/s/unreal) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [90](https://master.noccer.de/s/unreal) | 2026-12-27 |
+| `master.oldunreal.com:27900` | [Community](https://wiki.oldunreal.com/) | ✅ Online | 89 | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [89](https://master.newbiesplayground.net/s/unreal) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [88](https://master.gonespy.com/s/unreal) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 88 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 84 | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 84 | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [84](https://master.333networks.com/s/unreal) | 2026-12-27 |
+| `master.hypercoop.tk:27900` | Community | ✅ Online | 76 | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 5 | 2026-12-25 |
-| `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-26 |
-| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=unreal) | 2026-12-26 |
-| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=unreal) | 2026-12-26 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-27 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=unreal) | 2026-12-27 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=unreal) | 2026-12-27 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1482,16 +1482,16 @@ GameSpy closed its master servers, which this game used. Point it at a community
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/ut2) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/ut2) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/ut2) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [0](https://master.newbiesplayground.net/s/ut2) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [0](https://master-au.unrealarchive.org/s/ut2) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [0](https://master.noccer.de/s/ut2) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [0](https://master.333networks.com/s/ut2) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [0](https://master.errorist.eu/s/ut2) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [0](https://master.gonespy.com/s/ut2) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [0](https://master.newbiesplayground.net/s/ut2) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 0 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [0](https://master-au.unrealarchive.org/s/ut2) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [0](https://master.noccer.de/s/ut2) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 0 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 0 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1531,20 +1531,20 @@ MasterServerList=(Address="ut2004master.gonespy.com",Port=28902)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ut2004master.333networks.com:28902` | [Community](https://333networks.com/) | ✅ Online | 574 | 2026-12-26 |
-| `ut2004master.errorist.eu:28902` | [Community](https://errorist.eu/) | ✅ Online | 564 | 2026-12-26 |
-| `ut2004master.gonespy.com:28902` | [Community](https://gonespy.com/) | ✅ Online | 544 | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [3](https://master.333networks.com/s/ut2004) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [3](https://master.gonespy.com/s/ut2004) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [3](https://master.newbiesplayground.net/s/ut2004) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 3 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [3](https://master-au.unrealarchive.org/s/ut2004) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [3](https://master.noccer.de/s/ut2004) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 3 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 3 | 2026-12-26 |
-| `utmaster2.opnheat.net:28902` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut2004) | 2026-12-26 |
-| `utmaster.opnheat.net:28902` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut2004) | 2026-12-26 |
-| `master.renwspy.com:28902` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `ut2004master.333networks.com:28902` | [Community](https://333networks.com/) | ✅ Online | 582 | 2026-12-27 |
+| `ut2004master.errorist.eu:28902` | [Community](https://errorist.eu/) | ✅ Online | 547 | 2026-12-27 |
+| `ut2004master.gonespy.com:28902` | [Community](https://gonespy.com/) | ✅ Online | 542 | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [3](https://master.333networks.com/s/ut2004) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [3](https://master.gonespy.com/s/ut2004) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [3](https://master.newbiesplayground.net/s/ut2004) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 3 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [3](https://master-au.unrealarchive.org/s/ut2004) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [3](https://master.noccer.de/s/ut2004) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 3 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 3 | 2026-12-27 |
+| `utmaster2.opnheat.net:28902` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut2004) | 2026-12-27 |
+| `utmaster.opnheat.net:28902` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut2004) | 2026-12-27 |
+| `master.renwspy.com:28902` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1591,22 +1591,22 @@ bKeepMasterServer=True
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [947](https://master.333networks.com/s/ut) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [947](https://master.gonespy.com/s/ut) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [947](https://master.errorist.eu/s/ut) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 946 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [945](https://master-au.unrealarchive.org/s/ut) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 944 | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [942](https://master.newbiesplayground.net/s/ut) | 2026-12-26 |
-| `master.oldunreal.com:27900` | [Community](https://wiki.oldunreal.com/) | ✅ Online | 942 | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [941](https://master.noccer.de/s/ut) | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 940 | 2026-12-26 |
-| `lists.gameserverlister.com:80` | [Community](https://github.com/cetteup/GameserverLister) | ✅ Online | 805 | 2026-12-26 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [965](https://master-au.unrealarchive.org/s/ut) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [963](https://master.errorist.eu/s/ut) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 962 | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [961](https://master.gonespy.com/s/ut) | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [959](https://master.333networks.com/s/ut) | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 959 | 2026-12-27 |
+| `master.oldunreal.com:27900` | [Community](https://wiki.oldunreal.com/) | ✅ Online | 957 | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [956](https://master.newbiesplayground.net/s/ut) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [956](https://master.noccer.de/s/ut) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 944 | 2026-12-27 |
+| `lists.gameserverlister.com:80` | [Community](https://github.com/cetteup/GameserverLister) | ✅ Online | 807 | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 316 | 2026-12-25 |
-| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut99) | 2026-12-26 |
-| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut99) | 2026-12-26 |
-| `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-26 |
-| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut99) | 2026-12-27 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut99) | 2026-12-27 |
+| `master.exsurge.net:27900` | Community | ✅ Online | 0 | 2026-12-27 |
+| `master.renwspy.com:28900` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1628,21 +1628,21 @@ bKeepMasterServer=True
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.urbanterror.info:27900` | [Official](https://www.urbanterror.info/) | ✅ Online | [325](https://www.urbanterror.info/servers/list/) | 2026-12-26 |
-| `master2.urbanterror.info:27900` | [Official](https://www.urbanterror.info/) | ✅ Online | [325](https://www.urbanterror.info/servers/list/) | 2026-12-26 |
+| `master.urbanterror.info:27900` | [Official](https://www.urbanterror.info/) | ✅ Online | [328](https://www.urbanterror.info/servers/list/) | 2026-12-27 |
+| `master2.urbanterror.info:27900` | [Official](https://www.urbanterror.info/) | ✅ Online | [328](https://www.urbanterror.info/servers/list/) | 2026-12-27 |
 
 ## Vintage Story
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `masterserver.vintagestory.at` | [Official](https://www.vintagestory.at/) | ✅ Online | [2606](https://servers.vintagestory.at/) | 2026-12-26 |
+| `masterserver.vintagestory.at` | [Official](https://www.vintagestory.at/) | ✅ Online | [2626](https://servers.vintagestory.at/) | 2026-12-27 |
 
 ## Warfork
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [93](https://dpmaster.deathmask.net/?game=warfork) | 2026-12-26 |
-| `master1.forbidden.gg:27950` | [-](https://warfork.com/) | ✅ Online | 93 | 2026-12-26 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [92](https://dpmaster.deathmask.net/?game=warfork) | 2026-12-27 |
+| `master1.forbidden.gg:27950` | [-](https://warfork.com/) | ✅ Online | 92 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1654,7 +1654,7 @@ bKeepMasterServer=True
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [23](https://dpmaster.deathmask.net/?game=warsow) | 2026-12-26 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [22](https://dpmaster.deathmask.net/?game=warsow) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1666,17 +1666,17 @@ bKeepMasterServer=True
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [8](https://master.333networks.com/s/wot) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [8](https://master.errorist.eu/s/wot) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [8](https://master.gonespy.com/s/wot) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [8](https://master.newbiesplayground.net/s/wot) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 8 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [8](https://master-au.unrealarchive.org/s/wot) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [8](https://master.noccer.de/s/wot) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 8 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 8 | 2026-12-26 |
-| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=wot) | 2026-12-26 |
-| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=wot) | 2026-12-26 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [8](https://master.333networks.com/s/wot) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [8](https://master.errorist.eu/s/wot) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [8](https://master.gonespy.com/s/wot) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [8](https://master.newbiesplayground.net/s/wot) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 8 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [8](https://master-au.unrealarchive.org/s/wot) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [8](https://master.noccer.de/s/wot) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 8 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 8 | 2026-12-27 |
+| `master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=wot) | 2026-12-27 |
+| `master2.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=wot) | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1709,10 +1709,10 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `etmaster.idsoftware.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 516 | 2026-12-26 |
-| `master.etlegacy.com:27950` | [Community](https://www.etlegacy.com/) | ✅ Online | [389](https://www.etlegacy.com/servers) | 2026-12-26 |
-| `master0.etmaster.net:27950` | [Community](https://etmaster.net/) | ✅ Online | 164 | 2026-12-26 |
-| `wolfmaster.idsoftware.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 70 | 2026-12-26 |
+| `etmaster.idsoftware.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 547 | 2026-12-27 |
+| `master.etlegacy.com:27950` | [Community](https://www.etlegacy.com/) | ✅ Online | [424](https://www.etlegacy.com/servers) | 2026-12-27 |
+| `master0.etmaster.net:27950` | [Community](https://etmaster.net/) | ✅ Online | 161 | 2026-12-27 |
+| `wolfmaster.idsoftware.com:27950` | [Official](https://www.idsoftware.com/) | ✅ Online | 69 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1725,15 +1725,15 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.worldofpadman.net:27955` | [Official](https://worldofpadman.net/) | ✅ Online | 7 | 2026-12-26 |
-| `master.worldofpadman.com:27955` | [Official](https://worldofpadman.net/) | ✅ Online | 7 | 2026-12-26 |
+| `master.worldofpadman.net:27955` | [Official](https://worldofpadman.net/) | ✅ Online | 7 | 2026-12-27 |
+| `master.worldofpadman.com:27955` | [Official](https://worldofpadman.net/) | ✅ Online | 7 | 2026-12-27 |
 
 ## Xonotic
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [303](https://dpmaster.deathmask.net/?game=xonotic) | 2026-12-26 |
-| `dpm.dpmaster.org:27777` | [Community](https://dpmaster.sourceforge.io/) | ✅ Online | 278 | 2026-12-26 |
+| `dpmaster.deathmask.net:27950` | [Community](https://deathmask.net/) | ✅ Online | [311](https://dpmaster.deathmask.net/?game=xonotic) | 2026-12-27 |
+| `dpm.dpmaster.org:27777` | [Community](https://dpmaster.sourceforge.io/) | ✅ Online | 278 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1745,15 +1745,15 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.zandronum.com:15300` | [Official](https://zandronum.com/) | ✅ Online | 777 | 2026-12-26 |
+| `master.zandronum.com:15300` | [Official](https://zandronum.com/) | ✅ Online | 776 | 2026-12-27 |
 
 ## Battlefield 2142
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.playbf2.ru:28910` | [Community](https://playbf2.ru/) | ✅ Online | 5 | 2026-12-26 |
-| `battlefield2142.co` | [Community](https://battlefield2142.co/) | ✅ Online | [2](https://battlefield2142.co/servers/) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.playbf2.ru:28910` | [Community](https://playbf2.ru/) | ✅ Online | 5 | 2026-12-27 |
+| `battlefield2142.co` | [Community](https://battlefield2142.co/) | ✅ Online | [2](https://battlefield2142.co/servers/) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1765,8 +1765,8 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `echo-gaming.com` | [Community](https://echo-gaming.com/) | ✅ Online | 9 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `echo-gaming.com` | [Community](https://echo-gaming.com/) | ✅ Online | 9 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1778,7 +1778,7 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1790,7 +1790,7 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1802,8 +1802,8 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `gsm.qtracker.com:27900` | Community | ✅ Online | 9 | 2026-12-21 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `gsm.qtracker.com:27900` | Community | ✅ Online | 9 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1815,8 +1815,8 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.cryspy.net:28910` | [Community](https://www.cryspy.net/) | ✅ Online | 6 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.cryspy.net:28910` | [Community](https://www.cryspy.net/) | ✅ Online | 7 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1828,7 +1828,7 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1840,7 +1840,7 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1852,7 +1852,7 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1864,7 +1864,7 @@ ET: Legacy is a maintained open-source client for Enemy Territory.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1878,8 +1878,8 @@ Players need SEC2 2.0.6 or later to see the FEAR Combat community's servers in g
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `fear-community.org` | [Community](https://fear-community.org/) | ✅ Online | [33](https://fear-community.org/api/serverlistmanager/index.php) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `fear-community.org` | [Community](https://fear-community.org/) | ✅ Online | [34](https://fear-community.org/api/serverlistmanager/index.php) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1891,7 +1891,7 @@ Players need SEC2 2.0.6 or later to see the FEAR Combat community's servers in g
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1903,7 +1903,7 @@ Players need SEC2 2.0.6 or later to see the FEAR Combat community's servers in g
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1915,8 +1915,8 @@ Players need SEC2 2.0.6 or later to see the FEAR Combat community's servers in g
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.zorgspy.com:28910` | [Community](https://www.goreultimatesoldier.com/) | ✅ Online | 3 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.zorgspy.com:28910` | [Community](https://www.goreultimatesoldier.com/) | ✅ Online | 4 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1930,17 +1930,17 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `igi2.alwaysdata.net` | [Community](https://igi2multiplayer.pages.dev/) | ✅ Online | [3](https://igi2multiplayer.pages.dev/servers) | 2026-12-26 |
-| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [2](https://master.333networks.com/s/projectigi2r) | 2026-12-26 |
-| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [2](https://master.errorist.eu/s/projectigi2r) | 2026-12-26 |
-| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [2](https://master.gonespy.com/s/projectigi2r) | 2026-12-26 |
-| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [2](https://master.newbiesplayground.net/s/projectigi2r) | 2026-12-26 |
-| `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-26 |
-| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [2](https://master-au.unrealarchive.org/s/projectigi2r) | 2026-12-26 |
-| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [2](https://master.noccer.de/s/projectigi2r) | 2026-12-26 |
-| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 2 | 2026-12-26 |
-| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 2 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `igi2.alwaysdata.net` | [Community](https://igi2multiplayer.pages.dev/) | ✅ Online | [3](https://igi2multiplayer.pages.dev/servers) | 2026-12-27 |
+| `master.333networks.com:27900` | [Community](https://333networks.com/) | ✅ Online | [2](https://master.333networks.com/s/projectigi2r) | 2026-12-27 |
+| `master.errorist.eu:27900` | [Community](https://errorist.eu/) | ✅ Online | [2](https://master.errorist.eu/s/projectigi2r) | 2026-12-27 |
+| `master.gonespy.com:27900` | [Community](https://gonespy.com/) | ✅ Online | [2](https://master.gonespy.com/s/projectigi2r) | 2026-12-27 |
+| `master.newbiesplayground.net:27900` | [Community](https://www.newbiesplayground.net/) | ✅ Online | [2](https://master.newbiesplayground.net/s/projectigi2r) | 2026-12-27 |
+| `master.fragaholic.com:27900` | Community | ✅ Online | 2 | 2026-12-27 |
+| `master-au.unrealarchive.org:27900` | [Community](https://unrealarchive.org/) | ✅ Online | [2](https://master-au.unrealarchive.org/s/projectigi2r) | 2026-12-27 |
+| `master.noccer.de:27900` | [Community](https://noccer.de/) | ✅ Online | [2](https://master.noccer.de/s/projectigi2r) | 2026-12-27 |
+| `master.eatsleeput.com:27900` | [Community](https://eatsleeput.com/) | ✅ Online | 2 | 2026-12-27 |
+| `master.frag-net.com:27900` | [Community](https://frag-net.com/) | ✅ Online | 2 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1952,7 +1952,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1964,7 +1964,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 2 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 3 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1976,7 +1976,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -1988,7 +1988,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2000,7 +2000,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2013,7 +2013,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 1 | 2026-12-24 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2025,7 +2025,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 2 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 2 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2037,7 +2037,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2049,7 +2049,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2061,7 +2061,7 @@ Players join through HcLauncheR (https://igi2multiplayer.pages.dev).
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2075,8 +2075,8 @@ Players and server owners need the OpnHeat patcher: https://opnheat.net/games/sw
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `swrcommando.master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=swrc) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `swrcommando.master.opnheat.net:27900` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=swrc) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2090,8 +2090,8 @@ Needs the OpnHeat patcher or its hosts file entries: https://opnheat.net/games/t
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `thugpro.master.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=thugpro) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `thugpro.master.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=thugpro) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2105,8 +2105,8 @@ Needs the reTHAWed mod, plus the OpnHeat patcher or its hosts file entries: http
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `rethawed.master.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=rethawed) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `rethawed.master.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | [0](https://opnheat.net/servers?game=rethawed) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2118,7 +2118,7 @@ Needs the reTHAWed mod, plus the OpnHeat patcher or its hosts file entries: http
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2130,7 +2130,7 @@ Needs the reTHAWed mod, plus the OpnHeat patcher or its hosts file entries: http
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2168,9 +2168,9 @@ Server owners need the UT3.sk patched executable (https://ut3.sk/en/master-serve
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ut3.sk:28910` | [Community](https://ut3.sk/) | ✅ Online | [14](https://ut3.sk/master-server) | 2026-12-26 |
-| `u3.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut3) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `ut3.sk:28910` | [Community](https://ut3.sk/) | ✅ Online | [16](https://ut3.sk/master-server) | 2026-12-27 |
+| `u3.opnheat.net:28910` | [Community](https://opnheat.net/) | ✅ Online | [1](https://opnheat.net/servers?game=ut3) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2182,7 +2182,7 @@ Server owners need the UT3.sk patched executable (https://ut3.sk/en/master-serve
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2212,8 +2212,8 @@ Two hosts file lines point SWAT 4 and its expansion at a community master server
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.swat4stats.com:27900` | [Community](https://swat4stats.com/) | ✅ Online | [65](https://swat4stats.com/servers/) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.swat4stats.com:27900` | [Community](https://swat4stats.com/) | ✅ Online | [63](https://swat4stats.com/servers/) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2240,8 +2240,8 @@ For the original Crysis, not the Remastered edition.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `m.crymp.org:27900` | [Community](https://crymp.org/) | ✅ Online | [15](https://crymp.org/servers) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `m.crymp.org:27900` | [Community](https://crymp.org/) | ✅ Online | [17](https://crymp.org/servers) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2255,8 +2255,8 @@ Needs the installer from crysiswarsmp.com.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.g.jedi95.us:28910` | [Community](https://crysiswarsmp.com/) | ✅ Online | [20](https://crysiswarsmp.com/servers.html) | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `master.g.jedi95.us:28910` | [Community](https://crysiswarsmp.com/) | ✅ Online | [20](https://crysiswarsmp.com/servers.html) | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2285,9 +2285,9 @@ The developers shut down the official servers. One hosts file line brings back a
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `51.68.46.73:28900` | [Community](https://vietcong.fr/) | ✅ Online | [62](https://vietcong.fr/serverlist.php) | 2026-12-26 |
-| `46.28.109.117:28900` | [Community](https://www.vietcong1.de/) | ✅ Online | 60 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `51.68.46.73:28900` | [Community](https://vietcong.fr/) | ✅ Online | [56](https://vietcong.fr/serverlist.php) | 2026-12-27 |
+| `46.28.109.117:28900` | [Community](https://www.vietcong1.de/) | ✅ Online | 56 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2299,7 +2299,7 @@ The developers shut down the official servers. One hosts file line brings back a
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `play.redeclipse.net:28800` | [Official](https://redeclipse.net/) | ✅ Online | [15](https://redeclipse.net/servers) | 2026-12-26 |
+| `play.redeclipse.net:28800` | [Official](https://redeclipse.net/) | ✅ Online | [15](https://redeclipse.net/servers) | 2026-12-27 |
 
 ## Daikatana
 
@@ -2320,14 +2320,14 @@ A separate browser from the Daikatana 1.3 project.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 14 | 2026-12-26 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 14 | 2026-12-27 |
 | `gsm.qtracker.com:27900` | Community | ✅ Online | 0 | 2026-12-21 |
 
 ## SiN
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-26 |
+| `master.maraakate.org:27900` | [Community](https://maraakate.org/) | ✅ Online | 3 | 2026-12-27 |
 
 ## Starsiege: Tribes
 
@@ -2335,7 +2335,7 @@ Point the game at the community masters by pasting $Server::MasterAddressN0 into
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `t1m1.pu.net:28000` | [Community](http://www.tribesmasterserver.com/) | ✅ Online | 47 | 2026-12-26 |
+| `t1m1.pu.net:28000` | [Community](http://www.tribesmasterserver.com/) | ✅ Online | 48 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2390,7 +2390,7 @@ Protocol=https
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master-ut4.timiimit.com` | [Community](https://ut4.timiimit.com/) | ✅ Online | 34 | 2026-12-26 |
+| `master-ut4.timiimit.com` | [Community](https://ut4.timiimit.com/) | ✅ Online | 34 | 2026-12-27 |
 
 ## Half-Life (WON)
 
@@ -2398,10 +2398,10 @@ Players install the WON2 patch.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master4.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 89 | 2026-12-26 |
-| `master.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 88 | 2026-12-26 |
-| `master2.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 88 | 2026-12-26 |
-| `master3.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 88 | 2026-12-26 |
+| `master.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 106 | 2026-12-27 |
+| `master2.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 100 | 2026-12-27 |
+| `master3.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 100 | 2026-12-27 |
+| `master4.won2.steamlessproject.nl:27010` | [Community](https://steamlessproject.nl/) | ✅ Online | 100 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2413,13 +2413,13 @@ Players install the WON2 patch.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `warbandmain.taleworlds.com` | [Official](https://www.taleworlds.com/) | ✅ Online | 278 | 2026-12-26 |
+| `warbandmain.taleworlds.com` | [Official](https://www.taleworlds.com/) | ✅ Online | 278 | 2026-12-27 |
 
 ## Space Station 14
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `hub.spacestation14.com` | [Official](https://spacestation14.com/) | ✅ Online | 211 | 2026-12-26 |
+| `hub.spacestation14.com` | [Official](https://spacestation14.com/) | ✅ Online | 211 | 2026-12-27 |
 
 ## Skyrim Together Reborn
 
@@ -2439,19 +2439,19 @@ Skyrim Together Reborn is a mod that adds multiplayer to Skyrim Special Edition.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `skyrim-reborn-list.skyrim-together.com` | [Official](https://skyrim-together.com/) | ✅ Online | 98 | 2026-12-26 |
+| `skyrim-reborn-list.skyrim-together.com` | [Official](https://skyrim-together.com/) | ✅ Online | 104 | 2026-12-27 |
 
 ## Renegade X
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `serverlist-rx.totemarts.services` | [Official](https://totemarts.games/) | ✅ Online | 12 | 2026-12-26 |
+| `serverlist-rx.totemarts.services` | [Official](https://totemarts.games/) | ✅ Online | 9 | 2026-12-27 |
 
 ## Brickadia
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `brickadia.com` | [Official](https://brickadia.com/) | ✅ Online | [67](https://brickadia.com/servers) | 2026-12-26 |
+| `brickadia.com` | [Official](https://brickadia.com/) | ✅ Online | [68](https://brickadia.com/servers) | 2026-12-27 |
 
 ## Halo: Custom Edition
 
@@ -2470,7 +2470,7 @@ GameSpy, which ran the original server list, shut down. Bungie's 1.0.10 patch mo
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `s1.master.hosthpc.com` | Official | ✅ Online | 226 | 2026-12-26 |
+| `s1.master.hosthpc.com` | Official | ✅ Online | 231 | 2026-12-27 |
 
 ## Battlefield 2
 
@@ -2492,10 +2492,10 @@ A closed-source launcher that also backs up your GameSpy account and stats to BF
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `battlefield2.master.gameppy.com:28910` | [Community](https://gameppy.com/) | ✅ Online | 122 | 2026-12-26 |
-| `www.bf2hub.com` | [Community](https://www.bf2hub.com/) | ✅ Online | [121](https://www.bf2hub.com/servers) | 2026-12-26 |
-| `master.playbf2.ru:28910` | [Community](https://playbf2.ru/) | ✅ Online | 19 | 2026-12-26 |
-| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-26 |
+| `battlefield2.master.gameppy.com:28910` | [Community](https://gameppy.com/) | ✅ Online | 121 | 2026-12-27 |
+| `www.bf2hub.com` | [Community](https://www.bf2hub.com/) | ✅ Online | [120](https://www.bf2hub.com/servers) | 2026-12-27 |
+| `master.playbf2.ru:28910` | [Community](https://playbf2.ru/) | ✅ Online | 19 | 2026-12-27 |
+| `master.renwspy.com:28910` | [Community](https://github.com/dead-game-entrepreneurs/renwspy) | ✅ Online | 0 | 2026-12-27 |
 
 ### Retired master servers
 
@@ -2507,7 +2507,7 @@ A closed-source launcher that also backs up your GameSpy account and stats to BF
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.multitheftauto.com` | [Official](https://multitheftauto.com/) | ✅ Online | [3197](https://community.multitheftauto.com/index.php?p=servers) | 2026-12-26 |
+| `master.multitheftauto.com` | [Official](https://multitheftauto.com/) | ✅ Online | [3258](https://community.multitheftauto.com/index.php?p=servers) | 2026-12-27 |
 
 ## Vice City Multiplayer (VC:MP)
 
@@ -2526,13 +2526,13 @@ VC:MP adds multiplayer to GTA: Vice City, with a server browser connected to a m
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.vc-mp.org` | [Official](https://vc-mp.org/) | ✅ Online | 67 | 2026-12-26 |
+| `master.vc-mp.org` | [Official](https://vc-mp.org/) | ✅ Online | 65 | 2026-12-27 |
 
 ## RAGE Multiplayer (GTA V)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `cdn.rage.mp` | [Official](https://rage.mp/) | ✅ Online | [42](https://rage.mp/servers) | 2026-12-26 |
+| `cdn.rage.mp` | [Official](https://rage.mp/) | ✅ Online | [43](https://rage.mp/servers) | 2026-12-27 |
 
 ## Tom Clancy's Rainbow Six 3: Raven Shield
 
@@ -2554,67 +2554,67 @@ An open-source add-on for the game.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `openrvs.org` | [Community](https://openrvs.org/) | ✅ Online | 24 | 2026-12-26 |
+| `openrvs.org` | [Community](https://openrvs.org/) | ✅ Online | 24 | 2026-12-27 |
 
 ## Neverwinter Nights: Enhanced Edition
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.nwn.beamdog.net` | [Official](https://www.beamdog.com/) | ✅ Online | [319](https://nwn.beamdog.net/) | 2026-12-26 |
+| `api.nwn.beamdog.net` | [Official](https://www.beamdog.com/) | ✅ Online | [322](https://nwn.beamdog.net/) | 2026-12-27 |
 
 ## Command & Conquer (CnCNet)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.cncnet.org` | [Community](https://cncnet.org/) | ✅ Online | - | 2026-12-26 |
+| `api.cncnet.org` | [Community](https://cncnet.org/) | ✅ Online | - | 2026-12-27 |
 
 ## OpenRA
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.openra.net` | [Official](https://www.openra.net/) | ✅ Online | [332](https://www.openra.net/games/) | 2026-12-26 |
+| `master.openra.net` | [Official](https://www.openra.net/) | ✅ Online | [343](https://www.openra.net/games/) | 2026-12-27 |
 
 ## OpenTTD
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `servers.openttd.org` | [Official](https://www.openttd.org/) | ✅ Online | [369](https://servers.openttd.org/) | 2026-12-26 |
+| `servers.openttd.org` | [Official](https://www.openttd.org/) | ✅ Online | [368](https://servers.openttd.org/) | 2026-12-27 |
 
 ## Freeciv
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `meta.freeciv.org` | [Official](https://www.freeciv.org/) | ✅ Online | [12](https://meta.freeciv.org/) | 2026-12-26 |
+| `meta.freeciv.org` | [Official](https://www.freeciv.org/) | ✅ Online | [10](https://meta.freeciv.org/) | 2026-12-27 |
 
 ## Unvanquished
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.unvanquished.net:27950` | [Official](https://unvanquished.net/) | ✅ Online | [17](https://unvanquished.net/servers/) | 2026-12-26 |
+| `master.unvanquished.net:27950` | [Official](https://unvanquished.net/) | ✅ Online | [17](https://unvanquished.net/servers/) | 2026-12-27 |
 
 ## FiveM and RedM (Cfx.re)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `frontend.cfx-services.net` | [Official](https://fivem.net/) | ✅ Online | [31391](https://servers.fivem.net/) | 2026-12-26 |
+| `frontend.cfx-services.net` | [Official](https://fivem.net/) | ✅ Online | [31564](https://servers.fivem.net/) | 2026-12-27 |
 
 ## SuperTuxKart
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `online.supertuxkart.net` | [Official](https://supertuxkart.net/) | ✅ Online | 42 | 2026-12-26 |
+| `online.supertuxkart.net` | [Official](https://supertuxkart.net/) | ✅ Online | 5 | 2026-12-27 |
 
 ## Xash3D FWGS (Half-Life)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `xash.su` | [Official](https://xash.su/) | ✅ Online | 9 | 2026-12-26 |
+| `xash.su` | [Official](https://xash.su/) | ✅ Online | 10 | 2026-12-27 |
 
 ## Operation Flashpoint / Arma: Cold War Assault
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.ofpisnotdead.com` | [Community](https://ofpisnotdead.com/) | ✅ Online | 21 | 2026-12-26 |
+| `master.ofpisnotdead.com` | [Community](https://ofpisnotdead.com/) | ✅ Online | 22 | 2026-12-27 |
 
 ## Codename Eagle
 
@@ -2634,7 +2634,7 @@ GameSpy has shut down. The community 1.50 patch points the server list at a new 
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ceservers.net` | [Community](https://codenameeagle.net/) | ✅ Online | [2](https://ceservers.net/) | 2026-12-26 |
+| `ceservers.net` | [Community](https://codenameeagle.net/) | ✅ Online | [2](https://ceservers.net/) | 2026-12-27 |
 
 ## Aliens versus Predator 2
 
@@ -2656,37 +2656,37 @@ An unofficial community patch.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `serverlist.avpunknown.com` | [Community](https://avpunknown.com/avp2master/index.html) | ✅ Online | [90](https://serverlist.avpunknown.com/) | 2026-12-26 |
+| `serverlist.avpunknown.com` | [Community](https://avpunknown.com/avp2master/index.html) | ✅ Online | [91](https://serverlist.avpunknown.com/) | 2026-12-27 |
 
 ## Serious Sam 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `42amsterdam.net:28910` | [Community](https://42amsterdam.net/) | ✅ Online | 7 | 2026-12-26 |
+| `42amsterdam.net:28910` | [Community](https://42amsterdam.net/) | ✅ Online | 7 | 2026-12-27 |
 
 ## Call of Duty: World at War
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 165 | 2026-12-26 |
+| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 169 | 2026-12-27 |
 
 ## Call of Duty: Black Ops
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 251 | 2026-12-26 |
+| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 268 | 2026-12-27 |
 
 ## Call of Duty: Black Ops II
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 785 | 2026-12-26 |
+| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 788 | 2026-12-27 |
 
 ## Call of Duty: Modern Warfare 3
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 111 | 2026-12-26 |
+| `plutonium.pw` | [Community](https://plutonium.pw/) | ✅ Online | 112 | 2026-12-27 |
 
 ## Ace of Spades (Build and Shoot)
 
@@ -2705,25 +2705,25 @@ OpenSpades is an open-source client compatible with Ace of Spades 0.75 servers.
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `services.buildandshoot.com` | [Community](https://buildandshoot.com/) | ✅ Online | 40 | 2026-12-26 |
+| `services.buildandshoot.com` | [Community](https://buildandshoot.com/) | ✅ Online | 41 | 2026-12-27 |
 
 ## Call of Duty: Modern Warfare 2 (IW4x)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.iw4x.io` | [Community](https://iw4x.io/) | ✅ Online | [205](https://iw4x.io/servers) | 2026-12-26 |
+| `master.iw4x.io` | [Community](https://iw4x.io/) | ⚠️ No response | [List](https://iw4x.io/servers) | 2026-12-26 |
 
 ## Halo Online (ElDewrito)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ed.thebeerkeg.net` | [Community](https://eldewrito.org/) | ✅ Online | 13 | 2026-12-26 |
+| `ed.thebeerkeg.net` | [Community](https://eldewrito.org/) | ✅ Online | 13 | 2026-12-27 |
 
 ## Battlefield Heroes (RisingHub)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `risinghub.net` | [Community](https://risinghub.net/) | ✅ Online | [17](https://risinghub.net/games) | 2026-12-26 |
+| `risinghub.net` | [Community](https://risinghub.net/) | ✅ Online | [17](https://risinghub.net/games) | 2026-12-27 |
 
 ## Command & Conquer: Renegade
 
@@ -2742,19 +2742,19 @@ W3D Hub Launcher patches your copy of Renegade and joins online multiplayer serv
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 25 | 2026-12-26 |
+| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 27 | 2026-12-27 |
 
 ## Red Alert: A Path Beyond
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 3 | 2026-12-26 |
+| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 3 | 2026-12-27 |
 
 ## Tiberian Sun: Reborn
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 3 | 2026-12-26 |
+| `gsh.w3dhub.com` | [Community](https://w3dhub.com/) | ✅ Online | 2 | 2026-12-27 |
 
 ## Halo 2 (Project Cartographer)
 
@@ -2766,49 +2766,49 @@ W3D Hub Launcher patches your copy of Renegade and joins online multiplayer serv
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `tacc.totemarts.games` | [Official](https://totemarts.games/) | ✅ Online | 50 | 2026-12-26 |
+| `tacc.totemarts.games` | [Official](https://totemarts.games/) | ⚠️ No response | - | 2026-12-26 |
 
 ## Delta Force
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [3](https://nw.novahq.net/df) | 2026-12-26 |
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [2](https://nw.novahq.net/df) | 2026-12-27 |
 
 ## Delta Force 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [17](https://nw.novahq.net/df2) | 2026-12-26 |
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [16](https://nw.novahq.net/df2) | 2026-12-27 |
 
 ## Delta Force: Land Warrior
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [10](https://nw.novahq.net/lw) | 2026-12-26 |
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [9](https://nw.novahq.net/lw) | 2026-12-27 |
 
 ## Delta Force: Task Force Dagger
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [3](https://nw.novahq.net/tfd) | 2026-12-26 |
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [2](https://nw.novahq.net/tfd) | 2026-12-27 |
 
 ## Delta Force: Black Hawk Down
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [38](https://nw.novahq.net/bhd) | 2026-12-26 |
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [36](https://nw.novahq.net/bhd) | 2026-12-27 |
 
 ## Comanche 4
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [2](https://nw.novahq.net/c4) | 2026-12-26 |
+| `nw.novahq.net` | [Community](https://novahq.net/) | ✅ Online | [2](https://nw.novahq.net/c4) | 2026-12-27 |
 
 ## Unreal 2: XMP
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `xmpcommunity.com` | [Community](https://xmpcommunity.com/) | ✅ Online | [4](https://xmpcommunity.com/ms/) | 2026-12-26 |
+| `xmpcommunity.com` | [Community](https://xmpcommunity.com/) | ✅ Online | [4](https://xmpcommunity.com/ms/) | 2026-12-27 |
 
 ## Descent 3
 
@@ -2828,7 +2828,7 @@ The open-source Descent 3 engine runs your own copy on current systems, and PXO 
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [5](https://pxo.nottheeye.com/games/active) | 2026-12-26 |
+| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [5](https://pxo.nottheeye.com/games/active) | 2026-12-27 |
 
 ## FreeSpace 2
 
@@ -2855,25 +2855,25 @@ Retail FreeSpace 2 still looks for the original PXO, which shut down in 2003. Th
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [4](https://pxo.nottheeye.com/games/active) | 2026-12-26 |
+| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [4](https://pxo.nottheeye.com/games/active) | 2026-12-27 |
 
 ## FreeSpace
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [1](https://pxo.nottheeye.com/games/active) | 2026-12-26 |
+| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [1](https://pxo.nottheeye.com/games/active) | 2026-12-27 |
 
 ## Fate of the Galaxy
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [5](https://pxo.nottheeye.com/games/active) | 2026-12-26 |
+| `pxo.nottheeye.com` | [Community](https://pxo.nottheeye.com/) | ✅ Online | [5](https://pxo.nottheeye.com/games/active) | 2026-12-27 |
 
 ## Need for Speed: World (Soapbox Race World)
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.worldunited.gg` | [Community](https://soapboxrace.world/) | ✅ Online | 6 | 2026-12-26 |
+| `api.worldunited.gg` | [Community](https://soapboxrace.world/) | ✅ Online | 6 | 2026-12-27 |
 
 ## The Elder Scrolls III: Morrowind (TES3MP)
 
@@ -2893,128 +2893,128 @@ TES3MP adds multiplayer to Morrowind through the OpenMW engine, with its own ser
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.tes3mp.com` | [Official](https://tes3mp.com/) | ✅ Online | 115 | 2026-12-26 |
+| `master.tes3mp.com` | [Official](https://tes3mp.com/) | ✅ Online | 113 | 2026-12-27 |
 
 ## BZFlag
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `my.bzflag.org` | [Official](https://www.bzflag.org/) | ✅ Online | 237 | 2026-12-26 |
+| `my.bzflag.org` | [Official](https://www.bzflag.org/) | ✅ Online | 238 | 2026-12-27 |
 
 ## Simutrans
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `servers.simutrans.org` | [Official](https://www.simutrans.com/) | ✅ Online | [3](https://servers.simutrans.org/list) | 2026-12-26 |
+| `servers.simutrans.org` | [Official](https://www.simutrans.com/) | ✅ Online | [5](https://servers.simutrans.org/list) | 2026-12-27 |
 
 ## Crossfire
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `crossfire.real-time.com` | [Official](https://crossfire.real-time.com/) | ✅ Online | 3 | 2026-12-26 |
+| `crossfire.real-time.com` | [Official](https://crossfire.real-time.com/) | ✅ Online | 3 | 2026-12-27 |
 
 ## OpenRCT2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `servers.openrct2.io` | [Official](https://openrct2.io/) | ✅ Online | [97](https://servers.openrct2.io/) | 2026-12-26 |
+| `servers.openrct2.io` | [Official](https://openrct2.io/) | ✅ Online | [97](https://servers.openrct2.io/) | 2026-12-27 |
 
 ## ClassiCube
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `www.classicube.net` | [Official](https://www.classicube.net/) | ✅ Online | [74](https://www.classicube.net/server/list/) | 2026-12-26 |
+| `www.classicube.net` | [Official](https://www.classicube.net/) | ✅ Online | [79](https://www.classicube.net/server/list/) | 2026-12-27 |
 
 ## Rigs of Rods
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.rigsofrods.org` | [Official](https://www.rigsofrods.org/) | ✅ Online | 16 | 2026-12-26 |
+| `api.rigsofrods.org` | [Official](https://www.rigsofrods.org/) | ✅ Online | 17 | 2026-12-27 |
 
 ## Space Station 13
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `www.byond.com` | [Official](https://www.spacestation13.com/) | ✅ Online | [89](https://www.byond.com/games/exadv1/spacestation13) | 2026-12-26 |
+| `www.byond.com` | [Official](https://www.spacestation13.com/) | ✅ Online | [88](https://www.byond.com/games/exadv1/spacestation13) | 2026-12-27 |
 
 ## Terasology
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `meta.terasology.org` | [Official](https://terasology.org/) | ✅ Online | 1 | 2026-12-26 |
+| `meta.terasology.org` | [Official](https://terasology.org/) | ✅ Online | 1 | 2026-12-27 |
 
 ## King Arthur's Gold
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.kag2d.com` | [Official](https://kag2d.com/) | ✅ Online | 43 | 2026-12-26 |
+| `api.kag2d.com` | [Official](https://kag2d.com/) | ✅ Online | 42 | 2026-12-27 |
 
 ## Broke Protocol
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `brokeprotocol.com` | [Official](https://brokeprotocol.com/) | ✅ Online | 9 | 2026-12-26 |
+| `brokeprotocol.com` | [Official](https://brokeprotocol.com/) | ✅ Online | 12 | 2026-12-27 |
 
 ## Transfusion
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `dpmaster.deathmask.net:27950` | [Community](http://www.transfusion-game.com/) | ✅ Online | 0 | 2026-12-26 |
+| `dpmaster.deathmask.net:27950` | [Community](http://www.transfusion-game.com/) | ✅ Online | 0 | 2026-12-27 |
 
 ## MegaGlest
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `master.megaglest.org` | [Official](https://megaglest.org/) | ✅ Online | 2 | 2026-12-26 |
+| `master.megaglest.org` | [Official](https://megaglest.org/) | ✅ Online | 2 | 2026-12-27 |
 
 ## Sonic Robo Blast 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ms.weissblatt.cc` | [Community](https://www.srb2.org/) | ✅ Online | 46 | 2026-12-26 |
-| `ds.ms.srb2.org` | [Official](https://www.srb2.org/) | ✅ Online | 44 | 2026-12-26 |
+| `ds.ms.srb2.org` | [Official](https://www.srb2.org/) | ✅ Online | 44 | 2026-12-27 |
+| `ms.weissblatt.cc` | [Community](https://www.srb2.org/) | ✅ Online | 44 | 2026-12-27 |
 
 ## SRB2Kart
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ms.kartkrew.org` | [Official](https://www.kartkrew.org/) | ✅ Online | 1 | 2026-12-26 |
+| `ms.kartkrew.org` | [Official](https://www.kartkrew.org/) | ✅ Online | 1 | 2026-12-27 |
 
 ## Dr. Robotnik's Ring Racers
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `ms.kartkrew.org` | [Official](https://www.kartkrew.org/) | ✅ Online | 2 | 2026-12-26 |
+| `ms.kartkrew.org` | [Official](https://www.kartkrew.org/) | ✅ Online | 2 | 2026-12-27 |
 
 ## Mumble
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `publist.mumble.info` | [Official](https://www.mumble.info/) | ✅ Online | 316 | 2026-12-26 |
+| `publist.mumble.info` | [Official](https://www.mumble.info/) | ✅ Online | 317 | 2026-12-27 |
 
 ## ARK: Survival Ascended
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `cdn2.arkdedicated.com` | [Official](https://survivetheark.com/) | ✅ Online | 54304 | 2026-12-26 |
+| `cdn2.arkdedicated.com` | [Official](https://survivetheark.com/) | ✅ Online | 55210 | 2026-12-27 |
 
 ## Project Reality: BF2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `servers.realitymod.com` | [Official](https://www.realitymod.com/) | ✅ Online | [22](https://www.realitymod.com/prspy) | 2026-12-26 |
+| `servers.realitymod.com` | [Official](https://www.realitymod.com/) | ✅ Online | [22](https://www.realitymod.com/prspy) | 2026-12-27 |
 
 ## Savage: The Battle for Newerth
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `savagedrx.com` | [Community](https://savagedrx.com/) | ✅ Online | [8](https://savagedrx.com/servers) | 2026-12-26 |
+| `savagedrx.com` | [Community](https://savagedrx.com/) | ✅ Online | [7](https://savagedrx.com/servers) | 2026-12-27 |
 
 ## Don't Starve Together
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `lobby-v2-cdn.klei.com` | [Official](https://www.klei.com/games/dont-starve-together) | ✅ Online | 25058 | 2026-12-26 |
+| `lobby-v2-cdn.klei.com` | [Official](https://www.klei.com/games/dont-starve-together) | ✅ Online | 24597 | 2026-12-27 |
 
 ## Jazz Jackrabbit 2
 
@@ -3039,416 +3039,416 @@ JJ2+ is a mod that adds features and fixes to Jazz Jackrabbit 2, including multi
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `list.digiex.net:10057` | [Community](https://jj2.plus/) | ✅ Online | 15 | 2026-12-26 |
-| `list.jazzjackrabbit.net:10057` | [Community](https://jj2.plus/) | ✅ Online | 15 | 2026-12-26 |
-| `list.jazz2online.com:10057` | [Community](https://jj2.plus/) | ✅ Online | 15 | 2026-12-26 |
+| `list.digiex.net:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-27 |
+| `list.jazzjackrabbit.net:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-27 |
+| `list.jazz2online.com:10057` | [Community](https://jj2.plus/) | ✅ Online | 14 | 2026-12-27 |
 
 ## Beyond All Reason
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.bar-rts.com` | [Official](https://www.beyondallreason.info/) | ✅ Online | 118 | 2026-12-26 |
+| `api.bar-rts.com` | [Official](https://www.beyondallreason.info/) | ✅ Online | 140 | 2026-12-27 |
 
 ## 7 Days to Die
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 15064 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 15357 | 2026-12-27 |
 
 ## Abiotic Factor
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2047 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2086 | 2026-12-27 |
 
 ## Action: Source
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2 | 2026-12-27 |
 
 ## American Truck Simulator
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 857 | 2026-12-26 |
-| `api.truckersmp.com` | [Community](https://truckersmp.com/) | ✅ Online | 3 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 853 | 2026-12-27 |
+| `api.truckersmp.com` | [Community](https://truckersmp.com/) | ✅ Online | 3 | 2026-12-27 |
 
 ## ARK: Survival Evolved
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 88679 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 103533 | 2026-12-27 |
 
 ## Arma 3
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 3836 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 3799 | 2026-12-27 |
 
 ## Barotrauma
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 504 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 500 | 2026-12-27 |
 
 ## Base Defense
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 3 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 5 | 2026-12-27 |
 
 ## Black Mesa
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 52 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 51 | 2026-12-27 |
 
 ## Blade Symphony
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 3 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 3 | 2026-12-27 |
 
 ## BrainBread 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 15 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 14 | 2026-12-27 |
 
 ## Colony Survival
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 5 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 5 | 2026-12-27 |
 
 ## Core Keeper
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2859 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2877 | 2026-12-27 |
 
 ## Counter-Strike
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 90040 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 90369 | 2026-12-27 |
 
 ## Counter-Strike 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 57538 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 52536 | 2026-12-27 |
 
 ## Counter-Strike: Condition Zero
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 527 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 560 | 2026-12-27 |
 
 ## Counter-Strike: Source
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 36967 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 36967 | 2026-12-27 |
 
 ## Day of Defeat
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 171 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 182 | 2026-12-27 |
 
 ## Day of Defeat: Source
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 165 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 161 | 2026-12-27 |
 
 ## Day of Dragons
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 82 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 82 | 2026-12-27 |
 
 ## Day of Infamy
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 46 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 48 | 2026-12-27 |
 
 ## DayZ
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 46016 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 46082 | 2026-12-27 |
 
 ## Deathmatch Classic
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 28 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 36 | 2026-12-27 |
 
 ## Double Action: Boogaloo
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 8 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 9 | 2026-12-27 |
 
 ## Dystopia
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 12 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 12 | 2026-12-27 |
 
 ## Empires
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 13 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 15 | 2026-12-27 |
 
 ## Euro Truck Simulator 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1683 | 2026-12-26 |
-| `api.truckersmp.com` | [Community](https://truckersmp.com/) | ✅ Online | 10 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1690 | 2026-12-27 |
+| `api.truckersmp.com` | [Community](https://truckersmp.com/) | ✅ Online | 8 | 2026-12-27 |
 
 ## Fistful of Frags
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 86 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 115 | 2026-12-27 |
 
 ## Garry's Mod
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 5743 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 5773 | 2026-12-27 |
 
 ## Ground Branch
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 90 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 89 | 2026-12-27 |
 
 ## Half-Life 2: Deathmatch
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 257 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 260 | 2026-12-27 |
 
 ## Half-Life Deathmatch: Source
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 22 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 22 | 2026-12-27 |
 
 ## Half-Life: Deathmatch
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1557 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1586 | 2026-12-27 |
 
 ## Half-Life: Opposing Force
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 55 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 54 | 2026-12-27 |
 
 ## Hell Let Loose
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 235 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 237 | 2026-12-27 |
 
 ## HumanitZ
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1 | 2026-12-27 |
 
 ## Icarus
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 7072 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 7263 | 2026-12-27 |
 
 ## Insurgency: Sandstorm
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 535 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 561 | 2026-12-27 |
 
 ## Jabroni Brawl: Episode 3
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 8 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 7 | 2026-12-27 |
 
 ## Just Cause 2: Multiplayer Mod
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 9 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 8 | 2026-12-27 |
 
 ## Killing Floor
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 418 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 499 | 2026-12-27 |
 
 ## Killing Floor 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1256 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1289 | 2026-12-27 |
 
 ## Left 4 Dead 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 17547 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 18938 | 2026-12-27 |
 
 ## Mordhau
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 141 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 141 | 2026-12-27 |
 
 ## Myth of Empires
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 258 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 262 | 2026-12-27 |
 
 ## Natural Selection 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 71 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 76 | 2026-12-27 |
 
 ## No More Room in Hell
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 361 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 357 | 2026-12-27 |
 
 ## NS2: Combat
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2 | 2026-12-27 |
 
 ## Nuclear Dawn
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 7 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 7 | 2026-12-27 |
 
 ## Operation: Harsh Doorstop
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 17 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 16 | 2026-12-27 |
 
 ## Palworld
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.palworldgame.com` | [Official](https://www.pocketpair.jp/palworld) | ✅ Online | 5979 | 2026-12-26 |
+| `api.palworldgame.com` | [Official](https://www.pocketpair.jp/palworld) | ✅ Online | 5990 | 2026-12-27 |
 
 ## Pirates, Vikings, and Knights II
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 38 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 36 | 2026-12-27 |
 
 ## Post Scriptum
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 36 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 35 | 2026-12-27 |
 
 ## Project Zomboid
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 19233 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 19252 | 2026-12-27 |
 
 ## Quake Live
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 979 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 985 | 2026-12-27 |
 
 ## Ricochet
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 22 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 22 | 2026-12-27 |
 
 ## Rust
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 11623 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 11806 | 2026-12-27 |
 
 ## Soulmask
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1978 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1972 | 2026-12-27 |
 
 ## Survive the Nights
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 49 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 54 | 2026-12-27 |
 
 ## Sven Co-op
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 351 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 363 | 2026-12-27 |
 
 ## Team Fortress 2
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2051 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 2052 | 2026-12-27 |
 
 ## Team Fortress 2 Classified
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 127 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 134 | 2026-12-27 |
 
 ## Team Fortress Classic
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 169 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 171 | 2026-12-27 |
 
 ## The Front
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 60 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 58 | 2026-12-27 |
 
 ## Unturned
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1822 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 1835 | 2026-12-27 |
 
 ## Valheim
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 27309 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 41694 | 2026-12-27 |
 
 ## Zombie Panic! Source
 
 | Master server | Run by | Status | Servers | Last seen |
 |---|---|---|---|---|
-| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 32 | 2026-12-26 |
+| `api.steampowered.com` | [Official](https://store.steampowered.com/) | ✅ Online | 31 | 2026-12-27 |
